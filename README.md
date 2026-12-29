@@ -57,6 +57,7 @@ There are two ways to use it:
 - **On your computer:** change things in the panel, then `npm run build` and upload `out`. The uploaded site has no admin panel.
 - **On the live site:** needs hosting with Node.js that keeps files (a VPS, or cPanel with Node.js; not Vercel or Netlify).
   Upload the project, then run `npm ci`, `npm run admin:password`, `npm run build:server` and `npm start`.
+  A panel that runs `node app.js` instead of `npm start` (FASTPANEL) can use `app.js`: it starts the built site on port 3010, and Nginx passes visitors on to it.
   Changes show on the site at once, no build needed. Use HTTPS. Before you upload the project again, copy
   `public/data` and `public/images` from the server first, or changes made there are lost.
 
