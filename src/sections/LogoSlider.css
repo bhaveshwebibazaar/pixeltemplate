@@ -1,0 +1,178 @@
+/* Store-type strip – a floating white band that tucks under the hero. Scoped to .ls. */
+
+
+.ls {
+  position: relative;
+  z-index: 2;
+  margin-top: -52px; /* overlap the hero's soft bottom edge */
+  padding: 0 0 56px;
+  background: linear-gradient(180deg, transparent 0 52px, #f6f6f9 52px);
+}
+
+.ls-band {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 32px;
+  padding: 20px 20px 20px 28px;
+  border: 1px solid #ededed;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, .9);
+  /* box-shadow: 0 1px 2px rgba(20, 20, 30, .04), 0 24px 60px rgba(20, 20, 30, .08); */
+  box-shadow:0;
+  backdrop-filter: blur(10px);
+}
+
+/* ── Intro ────────────────────────────── */
+.ls-intro {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-right: 32px;
+  border-right: 1px solid var(--line);
+}
+
+.ls-icon {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #b3b0b0, #ffffff, #b3b0b0);
+  color: var(--primary);
+}
+
+.ls-title {
+  display: grid;
+  margin: 0;
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ls-title span {
+  color: var(--ink);
+  font-family: var(--font-head);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  text-transform: none;
+}
+
+/* ── Marquee ──────────────────────────── */
+@keyframes ls-scroll {
+  to { transform: translateX(-50%); }
+}
+
+.ls-mask {
+  min-width: 0;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
+
+.ls-track {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  width: max-content;
+  margin: 0;
+  padding: 0;
+  animation: ls-scroll 48s linear infinite;
+  will-change: transform;
+}
+
+.ls-mask:hover .ls-track { animation-play-state: paused; }
+
+.ls-type {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: 12px;
+  padding: 11px 18px 11px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  background: #fff;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 500;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: border-color .25s, background-color .25s, color .25s;
+  margin-bottom: 1px;
+}
+.ls-type svg { flex: 0 0 auto; color: var(--link); }
+.ls-type:focus-visible { outline: 3px solid var(--primary-ring); outline-offset: 2px; }
+/* theme name tag, e.g. "Koto ↗" */
+.ls-theme {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: 2px;
+  padding: 2px 6px 2px 9px;
+  border-radius: var(--r-pill);
+  background: #f3f3f6;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  transition: background-color .25s, color .25s;
+}
+
+.ls-theme svg { color: inherit; }
+
+.ls-type:hover .ls-theme,
+.ls-type:focus-visible .ls-theme { background: var(--primary-fill); color: #fff; }
+
+.ls-track > li { flex: 0 0 auto; }
+.ls-mask:focus-within .ls-track { animation-play-state: paused; }
+
+/* ── Responsive ───────────────────────── */
+@media (max-width: 1024px) {
+  .ls-band { gap: 24px; }
+  .ls-intro { padding-right: 24px; }
+  .ls-type { font-size: 14px; padding: 10px 16px 10px 12px; }
+}
+
+@media (max-width: 760px) {
+  .ls { margin-top: -36px; padding-bottom: 40px; background: linear-gradient(180deg, transparent 0 36px, #f6f6f9 36px); }
+  .ls-band {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 18px 0 10px;
+    border-radius: 18px;
+  }
+  .ls-intro {
+    justify-content: center;
+    padding: 0 16px;
+    border-right: 0;
+  }
+  .ls-icon { width: 36px; height: 36px; border-radius: 10px; }
+  .ls-title { font-size: 11px; }
+  .ls-title span { font-size: 16px; }
+  .ls-type { margin-right: 8px; font-size: 13px; padding: 7px 8px 7px 10px; }
+  .ls-theme { font-size: 11px; }
+  .ls-track { animation-duration: 30s; padding: 4px 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ls-mask { -webkit-mask-image: none; mask-image: none; }
+  .ls-track { animation: none; flex-wrap: wrap; justify-content: center; gap: 8px 0; width: 100%; }
+  .ls-track > li[aria-hidden='true'] { display: none; }
+  .ls-type { transition: none; }
+}
+
+.ls .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

@@ -1,0 +1,416 @@
+{
+  "claimDays": 10,
+  "affiliate": {
+    "commission": 30,
+    "termsLink": "https://www.webibazaar.com/index.php?route=information/information&information_id=8",
+    "hero": {
+      "title": "Share what you love.",
+      "titleAccent": "Earn {commission}%",
+      "titleEnd": "on every sale.",
+      "text": "Join the free Pixel Template affiliate program. Place your link on your site or channel, and earn commission on every sale it brings in."
+    },
+    "application": {
+      "title": "Apply to become a partner",
+      "text": "Tell us who you are and where you share. Our team will review your details and reply by email.",
+      "programs": [
+        {
+          "label": "Affiliate partner",
+          "text": "Share your link and earn {commission}% on each sale."
+        },
+        {
+          "label": "Co-marketing",
+          "text": "Create content or campaigns together with us."
+        }
+      ],
+      "points": [
+        "Free to join, with no minimum traffic",
+        "{commission}% standard commission on every sale",
+        "Payouts by PayPal, bank transfer or cheque"
+      ]
+    },
+    "steps": [
+      {
+        "icon": "UserPlus",
+        "title": "Sign up for free",
+        "text": "Create your affiliate account in a few minutes. There is no fee and no minimum traffic."
+      },
+      {
+        "icon": "Link2",
+        "title": "Share your link",
+        "text": "Place your affiliate link on your website, blog, videos or social posts."
+      },
+      {
+        "icon": "CircleDollarSign",
+        "title": "Earn {commission}% per sale",
+        "text": "When a visitor clicks your link and buys, you earn the commission on that sale."
+      }
+    ],
+    "audience": [
+      {
+        "icon": "PenLine",
+        "title": "Bloggers & writers",
+        "text": "Recommend themes in reviews, tutorials and “best of” lists."
+      },
+      {
+        "icon": "Video",
+        "title": "YouTubers & creators",
+        "text": "Add your link to store setup videos and walkthroughs."
+      },
+      {
+        "icon": "Code2",
+        "title": "Developers & agencies",
+        "text": "Earn on the themes you already use for client stores."
+      },
+      {
+        "icon": "Megaphone",
+        "title": "Marketers & communities",
+        "text": "Share with your newsletter, group or ecommerce audience."
+      }
+    ],
+    "payouts": [
+      {
+        "icon": "Wallet",
+        "name": "PayPal"
+      },
+      {
+        "icon": "Banknote",
+        "name": "Bank transfer"
+      },
+      {
+        "icon": "FileText",
+        "name": "Cheque"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does it cost anything to join?",
+        "answer": "No. The affiliate program is free to join."
+      },
+      {
+        "question": "How much commission do I earn?",
+        "answer": "The standard commission rate is currently {commission}% of each sale made by customers who clicked your affiliate link."
+      },
+      {
+        "question": "How do I get paid?",
+        "answer": "Choose your payout method when you register: PayPal, bank transfer or cheque."
+      },
+      {
+        "question": "Is my affiliate account the same as my customer account?",
+        "answer": "No. The affiliate account is separate and not connected to a customer account, so you create it on its own."
+      },
+      {
+        "question": "Where can I read the full terms?",
+        "answer": "The affiliate terms and conditions are linked on the sign-up page, and you accept them when you register.",
+        "terms": true
+      }
+    ]
+  },
+  "buyMorePayLess": {
+    "hero": {
+      "title": "Running more than one store?",
+      "titleAccent": "Pay less for",
+      "titleAccentEnd": "every theme.",
+      "text": "Special pricing for multi-store brands. Buy Pixel Template theme licenses for several Shopify stores and get up to {cashback}, straight to your PayPal."
+    },
+    "tiers": [
+      {
+        "from": 2,
+        "label": "2nd license",
+        "cashback": 10
+      },
+      {
+        "from": 3,
+        "label": "From 3rd license",
+        "cashback": 15
+      },
+      {
+        "from": 5,
+        "label": "From 5th license",
+        "cashback": 20
+      },
+      {
+        "from": 10,
+        "label": "From 10th license",
+        "cashback": 30
+      }
+    ],
+    "audience": [
+      {
+        "icon": "Globe2",
+        "title": "Global brands",
+        "text": "Run localized Shopify stores for different countries or regions."
+      },
+      {
+        "icon": "Store",
+        "title": "Multi-store merchants",
+        "text": "Sell through several storefronts for different categories or customer groups."
+      },
+      {
+        "icon": "Users",
+        "title": "In-house eCommerce teams",
+        "text": "Manage multiple branded stores inside one company."
+      },
+      {
+        "icon": "Network",
+        "title": "Franchise & distributor networks",
+        "text": "Give every location or regional partner its own store and license."
+      },
+      {
+        "icon": "Building2",
+        "title": "Corporate groups",
+        "text": "Launch stores for subsidiaries, departments or business units."
+      }
+    ],
+    "rules": [
+      {
+        "icon": "Wallet",
+        "text": "Cashback is sent by PayPal within 15 days of your purchase."
+      },
+      {
+        "icon": "BadgePercent",
+        "text": "No discount codes needed. Just buy your themes and claim your cashback."
+      },
+      {
+        "icon": "ShieldCheck",
+        "text": "Cashback is issued once we have verified and recorded your eligible purchases."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Buy your themes",
+        "text": "Buy Pixel Template themes for each of your stores on the Shopify Theme Store. Mix any themes you like."
+      },
+      {
+        "title": "Send the claim form",
+        "text": "Tell us which themes you bought, the store URLs and your PayPal email."
+      },
+      {
+        "title": "Get your cashback",
+        "text": "We verify your purchases, confirm the amount and send your cashback by PayPal."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I mix different themes?",
+        "answer": "Yes. Every Pixel Template theme license counts, so you can use a different theme for each store."
+      },
+      {
+        "question": "How is the cashback calculated?",
+        "answer": "Each license gets the rate of its tier: 10% on your 2nd license, 15% from the 3rd, 20% from the 5th and 30% from the 10th license onwards. Your first license is full price."
+      },
+      {
+        "question": "Do I need a discount code?",
+        "answer": "No. You buy at the normal price on the Shopify Theme Store and we send the cashback to your PayPal account."
+      },
+      {
+        "question": "When do I receive the cashback?",
+        "answer": "Within 15 days of your purchase, once we have verified and recorded your eligible purchases."
+      },
+      {
+        "question": "I don’t have PayPal. What now?",
+        "answer": "Contact us and we will arrange another payment method with you."
+      },
+      {
+        "question": "I’m an agency building stores for clients.",
+        "answer": "Then our Affiliate Program is a better fit: you earn a commission on every theme your clients buy through your link."
+      }
+    ]
+  },
+  "freePerks": {
+    "hero": {
+      "title": "Buy a theme.",
+      "titleAccent": "Get 3 perks free.",
+      "text": "Every Pixel Template theme comes with three free services from our team. Pick your theme, buy it, then claim your perks here within {days} days."
+    },
+    "perks": [
+      {
+        "id": "pages",
+        "icon": "LayoutTemplate",
+        "tone": "red",
+        "title": "3 pages customized free",
+        "short": "Any three pages, customized by our team.",
+        "text": "We customize any three pages of your store for free: Home, Collection, Product or any other page you choose.",
+        "points": [
+          "Home, collection, product or any page",
+          "Done by the Pixel Template team"
+        ],
+        "note": "Any 3 pages · Delivered by the Pixel Template team",
+        "cta": "Claim customization"
+      },
+      {
+        "id": "updates",
+        "icon": "RefreshCw",
+        "tone": "blue",
+        "title": "6 months of theme updates",
+        "short": "We update your theme for you for 6 months.",
+        "text": "For 6 months we update your theme from our side, so you always run the latest version without doing it yourself.",
+        "points": [
+          "Your custom code is carried over (depending on its complexity)",
+          "Every app integration stays the same",
+          "Your current setup and features keep working as usual"
+        ],
+        "note": "6 months · Delivered by the Pixel Template team",
+        "cta": "Claim updates"
+      },
+      {
+        "id": "audit",
+        "icon": "SearchCheck",
+        "tone": "green",
+        "title": "One free site audit",
+        "short": "A full store audit, any time in your first year.",
+        "text": "Get one site audit within a year of your purchase. Redeem it whenever it suits you during that year.",
+        "points": [
+          "1 audit within 12 months of purchase",
+          "Redeem it any time in that year"
+        ],
+        "note": "Use within 1 year · Delivered by the Pixel Template team",
+        "cta": "Claim audit"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Buy a Pixel Template theme",
+        "text": "Any of our themes on the Shopify Theme Store qualifies."
+      },
+      {
+        "title": "Send your request within {days} days",
+        "text": "Use a claim button above. The email opens with the details we need."
+      },
+      {
+        "title": "We get to work",
+        "text": "We check your purchase, then our team takes it from there."
+      }
+    ],
+    "faq": [
+      {
+        "question": "Who can claim the perks?",
+        "answer": "Everyone who buys a Pixel Template theme. Send your request within {days} days of your purchase date."
+      },
+      {
+        "question": "Can I claim all three perks?",
+        "answer": "Yes. All three are included with your purchase. Claim each one with its own button, or ask for all of them in one email."
+      },
+      {
+        "question": "Which pages can you customize?",
+        "answer": "Any three pages you choose, for example your Home, Collection and Product pages, or any other page of your store."
+      },
+      {
+        "question": "Will the updates break my custom code or apps?",
+        "answer": "No. We carry your custom code over (this can depend on how complex it is), keep every app integration the same, and make sure your current setup and features keep working as usual."
+      },
+      {
+        "question": "When can I use the site audit?",
+        "answer": "You get one audit within one year of your purchase date, and you can redeem it at any time during that year."
+      },
+      {
+        "question": "Why do I need to claim within {days} days?",
+        "answer": "To redeem these services, your request has to reach us within {days} days of your purchase date. You can still schedule the audit later in the year."
+      }
+    ]
+  },
+  "themeSetup": {
+    "hero": {
+      "title": "Theme design & setup,",
+      "titleAccent": "on us.",
+      "text": "Buy any Pixel Template theme and our certified Shopify experts customize three pages of your store for free, built with the theme’s own sections and shaped around your brand."
+    },
+    "trust": [
+      {
+        "icon": "BadgeCheck",
+        "text": "Certified Shopify experts"
+      },
+      {
+        "icon": "LayoutTemplate",
+        "text": "Any 3 pages, free"
+      },
+      {
+        "icon": "Sparkles",
+        "text": "Your USP kept and amplified"
+      },
+      {
+        "icon": "CalendarClock",
+        "text": "Claim within {days} days"
+      }
+    ],
+    "pages": [
+      {
+        "icon": "PanelsTopLeft",
+        "title": "Home page",
+        "text": "Your first impression: hero, collections, offers and trust, arranged around your brand."
+      },
+      {
+        "icon": "LayoutGrid",
+        "title": "Collection page",
+        "text": "Filters, product grid and banners set up so shoppers find the right product fast."
+      },
+      {
+        "icon": "ShoppingBag",
+        "title": "Product page",
+        "text": "Gallery, details and add-to-cart laid out to answer questions and drive the sale."
+      },
+      {
+        "icon": "FileText",
+        "title": "Or any other page",
+        "text": "About, contact, landing page or FAQ: pick the three pages that matter most to you."
+      }
+    ],
+    "process": [
+      {
+        "icon": "Package",
+        "title": "Purchase a theme",
+        "text": "Buy any Pixel Template theme on the Shopify Theme Store to become eligible."
+      },
+      {
+        "icon": "Gift",
+        "title": "Send your request",
+        "text": "Claim within {days} days of purchase. Tell us your theme, order number, store URL and which 3 pages you want."
+      },
+      {
+        "icon": "MessagesSquare",
+        "title": "Requirement review",
+        "text": "Our team goes through your business, products and goals with you and confirms the scope before we start."
+      },
+      {
+        "icon": "Paintbrush",
+        "title": "Design & setup",
+        "text": "We design and set up your 3 pages with the theme’s built-in sections, keeping your brand and USP front and centre."
+      },
+      {
+        "icon": "Rocket",
+        "title": "Review & handover",
+        "text": "You review the result and tell us about any changes. Then we hand the store over, ready to sell."
+      }
+    ],
+    "terms": [
+      {
+        "id": "eligibility",
+        "title": "Eligibility",
+        "items": [
+          "Available to every customer who buys a Pixel Template theme.",
+          "Your request must reach us within {days} days of your purchase date."
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "Service scope",
+        "items": [
+          "Any three pages of your store: Home, Collection, Product or any other page.",
+          "Pages are designed and set up with the sections and features of your Pixel Template theme.",
+          "Need more pages or custom development? Ask about our full Shopify Store Design & Setup service."
+        ]
+      },
+      {
+        "id": "more",
+        "title": "Also included",
+        "items": [
+          "6 months of theme updates from our side, with your setup and apps kept as they are.",
+          "One free site audit, to use any time within a year of purchase."
+        ],
+        "link": {
+          "to": "/free-perks",
+          "label": "See all free perks"
+        }
+      }
+    ]
+  }
+}

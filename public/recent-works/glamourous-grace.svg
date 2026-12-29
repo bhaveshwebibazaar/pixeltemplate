@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <rect width="960" height="560" fill="#f3e6ea"/>
+  <rect x="540" y="0" width="420" height="560" fill="#2a2428"/>
+  <text x="48" y="100" fill="#8d5b68" font-family="Poppins, Arial, sans-serif" font-size="16" font-weight="700">CASE STUDY</text>
+  <text x="48" y="190" fill="#2a2428" font-family="Poppins, Arial, sans-serif" font-size="36" font-weight="700">Glamourous Grace</text>
+  <text x="48" y="240" fill="#2a2428" font-family="Poppins, Arial, sans-serif" font-size="36" font-weight="700">rebuilds a scalable</text>
+  <text x="48" y="290" fill="#2a2428" font-family="Poppins, Arial, sans-serif" font-size="36" font-weight="700">storefront</text>
+  <text x="48" y="350" fill="#6d5960" font-family="Poppins, Arial, sans-serif" font-size="18">Maximize Theme, built to grow</text>
+  <text x="48" y="378" fill="#6d5960" font-family="Poppins, Arial, sans-serif" font-size="18">past a single collection.</text>
+  <rect x="600" y="80" width="280" height="400" rx="20" fill="#fff"/>
+  <rect x="624" y="104" width="232" height="180" rx="10" fill="#f6e4ea"/>
+  <circle cx="740" cy="190" r="48" fill="#e7b7c4"/>
+  <rect x="624" y="304" width="108" height="130" rx="8" fill="#f8eef1"/>
+  <rect x="748" y="304" width="108" height="130" rx="8" fill="#f3e0e6"/>
+</svg>

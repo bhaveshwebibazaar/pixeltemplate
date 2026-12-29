@@ -1,0 +1,62 @@
+{
+  "hero": {
+    "eyebrow": "About us",
+    "title": "The people behind",
+    "titleAccent": "every pixel.",
+    "text": "Pixel Template designs and builds premium Shopify themes. We help merchants open a store that looks good, loads fast and sells.",
+    "primary": { "to": "/themes", "label": "Explore our themes" },
+    "secondary": { "to": "/contact", "label": "Talk to our team" }
+  },
+  "story": {
+    "eyebrow": "Who we are",
+    "title": "A theme team that thinks",
+    "titleAccent": "like a merchant.",
+    "text": [
+      "We are a Shopify theme team based in Surat, India. We design, build and support our own themes, and every one of them is sold on the Shopify Theme Store.",
+      "A grocery store and a jewellery brand do not sell the same way. So we build each theme around the way a type of store works, then add ready-made presets that give you a strong start on day one.",
+      "Our work does not stop at launch. We keep improving our themes with new features and fixes, and the people who build them also answer your questions."
+    ],
+    "facts": [
+      { "value": "themes", "label": "Shopify themes" },
+      { "value": "presets", "label": "ready-made store designs" },
+      { "value": "updates", "label": "theme updates released in {year}" }
+    ]
+  },
+  "values": {
+    "eyebrow": "What matters to us",
+    "title": "Four things we",
+    "titleAccent": "care about",
+    "items": [
+      { "icon": "Grid3x3", "title": "Every pixel counts", "text": "Spacing, type and small interactions get the same attention as the big hero banner." },
+      { "icon": "Gauge", "title": "Fast by design", "text": "Shoppers do not wait. We keep our themes light so pages open quickly on phones too." },
+      { "icon": "SlidersHorizontal", "title": "Easy to make yours", "text": "Change sections, colors and layouts in the Shopify editor, without writing code." },
+      { "icon": "LifeBuoy", "title": "Real help from real people", "text": "Email, call or chat with us. You talk to the team that knows the theme." }
+    ]
+  },
+  "work": {
+    "eyebrow": "What we do",
+    "title": "From the first idea",
+    "titleAccent": "to a finished store",
+    "items": [
+      { "title": "Shopify themes", "text": "Premium themes for fashion, grocery, electronics, jewellery and more.", "to": "/themes" },
+      { "title": "Store design & setup", "text": "We set up your theme and arrange your pages around your brand.", "to": "/theme-setup-design" },
+      { "title": "Customization", "text": "Changes and features made for the way your store works.", "to": "/services" },
+      { "title": "Free perks", "text": "Three pages customized, 6 months of updates and a site audit with every theme.", "to": "/free-perks" }
+    ]
+  },
+  "stores": {
+    "eyebrow": "Our merchants",
+    "title": "Built with our themes,",
+    "titleAccent": "run by real brands",
+    "text": "From guitar gear to outdoor climbing guides, see what merchants around the world have made.",
+    "link": { "to": "/showcase", "label": "See all stores" },
+    "slugs": ["bojezvuka-hr", "climb-europe-com", "lanelinen-com-au", "ki-zai-com", "irasshai-co", "treasurefinejewelers-com"]
+  },
+  "office": {
+    "eyebrow": "Where we work",
+    "title": "Surat, India.",
+    "titleAccent": "Merchants everywhere.",
+    "text": "Our office is in Surat, Gujarat. We work online with merchants wherever they are.",
+    "link": "Get directions"
+  }
+}

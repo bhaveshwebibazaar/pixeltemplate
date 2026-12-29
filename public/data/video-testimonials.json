@@ -1,0 +1,32 @@
+{
+  "eyebrow": "Video Testimonials",
+  "heading": "Hear it from our",
+  "headingAccent": "customers",
+  "intro": "Store owners share, in their own words, how Pixel Template themes and our support team helped them grow.",
+  "videos": [
+    {
+      "id": "v1",
+      "name": "Usman Bagas",
+      "store": "sofasuk.co.uk",
+      "url": "https://sofasuk.co.uk/",
+      "theme": "veena",
+      "duration": "0:47",
+      "video": { "src": "/videos/video-testimonial.mp4", "poster": "/videos/video-testimonial.jpg", "portrait": true }
+    },
+    {
+      "id": "v2",
+      "name": "Ahmed",
+      "store": "baytana.co.uk",
+      "url": "https://baytana.co.uk/",
+      "theme": "veena",
+      "duration": "1:07",
+      "video": { "src": "/videos/video-testimonial-2.mp4", "poster": "/videos/video-testimonial-2.jpg", "portrait": true }
+    },
+    {
+      "id": "v3",
+      "name": "Our customer",
+      "duration": "0:47",
+      "video": { "src": "/videos/video-testimonial-3.mp4", "poster": "/videos/video-testimonial-3.jpg", "portrait": true }
+    }
+  ]
+}

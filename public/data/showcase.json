@@ -1,0 +1,4340 @@
+[
+  {
+    "slug": "glamourgirlsldn-co-uk",
+    "name": "Glamour Girls LDN",
+    "url": "https://glamourgirlsldn.co.uk/",
+    "category": "Fashion",
+    "text": "London fashion and beauty spa",
+    "theme": "viola",
+    "img": "/images/showcase/glamourgirlsldn-co-uk.webp"
+  },
+  {
+    "slug": "fratelliperu-com",
+    "name": "Fratelli Perú",
+    "url": "https://fratelliperu.com/",
+    "category": "Home",
+    "text": "Taps, sinks and bathroom fittings",
+    "theme": "viola",
+    "img": "/images/showcase/fratelliperu-com.webp"
+  },
+  {
+    "slug": "surpriseparade-com",
+    "name": "Surprise Parade",
+    "url": "https://www.surpriseparade.com/",
+    "category": "Gifts & Cards",
+    "text": "Unique gifts and cool gadgets",
+    "theme": "viola",
+    "img": "/images/showcase/surpriseparade-com.webp"
+  },
+  {
+    "slug": "bojezvuka-hr",
+    "name": "Nove Boje Zvuka",
+    "url": "https://bojezvuka.hr/",
+    "category": "Electronics",
+    "text": "Hi-fi audio, speakers and headphones",
+    "theme": "viola",
+    "img": "/images/showcase/bojezvuka-hr.webp"
+  },
+  {
+    "slug": "xlmensclub-com",
+    "name": "XL Men's Club",
+    "url": "https://www.xlmensclub.com/",
+    "category": "Fashion",
+    "text": "Big and tall sportswear",
+    "theme": "viola",
+    "img": "/images/showcase/xlmensclub-com.webp"
+  },
+  {
+    "slug": "faskprofessionnel-ca",
+    "name": "FASK Professionnel",
+    "url": "https://www.faskprofessionnel.ca/",
+    "category": "Beauty",
+    "text": "Pro hair extensions and salon care",
+    "theme": "viola",
+    "img": "/images/showcase/faskprofessionnel-ca.webp"
+  },
+  {
+    "slug": "evolveautomotive-co-uk",
+    "name": "Evolve Automotive",
+    "url": "https://www.evolveautomotive.co.uk/",
+    "category": "Automotive",
+    "text": "Performance parts for European cars",
+    "theme": "viola",
+    "img": "/images/showcase/evolveautomotive-co-uk.webp"
+  },
+  {
+    "slug": "individuelle-einladung-de",
+    "name": "Individuelle Einladung",
+    "url": "https://individuelle-einladung.de/",
+    "category": "Gifts & Cards",
+    "text": "Personalised cards for every occasion",
+    "theme": "viola",
+    "img": "/images/showcase/individuelle-einladung-de.webp"
+  },
+  {
+    "slug": "perismoda-com",
+    "name": "PerisModa Hair",
+    "url": "https://www.perismoda.com/",
+    "category": "Beauty",
+    "text": "Human hair wigs and extensions",
+    "theme": "viola",
+    "img": "/images/showcase/perismoda-com.webp"
+  },
+  {
+    "slug": "diviarubashop-com",
+    "name": "Divi Aruba Shop",
+    "url": "https://diviarubashop.com/",
+    "category": "Food & Drink",
+    "text": "Wine and spirits for every celebration",
+    "theme": "viola",
+    "img": "/images/showcase/diviarubashop-com.webp"
+  },
+  {
+    "slug": "stevediossyclothing-com",
+    "name": "Steve Diossy Clothing",
+    "url": "https://stevediossyclothing.com/",
+    "category": "Fashion",
+    "text": "Marine art shirts and sun protection",
+    "theme": "viola",
+    "img": "/images/showcase/stevediossyclothing-com.webp"
+  },
+  {
+    "slug": "retekess-co-th",
+    "name": "Retekess Thailand",
+    "url": "https://retekess.co.th/",
+    "category": "Electronics",
+    "text": "Tour guide and paging systems",
+    "theme": "viola",
+    "img": "/images/showcase/retekess-co-th.webp"
+  },
+  {
+    "slug": "event-cards-com",
+    "name": "Event Cards",
+    "url": "https://event-cards.com/",
+    "category": "Gifts & Cards",
+    "text": "Wedding invitations and stationery",
+    "theme": "viola",
+    "img": "/images/showcase/event-cards-com.webp"
+  },
+  {
+    "slug": "kreativekreations-me",
+    "name": "Kreative Kreations",
+    "url": "https://kreativekreations.me/",
+    "category": "Crafts",
+    "text": "Craft supplies and creative kits",
+    "theme": "viola",
+    "img": "/images/showcase/kreativekreations-me.webp"
+  },
+  {
+    "slug": "nc-quality-parts-myshopify-com",
+    "name": "Piezas Rush",
+    "url": "https://nc-quality-parts.myshopify.com/",
+    "category": "Electronics",
+    "text": "Original appliance parts",
+    "theme": "viola",
+    "img": "/images/showcase/nc-quality-parts-myshopify-com.webp"
+  },
+  {
+    "slug": "wemayke-com",
+    "name": "Wemayke",
+    "url": "https://wemayke.com/",
+    "category": "Gifts & Cards",
+    "text": "Laser engraving and 3D printing",
+    "theme": "viola",
+    "img": "/images/showcase/wemayke-com.webp"
+  },
+  {
+    "slug": "beminkedbeauty-com",
+    "name": "Be Minked Beauty",
+    "url": "https://beminkedbeauty.com/",
+    "category": "Beauty",
+    "text": "Mink lashes, lip oils and cosmetics",
+    "theme": "viola",
+    "img": "/images/showcase/beminkedbeauty-com.webp"
+  },
+  {
+    "slug": "houseofenki-com",
+    "name": "House of Enki",
+    "url": "https://houseofenki.com/",
+    "category": "Home",
+    "text": "Bathroom taps, showers and accessories",
+    "theme": "viola",
+    "img": "/images/showcase/houseofenki-com.webp"
+  },
+  {
+    "slug": "lanelinen-com-au",
+    "name": "Lane Linen",
+    "url": "https://lanelinen.com.au/",
+    "category": "Home",
+    "text": "Organic cotton sheets and towels",
+    "theme": "viola",
+    "img": "/images/showcase/lanelinen-com-au.webp"
+  },
+  {
+    "slug": "londonlovesbeautyeu-com",
+    "name": "London Loves Beauty",
+    "url": "https://londonlovesbeautyeu.com/",
+    "category": "Beauty",
+    "text": "Coveted skincare, makeup and haircare brands",
+    "theme": "viola",
+    "img": "/images/showcase/londonlovesbeautyeu-com.webp"
+  },
+  {
+    "slug": "climb-europe-com",
+    "name": "Climb Europe",
+    "url": "https://climb-europe.com/",
+    "category": "Sports",
+    "text": "Climbing and walking guidebooks",
+    "theme": "viola",
+    "img": "/images/showcase/climb-europe-com.webp"
+  },
+  {
+    "slug": "hockeyone-de",
+    "name": "HockeyOne",
+    "url": "https://hockeyone.de/",
+    "category": "Sports",
+    "text": "Ice hockey and floorball equipment",
+    "theme": "viola",
+    "img": "/images/showcase/hockeyone-de.webp"
+  },
+  {
+    "slug": "filler-warehouse-co-uk",
+    "name": "Filler Warehouse",
+    "url": "https://filler-warehouse.co.uk/",
+    "category": "Beauty",
+    "text": "Aesthetic products and clinic supplies",
+    "theme": "viola",
+    "img": "/images/showcase/filler-warehouse-co-uk.webp"
+  },
+  {
+    "slug": "treasurefinejewelers-com",
+    "name": "Treasure Fine Jewelers",
+    "url": "https://www.treasurefinejewelers.com/",
+    "category": "Jewelry",
+    "text": "Gold chains, rings and fine jewelry",
+    "theme": "viola",
+    "img": "/images/showcase/treasurefinejewelers-com.webp"
+  },
+  {
+    "slug": "stellargear-ca",
+    "name": "Stellar Gear",
+    "url": "https://stellargear.ca/",
+    "category": "Fashion",
+    "text": "Graphic tees, denim and streetwear",
+    "theme": "viola",
+    "img": "/images/showcase/stellargear-ca.webp"
+  },
+  {
+    "slug": "magicbox-uk-com",
+    "name": "Magicbox",
+    "url": "https://magicbox.uk.com/",
+    "category": "Hobbies",
+    "text": "Magic tricks and playing cards",
+    "theme": "viola",
+    "img": "/images/showcase/magicbox-uk-com.webp"
+  },
+  {
+    "slug": "agracing-com",
+    "name": "AG Racing",
+    "url": "https://www.agracing.com/",
+    "category": "Automotive",
+    "text": "Motocross helmets, kit and parts",
+    "theme": "viola",
+    "img": "/images/showcase/agracing-com.webp"
+  },
+  {
+    "slug": "fragrancefamilia-com",
+    "name": "Fragrance Familia",
+    "url": "https://fragrancefamilia.com/",
+    "category": "Beauty",
+    "text": "Designer perfumes and colognes",
+    "theme": "viola",
+    "img": "/images/showcase/fragrancefamilia-com.webp"
+  },
+  {
+    "slug": "mtecdynamics-com",
+    "name": "M-Tec Dynamics",
+    "url": "https://www.mtecdynamics.com/",
+    "category": "Automotive",
+    "text": "BMW interior trim and steering wheels",
+    "theme": "viola",
+    "img": "/images/showcase/mtecdynamics-com.webp"
+  },
+  {
+    "slug": "venumfight-com-ph",
+    "name": "Venum Philippines",
+    "url": "https://venumfight.com.ph/",
+    "category": "Sports",
+    "text": "Combat sports gear and apparel",
+    "theme": "viola",
+    "img": "/images/showcase/venumfight-com-ph.webp"
+  },
+  {
+    "slug": "hmnstudio-com",
+    "name": "HMN Studio",
+    "url": "https://www.hmnstudio.com/",
+    "category": "Electronics",
+    "text": "Earbuds, smartwatches and accessories",
+    "theme": "cello",
+    "img": "/images/showcase/hmnstudio-com.webp"
+  },
+  {
+    "slug": "mtcdisplay-com",
+    "name": "MTC Display",
+    "url": "https://mtcdisplay.com/",
+    "category": "Business",
+    "text": "Flags, tents and trade show displays",
+    "theme": "viola",
+    "img": "/images/showcase/mtcdisplay-com.webp"
+  },
+  {
+    "slug": "avant-gardecollege-ca",
+    "name": "Avant-Garde College",
+    "url": "https://www.avant-gardecollege.ca/",
+    "category": "Beauty",
+    "text": "Beauty college and retail outlet",
+    "theme": "viola",
+    "img": "/images/showcase/avant-gardecollege-ca.webp"
+  },
+  {
+    "slug": "alasil-ae",
+    "name": "alAsil",
+    "url": "https://alasil.ae/",
+    "category": "Electronics",
+    "text": "Genuine Apple and tech products in Dubai",
+    "theme": "veena",
+    "img": "/images/showcase/alasil-ae.webp"
+  },
+  {
+    "slug": "fldatalogger-com",
+    "name": "Freshliance",
+    "url": "https://www.fldatalogger.com/",
+    "category": "Electronics",
+    "text": "Temperature and humidity data loggers",
+    "theme": "viola",
+    "img": "/images/showcase/fldatalogger-com.webp"
+  },
+  {
+    "slug": "aoodorshop-com",
+    "name": "Aoodor",
+    "url": "https://www.aoodorshop.com/",
+    "category": "Home",
+    "text": "Outdoor furniture, gazebos and garden beds",
+    "theme": "veena",
+    "img": "/images/showcase/aoodorshop-com.webp"
+  },
+  {
+    "slug": "yixingteapot-art",
+    "name": "SiYuTao Teapot",
+    "url": "https://yixingteapot.art/",
+    "category": "Home",
+    "text": "Handcrafted Yixing clay teapots",
+    "theme": "viola",
+    "img": "/images/showcase/yixingteapot-art.webp"
+  },
+  {
+    "slug": "sangalifelab-store",
+    "name": "SANGA LIFE LAB.",
+    "url": "https://sangalifelab.store/",
+    "category": "Fashion",
+    "text": "Kyoto Sanga F.C. lifestyle apparel",
+    "theme": "cello",
+    "img": "/images/showcase/sangalifelab-store.webp"
+  },
+  {
+    "slug": "cocomelody-com",
+    "name": "Cocomelody",
+    "url": "https://www.cocomelody.com/",
+    "category": "Fashion",
+    "text": "Wedding gowns and bridesmaid dresses",
+    "theme": "veena",
+    "img": "/images/showcase/cocomelody-com.webp"
+  },
+  {
+    "slug": "aghaso-com",
+    "name": "Aghaso",
+    "url": "https://aghaso.com/",
+    "category": "Electronics",
+    "text": "Kitchen appliances and smart TVs",
+    "theme": "veena",
+    "img": "/images/showcase/aghaso-com.webp"
+  },
+  {
+    "slug": "greenice-be",
+    "name": "Green ICE",
+    "url": "https://www.greenice.be/",
+    "category": "Fashion",
+    "text": "Trendy clothing for women",
+    "theme": "veena",
+    "img": "/images/showcase/greenice-be.webp"
+  },
+  {
+    "slug": "indigosports-es",
+    "name": "Indigo Sports",
+    "url": "https://indigosports.es/",
+    "category": "Sports",
+    "text": "Rhythmic gymnastics, swimming and fitness",
+    "theme": "veena",
+    "img": "/images/showcase/indigosports-es.webp"
+  },
+  {
+    "slug": "isiro-ca",
+    "name": "Isiro Canada",
+    "url": "https://isiro.ca/",
+    "category": "Fashion",
+    "text": "Genuine leather bags and accessories",
+    "theme": "viola",
+    "img": "/images/showcase/isiro-ca.webp"
+  },
+  {
+    "slug": "marshmallowstore-nl",
+    "name": "Marshmallow Store",
+    "url": "https://marshmallowstore.nl/",
+    "category": "Food & Drink",
+    "text": "Handmade gourmet marshmallows",
+    "theme": "viola",
+    "img": "/images/showcase/marshmallowstore-nl.webp"
+  },
+  {
+    "slug": "bunkerkings-com",
+    "name": "Bunkerkings",
+    "url": "https://www.bunkerkings.com/",
+    "category": "Sports",
+    "text": "Paintball gear and apparel",
+    "theme": "veena",
+    "img": "/images/showcase/bunkerkings-com.webp"
+  },
+  {
+    "slug": "skylinemobile-co-nz",
+    "name": "Skyline Mobile",
+    "url": "https://www.skylinemobile.co.nz/",
+    "category": "Electronics",
+    "text": "Phone accessories and repair parts",
+    "theme": "cello",
+    "img": "/images/showcase/skylinemobile-co-nz.webp"
+  },
+  {
+    "slug": "therailroadsock-com",
+    "name": "Railroad Sock",
+    "url": "https://www.therailroadsock.com/",
+    "category": "Fashion",
+    "text": "American-made work and sports socks",
+    "theme": "veena",
+    "img": "/images/showcase/therailroadsock-com.webp"
+  },
+  {
+    "slug": "latitudewine-co-uk",
+    "name": "Latitude Wine & Liquor",
+    "url": "https://latitudewine.co.uk/",
+    "category": "Food & Drink",
+    "text": "Wine and spirits specialist in Leeds",
+    "theme": "viola",
+    "img": "/images/showcase/latitudewine-co-uk.webp"
+  },
+  {
+    "slug": "tooloemkr-com",
+    "name": "Shanying Tools",
+    "url": "https://tooloemkr.com/",
+    "category": "Business",
+    "text": "CNC milling and turning tools",
+    "theme": "veena",
+    "img": "/images/showcase/tooloemkr-com.webp"
+  },
+  {
+    "slug": "cs-phone-de",
+    "name": "CS-Phone",
+    "url": "https://cs-phone.de/",
+    "category": "Electronics",
+    "text": "Refurbished iPhones in Hamburg",
+    "theme": "cello",
+    "img": "/images/showcase/cs-phone-de.webp"
+  },
+  {
+    "slug": "sneaxx-com",
+    "name": "Sneaxx",
+    "url": "https://sneaxx.com/",
+    "category": "Fashion",
+    "text": "Authentic sneakers and streetwear",
+    "theme": "viola",
+    "img": "/images/showcase/sneaxx-com.webp"
+  },
+  {
+    "slug": "gsmsno-myshopify-com",
+    "name": "GSM Mobileservice",
+    "url": "https://gsmsno.myshopify.com/",
+    "category": "Electronics",
+    "text": "Apple repairs and original parts",
+    "theme": "veena",
+    "img": "/images/showcase/gsmsno-myshopify-com.webp"
+  },
+  {
+    "slug": "gooddiy-com",
+    "name": "GoodDiy",
+    "url": "https://www.gooddiy.com/",
+    "category": "Jewelry",
+    "text": "Wholesale jewelry supplies and findings",
+    "theme": "veena",
+    "img": "/images/showcase/gooddiy-com.webp"
+  },
+  {
+    "slug": "babytop-online",
+    "name": "Babytop",
+    "url": "https://babytop.online/",
+    "category": "Home",
+    "text": "Baby changers, gifts and birth lists",
+    "theme": "veena",
+    "img": "/images/showcase/babytop-online.webp"
+  },
+  {
+    "slug": "pathen-pl",
+    "name": "PATHEN",
+    "url": "https://pathen.pl/",
+    "category": "Electronics",
+    "text": "RGB lighting and smart home gear",
+    "theme": "veena",
+    "img": "/images/showcase/pathen-pl.webp"
+  },
+  {
+    "slug": "jqgolf-ca",
+    "name": "JQ Golf",
+    "url": "https://www.jqgolf.ca/",
+    "category": "Sports",
+    "text": "Matching golf clothing for families",
+    "theme": "viola",
+    "img": "/images/showcase/jqgolf-ca.webp"
+  },
+  {
+    "slug": "gregsgameshop-com",
+    "name": "Greg's Game Shop",
+    "url": "https://gregsgameshop.com/",
+    "category": "Hobbies",
+    "text": "Pokémon cards and sealed products",
+    "theme": "veena",
+    "img": "/images/showcase/gregsgameshop-com.webp"
+  },
+  {
+    "slug": "rustydc-co-nz",
+    "name": "Rusty Deer Creations",
+    "url": "https://rustydc.co.nz/",
+    "category": "Home",
+    "text": "Corten steel garden sculptures",
+    "theme": "veena",
+    "img": "/images/showcase/rustydc-co-nz.webp"
+  },
+  {
+    "slug": "violinshoptampa-com",
+    "name": "Violin Shop Tampa",
+    "url": "https://violinshoptampa.com/",
+    "category": "Hobbies",
+    "text": "Violins, violas and cellos",
+    "theme": "viola",
+    "img": "/images/showcase/violinshoptampa-com.webp"
+  },
+  {
+    "slug": "makerlab-ph",
+    "name": "Makerlab PH",
+    "url": "https://makerlab.ph/",
+    "category": "Electronics",
+    "text": "3D printers, filament and maker kits",
+    "theme": "veena",
+    "img": "/images/showcase/makerlab-ph.webp"
+  },
+  {
+    "slug": "artista-artigiano-com",
+    "name": "Artista Artigiano",
+    "url": "https://artista-artigiano.com/",
+    "category": "Gifts & Cards",
+    "text": "Handmade wood and ceramic gifts",
+    "theme": "veena",
+    "img": "/images/showcase/artista-artigiano-com.webp"
+  },
+  {
+    "slug": "sweethogar-cl",
+    "name": "Sweet Hogar",
+    "url": "https://sweethogar.cl/",
+    "category": "Home",
+    "text": "Furniture and home decor in Chile",
+    "theme": "veena",
+    "img": "/images/showcase/sweethogar-cl.webp"
+  },
+  {
+    "slug": "hugmietoys-ie",
+    "name": "HugmieToys",
+    "url": "https://hugmietoys.ie/",
+    "category": "Hobbies",
+    "text": "Kids toys, RC vehicles and games",
+    "theme": "viola",
+    "img": "/images/showcase/hugmietoys-ie.webp"
+  },
+  {
+    "slug": "voyageoslo-no",
+    "name": "Voyage",
+    "url": "https://voyageoslo.no/",
+    "category": "Fashion",
+    "text": "Scandinavian womenswear boutique",
+    "theme": "viola",
+    "img": "/images/showcase/voyageoslo-no.webp"
+  },
+  {
+    "slug": "cerwinvega-com",
+    "name": "Cerwin-Vega",
+    "url": "https://cerwinvega.com/",
+    "category": "Electronics",
+    "text": "Speakers, subwoofers and amplifiers",
+    "theme": "veena",
+    "img": "/images/showcase/cerwinvega-com.webp"
+  },
+  {
+    "slug": "lzgosports-com",
+    "name": "LZGO",
+    "url": "https://lzgosports.com/",
+    "category": "Electronics",
+    "text": "Custom phone cases and licensed designs",
+    "theme": "veena",
+    "img": "/images/showcase/lzgosports-com.webp"
+  },
+  {
+    "slug": "vaughansports-co-nz",
+    "name": "Vaughan Sports",
+    "url": "https://www.vaughansports.co.nz/",
+    "category": "Sports",
+    "text": "Sporting and outdoor equipment",
+    "theme": "viola",
+    "img": "/images/showcase/vaughansports-co-nz.webp"
+  },
+  {
+    "slug": "southstardrug-com-ph",
+    "name": "Southstar Drug",
+    "url": "https://southstardrug.com.ph/",
+    "category": "Beauty",
+    "text": "Pharmacy, vitamins and health essentials",
+    "theme": "veena",
+    "img": "/images/showcase/southstardrug-com-ph.webp"
+  },
+  {
+    "slug": "plrtemplatesbyrm-com",
+    "name": "The Digital Creations Vault",
+    "url": "https://plrtemplatesbyrm.com/",
+    "category": "Business",
+    "text": "PLR digital templates and planners",
+    "theme": "veena",
+    "img": "/images/showcase/plrtemplatesbyrm-com.webp"
+  },
+  {
+    "slug": "irasshai-co",
+    "name": "IRASSHAi",
+    "url": "https://irasshai.co/",
+    "category": "Food & Drink",
+    "text": "Japanese groceries and kitchenware in Paris",
+    "theme": "cello",
+    "img": "/images/showcase/irasshai-co.webp"
+  },
+  {
+    "slug": "tiapinashop-store",
+    "name": "Tia Pina Shop",
+    "url": "https://tiapinashop.store/",
+    "category": "Beauty",
+    "text": "Colombian shapewear and wellness",
+    "theme": "veena",
+    "img": "/images/showcase/tiapinashop-store.webp"
+  },
+  {
+    "slug": "vaiges-com",
+    "name": "VAIGE",
+    "url": "https://vaiges.com/",
+    "category": "Jewelry",
+    "text": "Classic and vintage-inspired jewelry",
+    "theme": "viola",
+    "img": "/images/showcase/vaiges-com.webp"
+  },
+  {
+    "slug": "ngb-battery-com",
+    "name": "NGB Battery",
+    "url": "https://ngb-battery.com/",
+    "category": "Automotive",
+    "text": "Car, motorbike and leisure batteries",
+    "theme": "veena",
+    "img": "/images/showcase/ngb-battery-com.webp"
+  },
+  {
+    "slug": "aachifoods-com",
+    "name": "Aachi Foods",
+    "url": "https://aachifoods.com/",
+    "category": "Food & Drink",
+    "text": "Indian spices and ready-to-eat meals",
+    "theme": "viola",
+    "img": "/images/showcase/aachifoods-com.webp"
+  },
+  {
+    "slug": "ddschoolofrealestate-com",
+    "name": "D&D School of Real Estate",
+    "url": "https://ddschoolofrealestate.com/",
+    "category": "Business",
+    "text": "Real estate licensing courses",
+    "theme": "veena",
+    "img": "/images/showcase/ddschoolofrealestate-com.webp"
+  },
+  {
+    "slug": "torqueindia-co",
+    "name": "Torque India",
+    "url": "https://torqueindia.co/",
+    "category": "Home",
+    "text": "Sofas, recliners and furniture",
+    "theme": "viola",
+    "img": "/images/showcase/torqueindia-co.webp"
+  },
+  {
+    "slug": "flashuniforms-com-au",
+    "name": "Flash Uniforms",
+    "url": "https://flashuniforms.com.au/",
+    "category": "Fashion",
+    "text": "Custom workwear and scrubs",
+    "theme": "koto",
+    "img": "/images/showcase/flashuniforms-com-au.webp"
+  },
+  {
+    "slug": "folkbazar-com",
+    "name": "Folk Bazar",
+    "url": "https://folkbazar.com/",
+    "category": "Fashion",
+    "text": "Tibetan and Himalayan clothing and goods",
+    "theme": "viola",
+    "img": "/images/showcase/folkbazar-com.webp"
+  },
+  {
+    "slug": "cncrouterbits-com-au",
+    "name": "CNC Router Bits",
+    "url": "https://cncrouterbits.com.au/",
+    "category": "Business",
+    "text": "Router bits and CNC cutters",
+    "theme": "veena",
+    "img": "/images/showcase/cncrouterbits-com-au.webp"
+  },
+  {
+    "slug": "frutodearte-com-br",
+    "name": "Fruto de Arte",
+    "url": "https://frutodearte.com.br/",
+    "category": "Crafts",
+    "text": "Art supplies, paints and brushes",
+    "theme": "veena",
+    "img": "/images/showcase/frutodearte-com-br.webp"
+  },
+  {
+    "slug": "mrbedgroup-com",
+    "name": "Mr. Bed",
+    "url": "https://mrbedgroup.com/",
+    "category": "Home",
+    "text": "Beds, furniture and interior design",
+    "theme": "veena",
+    "img": "/images/showcase/mrbedgroup-com.webp"
+  },
+  {
+    "slug": "hide-to-tide-myshopify-com",
+    "name": "Hide to Tide",
+    "url": "https://hide-to-tide.myshopify.com/",
+    "category": "Fashion",
+    "text": "Western workshirts for the family",
+    "theme": "viola",
+    "img": "/images/showcase/hide-to-tide-myshopify-com.webp"
+  },
+  {
+    "slug": "shop-se-bertazzoni-com",
+    "name": "Bertazzoni SE",
+    "url": "https://shop-se.bertazzoni.com/",
+    "category": "Home",
+    "text": "Cooking appliance parts and accessories",
+    "theme": "veena",
+    "img": "/images/showcase/shop-se-bertazzoni-com.webp"
+  },
+  {
+    "slug": "wefood-com-tr",
+    "name": "Wefood",
+    "url": "https://wefood.com.tr/",
+    "category": "Food & Drink",
+    "text": "Clean-label, gluten-free snacks",
+    "theme": "viola",
+    "img": "/images/showcase/wefood-com-tr.webp"
+  },
+  {
+    "slug": "acidulhialuronic-ro",
+    "name": "Acid Hialuronic",
+    "url": "https://acidulhialuronic.ro/",
+    "category": "Beauty",
+    "text": "Hyaluronic fillers and aesthetic supplies",
+    "theme": "veena",
+    "img": "/images/showcase/acidulhialuronic-ro.webp"
+  },
+  {
+    "slug": "sharmayu-com",
+    "name": "Sharmayu",
+    "url": "https://sharmayu.com/",
+    "category": "Beauty",
+    "text": "Ayurvedic supplements and skincare",
+    "theme": "veena",
+    "img": "/images/showcase/sharmayu-com.webp"
+  },
+  {
+    "slug": "chenza-cl",
+    "name": "Chenza",
+    "url": "https://chenza.cl/",
+    "category": "Jewelry",
+    "text": "Necklaces, earrings and fine jewelry",
+    "theme": "piano",
+    "img": "/images/showcase/chenza-cl.webp"
+  },
+  {
+    "slug": "thegamecollective-com-br",
+    "name": "The Game",
+    "url": "https://thegamecollective.com.br/",
+    "category": "Fashion",
+    "text": "Streetwear and sneakers in Brazil",
+    "theme": "viola",
+    "img": "/images/showcase/thegamecollective-com-br.webp"
+  },
+  {
+    "slug": "ki-zai-com",
+    "name": "Kizai Gakki",
+    "url": "https://ki-zai.com/",
+    "category": "Hobbies",
+    "text": "Guitar picks, strings and music gear",
+    "theme": "veena",
+    "img": "/images/showcase/ki-zai-com.webp"
+  },
+  {
+    "slug": "hellosilky-com",
+    "name": "Hello Silky",
+    "url": "https://www.hellosilky.com/",
+    "category": "Beauty",
+    "text": "IPL hair removal and LED skincare",
+    "theme": "piano",
+    "img": "/images/showcase/hellosilky-com.webp"
+  },
+  {
+    "slug": "homestedt-com",
+    "name": "Homestedt",
+    "url": "https://homestedt.com/",
+    "category": "Home",
+    "text": "Home decor, design and gifts",
+    "theme": "viola",
+    "img": "/images/showcase/homestedt-com.webp"
+  },
+  {
+    "slug": "aha-superstore-com",
+    "name": "AHA Superstore",
+    "url": "https://aha-superstore.com/",
+    "category": "Sports",
+    "text": "Hoverboards, helmets and e-bikes",
+    "theme": "veena",
+    "img": "/images/showcase/aha-superstore-com.webp"
+  },
+  {
+    "slug": "beautyboxjo-com",
+    "name": "Beauty Box",
+    "url": "https://beautyboxjo.com/",
+    "category": "Beauty",
+    "text": "Cosmetics and perfumes in Jordan",
+    "theme": "veena",
+    "img": "/images/showcase/beautyboxjo-com.webp"
+  },
+  {
+    "slug": "vikingtattooshop-com",
+    "name": "Viking Tattoo Shop",
+    "url": "https://vikingtattooshop.com/",
+    "category": "Business",
+    "text": "Tattoo inks, machines and supplies",
+    "theme": "veena",
+    "img": "/images/showcase/vikingtattooshop-com.webp"
+  },
+  {
+    "slug": "cartusprint-ro",
+    "name": "Cartus Print",
+    "url": "https://cartusprint.ro/",
+    "category": "Electronics",
+    "text": "Ink cartridges and toner",
+    "theme": "veena",
+    "img": "/images/showcase/cartusprint-ro.webp"
+  },
+  {
+    "slug": "biomaplants-com",
+    "name": "Bioma Plants",
+    "url": "https://biomaplants.com/",
+    "category": "Home",
+    "text": "Indoor and outdoor plants and pots",
+    "theme": "viola",
+    "img": "/images/showcase/biomaplants-com.webp"
+  },
+  {
+    "slug": "escobarvapeshop-co-uk",
+    "name": "Escobar Vape Shop",
+    "url": "https://www.escobarvapeshop.co.uk/",
+    "category": "Vape & Hemp",
+    "text": "Vape kits, e-liquids and pods",
+    "theme": "veena",
+    "img": "/images/showcase/escobarvapeshop-co-uk.webp"
+  },
+  {
+    "slug": "theaceofvapez-myshopify-com",
+    "name": "The Ace of Vapez",
+    "url": "https://new-distro-build.myshopify.com/",
+    "category": "Vape & Hemp",
+    "text": "Wholesale e-liquids and vape hardware",
+    "theme": "veena",
+    "img": "/images/showcase/theaceofvapez-myshopify-com.webp"
+  },
+  {
+    "slug": "25hourfarms-com",
+    "name": "25 Hour Farms",
+    "url": "https://25hourfarms.com/",
+    "category": "Vape & Hemp",
+    "text": "Hemp flower and hemp-derived products",
+    "theme": "piano",
+    "img": "/images/showcase/25hourfarms-com.webp"
+  },
+  {
+    "slug": "spiceandtea-com",
+    "name": "The Spice & Tea Exchange",
+    "url": "https://www.spiceandtea.com/",
+    "category": "Food & Drink",
+    "text": "Gourmet spices, teas and seasonings",
+    "theme": "viola",
+    "img": "/images/showcase/spiceandtea-com.webp"
+  },
+  {
+    "slug": "winzzguitars-com",
+    "name": "Winzz Guitars",
+    "url": "https://www.winzzguitars.com/",
+    "category": "Hobbies",
+    "text": "Guitars, ukuleles and accessories",
+    "theme": "veena",
+    "img": "/images/showcase/winzzguitars-com.webp"
+  },
+  {
+    "slug": "novelbox-com",
+    "name": "Novel Box",
+    "url": "https://www.novelbox.com/",
+    "category": "Business",
+    "text": "Wholesale jewelry boxes and displays",
+    "theme": "viola",
+    "img": "/images/showcase/novelbox-com.webp"
+  },
+  {
+    "slug": "jpcomputersindia-in",
+    "name": "JP Computers India",
+    "url": "https://jpcomputersindia.in/",
+    "category": "Electronics",
+    "text": "Refurbished laptops and desktops",
+    "theme": "veena",
+    "img": "/images/showcase/jpcomputersindia-in.webp"
+  },
+  {
+    "slug": "store-spikeybits-com",
+    "name": "Spikey Bits",
+    "url": "https://store.spikeybits.com/",
+    "category": "Hobbies",
+    "text": "Warhammer miniatures mystery boxes",
+    "theme": "veena",
+    "img": "/images/showcase/store-spikeybits-com.webp"
+  },
+  {
+    "slug": "onlinecoinsandcollectables-com-au",
+    "name": "Online Coins and Collectables",
+    "url": "https://www.onlinecoinsandcollectables.com.au/",
+    "category": "Hobbies",
+    "text": "Coins, banknotes and trading cards",
+    "theme": "viola",
+    "img": "/images/showcase/onlinecoinsandcollectables-com-au.webp"
+  },
+  {
+    "slug": "malikgmbh-de",
+    "name": "Malik GmbH",
+    "url": "https://malikgmbh.de/",
+    "category": "Business",
+    "text": "Packaging and supplies for restaurants",
+    "theme": "viola",
+    "img": "/images/showcase/malikgmbh-de.webp"
+  },
+  {
+    "slug": "solux-energy",
+    "name": "Solux",
+    "url": "https://solux.energy/",
+    "category": "Electronics",
+    "text": "Solar panels, inverters and batteries",
+    "theme": "veena",
+    "img": "/images/showcase/solux-energy.webp"
+  },
+  {
+    "slug": "factorybox-in",
+    "name": "Factory Box",
+    "url": "https://factorybox.in/",
+    "category": "Electronics",
+    "text": "New and refurbished mobile phones",
+    "theme": "cello",
+    "img": "/images/showcase/factorybox-in.webp"
+  },
+  {
+    "slug": "armateqapparel-com",
+    "name": "ARMATEQ",
+    "url": "https://armateqapparel.com/",
+    "category": "Sports",
+    "text": "Technical horse riding apparel",
+    "theme": "piano",
+    "img": "/images/showcase/armateqapparel-com.webp"
+  },
+  {
+    "slug": "stockpinturas-com",
+    "name": "Stockpinturas",
+    "url": "https://stockpinturas.com/",
+    "category": "Home",
+    "text": "Paint, tools and building supplies",
+    "theme": "veena",
+    "img": "/images/showcase/stockpinturas-com.webp"
+  },
+  {
+    "slug": "hopscotchstore-com",
+    "name": "Hopscotch Children's Store",
+    "url": "https://www.hopscotchstore.com/",
+    "category": "Hobbies",
+    "text": "Kids toys, books, games and baby gifts",
+    "theme": "viola",
+    "img": "/images/showcase/hopscotchstore-com.webp"
+  },
+  {
+    "slug": "wowomart-com",
+    "name": "Wowomart",
+    "url": "https://www.wowomart.com/",
+    "category": "Electronics",
+    "text": "Thermal and label printers for business",
+    "theme": "cello",
+    "img": "/images/showcase/wowomart-com.webp"
+  },
+  {
+    "slug": "roycebridal-com",
+    "name": "Royce Bridal",
+    "url": "https://www.roycebridal.com/",
+    "category": "Fashion",
+    "text": "Custom wedding and evening dresses",
+    "theme": "veena",
+    "img": "/images/showcase/roycebridal-com.webp"
+  },
+  {
+    "slug": "custobera-com",
+    "name": "Custobera",
+    "url": "https://custobera.com/",
+    "category": "Fashion",
+    "text": "Custom t-shirt and apparel printing",
+    "theme": "veena",
+    "img": "/images/showcase/custobera-com.webp"
+  },
+  {
+    "slug": "vapewholesalesupplies-co-uk",
+    "name": "Vape Wholesale Supplies",
+    "url": "https://www.vapewholesalesupplies.co.uk/",
+    "category": "Vape & Hemp",
+    "text": "Wholesale vape kits, pods and e-liquids",
+    "theme": "veena",
+    "img": "/images/showcase/vapewholesalesupplies-co-uk.webp"
+  },
+  {
+    "slug": "darelooks-com",
+    "name": "Darelooks",
+    "url": "https://darelooks.com/",
+    "category": "Fashion",
+    "text": "Blazers, suits and accessories",
+    "theme": "viola",
+    "img": "/images/showcase/darelooks-com.webp"
+  },
+  {
+    "slug": "dubai-shurfan-net",
+    "name": "Shurfan Perfumes UAE",
+    "url": "https://dubai.shurfan.net/",
+    "category": "Beauty",
+    "text": "Perfumes, oud, musk and bakhoor",
+    "theme": "veena",
+    "img": "/images/showcase/dubai-shurfan-net.webp"
+  },
+  {
+    "slug": "j9distribuciones-com",
+    "name": "J9 Distribuciones",
+    "url": "https://j9distribuciones.com/",
+    "category": "Electronics",
+    "text": "TVs, phones and home appliances",
+    "theme": "veena",
+    "img": "/images/showcase/j9distribuciones-com.webp"
+  },
+  {
+    "slug": "ezsmoke-ie",
+    "name": "ezSmoke.ie",
+    "url": "https://ezsmoke.ie/",
+    "category": "Vape & Hemp",
+    "text": "E-cigarette kits, e-liquids and coils",
+    "theme": "veena",
+    "img": "/images/showcase/ezsmoke-ie.webp"
+  },
+  {
+    "slug": "bakerandmaker-com",
+    "name": "Baker and Maker",
+    "url": "https://www.bakerandmaker.com/",
+    "category": "Crafts",
+    "text": "Baking accessories and party decor",
+    "theme": "viola",
+    "img": "/images/showcase/bakerandmaker-com.webp"
+  },
+  {
+    "slug": "casacomce-com-br",
+    "name": "Casacomcê",
+    "url": "https://casacomce.com.br/",
+    "category": "Home",
+    "text": "Luxury kitchen appliances in Brazil",
+    "theme": "viola",
+    "img": "/images/showcase/casacomce-com-br.webp"
+  },
+  {
+    "slug": "totebox-co-uk",
+    "name": "Totebox",
+    "url": "https://www.totebox.co.uk/",
+    "category": "Business",
+    "text": "Plastic storage boxes, crates and pallets",
+    "theme": "cello",
+    "img": "/images/showcase/totebox-co-uk.webp"
+  },
+  {
+    "slug": "puntolimpieza-cl",
+    "name": "Puntolimpieza",
+    "url": "https://puntolimpieza.cl/",
+    "category": "Home",
+    "text": "Cleaning and household supplies in Chile",
+    "theme": "veena",
+    "img": "/images/showcase/puntolimpieza-cl.webp"
+  },
+  {
+    "slug": "shop-sweetnfun-com",
+    "name": "Sweet N Fun",
+    "url": "https://shop.sweetnfun.com/",
+    "category": "Food & Drink",
+    "text": "Novelty candy and gummy sushi",
+    "theme": "cello",
+    "img": "/images/showcase/shop-sweetnfun-com.webp"
+  },
+  {
+    "slug": "nickstonshop-myshopify-com",
+    "name": "NICKSTON",
+    "url": "https://nickstonshop.myshopify.com/",
+    "category": "Electronics",
+    "text": "Smartwatch bands and accessories",
+    "theme": "veena",
+    "img": "/images/showcase/nickstonshop-myshopify-com.webp"
+  },
+  {
+    "slug": "joyliveparts-com",
+    "name": "Joylive Parts",
+    "url": "https://joyliveparts.com/",
+    "category": "Business",
+    "text": "Elevator and escalator components",
+    "theme": "veena",
+    "img": "/images/showcase/joyliveparts-com.webp"
+  },
+  {
+    "slug": "printpop-ro",
+    "name": "PrintPop",
+    "url": "https://www.printpop.ro/",
+    "category": "Gifts & Cards",
+    "text": "Personalised mugs, prints and gifts",
+    "theme": "koto",
+    "img": "/images/showcase/printpop-ro.webp"
+  },
+  {
+    "slug": "macelleriadacarlo-it",
+    "name": "Macelleria da Carlo",
+    "url": "https://macelleriadacarlo.it/",
+    "category": "Food & Drink",
+    "text": "Dry-aged beef and premium meat cuts",
+    "theme": "viola",
+    "img": "/images/showcase/macelleriadacarlo-it.webp"
+  },
+  {
+    "slug": "greentokri-com",
+    "name": "GreenTokri",
+    "url": "https://greentokri.com/",
+    "category": "Food & Drink",
+    "text": "Fresh hydroponic vegetables in Pune",
+    "theme": "viola",
+    "img": "/images/showcase/greentokri-com.webp"
+  },
+  {
+    "slug": "saborholistico-com",
+    "name": "SaborHolistico",
+    "url": "https://saborholistico.com/",
+    "category": "Beauty",
+    "text": "Nutrition coaching and supplements",
+    "theme": "viola",
+    "img": "/images/showcase/saborholistico-com.webp"
+  },
+  {
+    "slug": "acoinnumizmatyka-pl",
+    "name": "Acoin Numizmatyka",
+    "url": "https://acoinnumizmatyka.pl/",
+    "category": "Hobbies",
+    "text": "Collectable and gold coins in Warsaw",
+    "theme": "veena",
+    "img": "/images/showcase/acoinnumizmatyka-pl.webp"
+  },
+  {
+    "slug": "bargainshore-com",
+    "name": "Bargainshore",
+    "url": "https://bargainshore.com/",
+    "category": "Automotive",
+    "text": "Batteries, chargers and marine supplies",
+    "theme": "koto",
+    "img": "/images/showcase/bargainshore-com.webp"
+  },
+  {
+    "slug": "lqe-electronics-com",
+    "name": "LQE Electronics",
+    "url": "https://lqe-electronics.com/",
+    "category": "Electronics",
+    "text": "Laptops, printers and office tech",
+    "theme": "veena",
+    "img": "/images/showcase/lqe-electronics-com.webp"
+  },
+  {
+    "slug": "abedtahan-com",
+    "name": "Abed Tahan",
+    "url": "https://abedtahan.com/",
+    "category": "Electronics",
+    "text": "Electronics and appliances in Lebanon",
+    "theme": "veena",
+    "img": "/images/showcase/abedtahan-com.webp"
+  },
+  {
+    "slug": "saifalnajmi-com",
+    "name": "Saif Al Najmi",
+    "url": "https://www.saifalnajmi.com/",
+    "category": "Electronics",
+    "text": "Gadgets, car and phone accessories",
+    "theme": "koto",
+    "img": "/images/showcase/saifalnajmi-com.webp"
+  },
+  {
+    "slug": "bizu-ph",
+    "name": "Bizu Patisserie",
+    "url": "https://bizu.ph/",
+    "category": "Food & Drink",
+    "text": "Cakes, macarons and party trays",
+    "theme": "veena",
+    "img": "/images/showcase/bizu-ph.webp"
+  },
+  {
+    "slug": "betterhouseware-com",
+    "name": "Better Houseware",
+    "url": "https://betterhouseware.com/",
+    "category": "Home",
+    "text": "Kitchen, sink and bath essentials",
+    "theme": "viola",
+    "img": "/images/showcase/betterhouseware-com.webp"
+  },
+  {
+    "slug": "itscanvascase-com",
+    "name": "Canvas Case",
+    "url": "https://itscanvascase.com/",
+    "category": "Electronics",
+    "text": "E-ink phone cases and accessories",
+    "theme": "veena",
+    "img": "/images/showcase/itscanvascase-com.webp"
+  },
+  {
+    "slug": "zipnorth-com",
+    "name": "Zip North",
+    "url": "https://zipnorth.com/",
+    "category": "Automotive",
+    "text": "Kart parts, engines and racewear",
+    "theme": "viola",
+    "img": "/images/showcase/zipnorth-com.webp"
+  },
+  {
+    "slug": "nostalgicvideogames-com",
+    "name": "Nostalgic Video Games",
+    "url": "https://nostalgicvideogames.com/",
+    "category": "Hobbies",
+    "text": "Retro video games and consoles",
+    "theme": "veena",
+    "img": "/images/showcase/nostalgicvideogames-com.webp"
+  },
+  {
+    "slug": "stradaledesign-com",
+    "name": "Stradale Design",
+    "url": "https://stradaledesign.com/",
+    "category": "Automotive",
+    "text": "Carbon fibre aero parts for BMW and Honda",
+    "theme": "veena",
+    "img": "/images/showcase/stradaledesign-com.webp"
+  },
+  {
+    "slug": "freedomflagandpole-com",
+    "name": "Freedom Flag and Pole",
+    "url": "https://freedomflagandpole.com/",
+    "category": "Home",
+    "text": "American flags and flagpoles",
+    "theme": "koto",
+    "img": "/images/showcase/freedomflagandpole-com.webp"
+  },
+  {
+    "slug": "totalsecurityequipment-com-au",
+    "name": "Total Security Equipment",
+    "url": "https://totalsecurityequipment.com.au/",
+    "category": "Electronics",
+    "text": "CCTV, access control and networking",
+    "theme": "veena",
+    "img": "/images/showcase/totalsecurityequipment-com-au.webp"
+  },
+  {
+    "slug": "bashabites-ca",
+    "name": "Basha Bites",
+    "url": "https://bashabites.ca/",
+    "category": "Food & Drink",
+    "text": "Shawarma restaurant in Calgary",
+    "theme": "veena",
+    "img": "/images/showcase/bashabites-ca.webp"
+  },
+  {
+    "slug": "wildgrafico-com",
+    "name": "Wild Grafico",
+    "url": "https://wildgrafico.com/",
+    "category": "Home",
+    "text": "Framed photo prints and wall art",
+    "theme": "piano",
+    "img": "/images/showcase/wildgrafico-com.webp"
+  },
+  {
+    "slug": "lorium-co-uk",
+    "name": "L'orium Gift Shop",
+    "url": "https://lorium.co.uk/",
+    "category": "Gifts & Cards",
+    "text": "Licensed giftware and collectable figurines",
+    "theme": "veena",
+    "img": "/images/showcase/lorium-co-uk.webp"
+  },
+  {
+    "slug": "sportisimo-mx",
+    "name": "Sportisimo",
+    "url": "https://www.sportisimo.mx/",
+    "category": "Sports",
+    "text": "Fitness and training gear in Mexico",
+    "theme": "veena",
+    "img": "/images/showcase/sportisimo-mx.webp"
+  },
+  {
+    "slug": "tattooboutique-co-uk",
+    "name": "Tattoo Boutique",
+    "url": "https://tattooboutique.co.uk/",
+    "category": "Business",
+    "text": "Tattoo inks, cartridges and machines",
+    "theme": "koto",
+    "img": "/images/showcase/tattooboutique-co-uk.webp"
+  },
+  {
+    "slug": "homitage-com",
+    "name": "Homitage",
+    "url": "https://homitage.com/",
+    "category": "Home",
+    "text": "African heritage wall art and decor",
+    "theme": "veena",
+    "img": "/images/showcase/homitage-com.webp"
+  },
+  {
+    "slug": "sitandspinrecords-com",
+    "name": "Sit and Spin Records",
+    "url": "https://sitandspinrecords.com/",
+    "category": "Hobbies",
+    "text": "Vinyl records, CDs and tapes in Philadelphia",
+    "theme": "veena",
+    "img": "/images/showcase/sitandspinrecords-com.webp"
+  },
+  {
+    "slug": "pearjewels-com-au",
+    "name": "PearJewels Australia",
+    "url": "https://pearjewels.com.au/",
+    "category": "Jewelry",
+    "text": "Lab-grown diamond rings and jewellery",
+    "theme": "cello",
+    "img": "/images/showcase/pearjewels-com-au.webp"
+  },
+  {
+    "slug": "indiepubs-co-uk",
+    "name": "IndiePubs UK",
+    "url": "https://indiepubs.co.uk/",
+    "category": "Hobbies",
+    "text": "Books from independent publishers",
+    "theme": "cello",
+    "img": "/images/showcase/indiepubs-co-uk.webp"
+  },
+  {
+    "slug": "vitamincenter-it",
+    "name": "Vitamincenter",
+    "url": "https://www.vitamincenter.it/",
+    "category": "Sports",
+    "text": "Sports nutrition and supplements in Italy",
+    "theme": "veena",
+    "img": "/images/showcase/vitamincenter-it.webp"
+  },
+  {
+    "slug": "classiccarperformance-com",
+    "name": "Classic Car Performance",
+    "url": "https://www.classiccarperformance.com/",
+    "category": "Automotive",
+    "text": "Wire wheels and parts for classic cars",
+    "theme": "veena",
+    "img": "/images/showcase/classiccarperformance-com.webp"
+  },
+  {
+    "slug": "ohyeahcosmetics-pt",
+    "name": "OhYeah! Cosmetics",
+    "url": "https://ohyeahcosmetics.pt/",
+    "category": "Beauty",
+    "text": "Hair, makeup and beauty products in Portugal",
+    "theme": "veena",
+    "img": "/images/showcase/ohyeahcosmetics-pt.webp"
+  },
+  {
+    "slug": "sbinternationalgrocery-com",
+    "name": "SB International Grocery",
+    "url": "https://www.sbinternationalgrocery.com/",
+    "category": "Food & Drink",
+    "text": "Nepali groceries delivered in the USA",
+    "theme": "viola",
+    "img": "/images/showcase/sbinternationalgrocery-com.webp"
+  },
+  {
+    "slug": "ghimmi-com",
+    "name": "Ghimmi",
+    "url": "https://www.ghimmi.com/",
+    "category": "Home",
+    "text": "Discounted homeware and kitchen brands",
+    "theme": "veena",
+    "img": "/images/showcase/ghimmi-com.webp"
+  },
+  {
+    "slug": "healthyheartmarket-com",
+    "name": "Healthy Heart Market",
+    "url": "https://healthyheartmarket.com/",
+    "category": "Food & Drink",
+    "text": "Low-sodium and no-salt foods",
+    "theme": "viola",
+    "img": "/images/showcase/healthyheartmarket-com.webp"
+  },
+  {
+    "slug": "essence-lk",
+    "name": "Essence.lk",
+    "url": "https://essence.lk/",
+    "category": "Beauty",
+    "text": "Skincare and vitamins in Sri Lanka",
+    "theme": "veena",
+    "img": "/images/showcase/essence-lk.webp"
+  },
+  {
+    "slug": "rumperuimportaciones-com",
+    "name": "Rumperu Importaciones",
+    "url": "https://rumperuimportaciones.com/",
+    "category": "Business",
+    "text": "Power tools and farm equipment in Peru",
+    "theme": "veena",
+    "img": "/images/showcase/rumperuimportaciones-com.webp"
+  },
+  {
+    "slug": "destinedtobeher-com",
+    "name": "Destined To Be Her",
+    "url": "https://destinedtobeher.com/",
+    "category": "Fashion",
+    "text": "Womenswear, denim and tops",
+    "theme": "viola",
+    "img": "/images/showcase/destinedtobeher-com.webp"
+  },
+  {
+    "slug": "xiaomisale-com",
+    "name": "XiaomiSale",
+    "url": "https://xiaomisale.com/",
+    "category": "Electronics",
+    "text": "Xiaomi, Redmi and POCO phones in Pakistan",
+    "theme": "veena",
+    "img": "/images/showcase/xiaomisale-com.webp"
+  },
+  {
+    "slug": "ipanu-co",
+    "name": "Ipanu",
+    "url": "https://ipanu.co/",
+    "category": "Fashion",
+    "text": "Clothing and jewellery from Colombia",
+    "theme": "veena",
+    "img": "/images/showcase/ipanu-co.webp"
+  },
+  {
+    "slug": "docmed-de",
+    "name": "DocMed",
+    "url": "https://www.docmed.de/",
+    "category": "Business",
+    "text": "Medical and practice supplies in Germany",
+    "theme": "veena",
+    "img": "/images/showcase/docmed-de.webp"
+  },
+  {
+    "slug": "global-kojima-genes-com",
+    "name": "Kojima Genes",
+    "url": "https://global.kojima-genes.com/",
+    "category": "Fashion",
+    "text": "Japanese denim and riding jackets",
+    "theme": "veena",
+    "img": "/images/showcase/global-kojima-genes-com.webp"
+  },
+  {
+    "slug": "avezano-com",
+    "name": "Avezano",
+    "url": "https://www.avezano.com/",
+    "category": "Hobbies",
+    "text": "Photography backdrops and props",
+    "theme": "koto",
+    "img": "/images/showcase/avezano-com.webp"
+  },
+  {
+    "slug": "wiredvillagegames-com",
+    "name": "WiredVillage Boardgames",
+    "url": "https://wiredvillagegames.com/",
+    "category": "Hobbies",
+    "text": "Board games and trading cards in Canada",
+    "theme": "veena",
+    "img": "/images/showcase/wiredvillagegames-com.webp"
+  },
+  {
+    "slug": "happysoulcrystals-com",
+    "name": "Happy Soul",
+    "url": "https://happysoulcrystals.com/",
+    "category": "Gifts & Cards",
+    "text": "Crystals, tarot and spiritual gifts",
+    "theme": "viola",
+    "img": "/images/showcase/happysoulcrystals-com.webp"
+  },
+  {
+    "slug": "breeins-co-uk",
+    "name": "Breeins",
+    "url": "https://www.breeins.co.uk/",
+    "category": "Home",
+    "text": "Garden sheds, storage and outdoor furniture",
+    "theme": "viola",
+    "img": "/images/showcase/breeins-co-uk.webp"
+  },
+  {
+    "slug": "smartbandz-de",
+    "name": "Smartbandz",
+    "url": "https://smartbandz.de/",
+    "category": "Electronics",
+    "text": "Smartwatch straps for Apple, Samsung and Garmin",
+    "theme": "veena",
+    "img": "/images/showcase/smartbandz-de.webp"
+  },
+  {
+    "slug": "shopmother-com",
+    "name": "Mother Shop",
+    "url": "https://shopmother.com/",
+    "category": "Gifts & Cards",
+    "text": "Gift shop and home goods in Knoxville",
+    "theme": "veena",
+    "img": "/images/showcase/shopmother-com.webp"
+  },
+  {
+    "slug": "frischluftkinder-de",
+    "name": "Frischluftkinder",
+    "url": "https://frischluftkinder.de/",
+    "category": "Sports",
+    "text": "Go-karts, trampolines and climbing frames",
+    "theme": "veena",
+    "img": "/images/showcase/frischluftkinder-de.webp"
+  },
+  {
+    "slug": "uscaliohair-com",
+    "name": "Uscalio",
+    "url": "https://uscaliohair.com/",
+    "category": "Beauty",
+    "text": "Human hair wigs in every style",
+    "theme": "cello",
+    "img": "/images/showcase/uscaliohair-com.webp"
+  },
+  {
+    "slug": "doctortowels-com",
+    "name": "Doctor Towels",
+    "url": "https://www.doctortowels.com/",
+    "category": "Beauty",
+    "text": "Natural fibre towels for face, body and hair",
+    "theme": "koto",
+    "img": "/images/showcase/doctortowels-com.webp"
+  },
+  {
+    "slug": "araxxon-com",
+    "name": "Araxxon",
+    "url": "https://araxxon.com/",
+    "category": "Food & Drink",
+    "text": "Greek food and specialities in Germany",
+    "theme": "koto",
+    "img": "/images/showcase/araxxon-com.webp"
+  },
+  {
+    "slug": "pureanada-ca",
+    "name": "Pure Anada Cosmetics",
+    "url": "https://www.pureanada.ca/",
+    "category": "Beauty",
+    "text": "Clean makeup and skincare from Canada",
+    "theme": "cello",
+    "img": "/images/showcase/pureanada-ca.webp"
+  },
+  {
+    "slug": "goldport-pl",
+    "name": "Goldport",
+    "url": "https://goldport.pl/",
+    "category": "Jewelry",
+    "text": "Diamond rings and wedding bands in Poland",
+    "theme": "cello",
+    "img": "/images/showcase/goldport-pl.webp"
+  },
+  {
+    "slug": "yottoyfit-com",
+    "name": "Yottoy",
+    "url": "https://www.yottoyfit.com/",
+    "category": "Sports",
+    "text": "Yoga mats, balls and pilates gear",
+    "theme": "veena",
+    "img": "/images/showcase/yottoyfit-com.webp"
+  },
+  {
+    "slug": "plike-life",
+    "name": "Plike",
+    "url": "https://www.plike.life/",
+    "category": "Electronics",
+    "text": "Smart pet cameras, feeders and trackers",
+    "theme": "veena",
+    "img": "/images/showcase/plike-life.webp"
+  },
+  {
+    "slug": "nabalifairkost-com",
+    "name": "Nabali Fairkost",
+    "url": "https://www.nabalifairkost.com/",
+    "category": "Food & Drink",
+    "text": "Fair trade food from Palestine",
+    "theme": "viola",
+    "img": "/images/showcase/nabalifairkost-com.webp"
+  },
+  {
+    "slug": "maxkosko-com",
+    "name": "Maxkosko",
+    "url": "https://maxkosko.com/",
+    "category": "Home",
+    "text": "Pipe heating cable and floor warming",
+    "theme": "piano",
+    "img": "/images/showcase/maxkosko-com.webp"
+  },
+  {
+    "slug": "shop-everards-co-uk",
+    "name": "Everards of Leicestershire",
+    "url": "https://shop.everards.co.uk/",
+    "category": "Food & Drink",
+    "text": "Beers, minikegs and brewery gifts",
+    "theme": "veena",
+    "img": "/images/showcase/shop-everards-co-uk.webp"
+  },
+  {
+    "slug": "pogo-designshop-nl",
+    "name": "Pogo Designshop",
+    "url": "https://pogo-designshop.nl/",
+    "category": "Home",
+    "text": "Design home accessories and gifts",
+    "theme": "viola",
+    "img": "/images/showcase/pogo-designshop-nl.webp"
+  },
+  {
+    "slug": "sipmoresips-com",
+    "name": "SIPS",
+    "url": "https://sipmoresips.com/",
+    "category": "Food & Drink",
+    "text": "Instant coffee and syrups for home cafes",
+    "theme": "viola",
+    "img": "/images/showcase/sipmoresips-com.webp"
+  },
+  {
+    "slug": "caironyc-com",
+    "name": "Cairo NYC",
+    "url": "https://www.caironyc.com/",
+    "category": "Fashion",
+    "text": "Arabic and Egyptian hoodies and tees",
+    "theme": "viola",
+    "img": "/images/showcase/caironyc-com.webp"
+  },
+  {
+    "slug": "jrsglcanada-com",
+    "name": "JRSGL Canada",
+    "url": "https://jrsglcanada.com/",
+    "category": "Electronics",
+    "text": "IT networking and telecom hardware",
+    "theme": "cello",
+    "img": "/images/showcase/jrsglcanada-com.webp"
+  },
+  {
+    "slug": "rcoutlet-nl",
+    "name": "RC Outlet",
+    "url": "https://rcoutlet.nl/",
+    "category": "Hobbies",
+    "text": "RC cars, boats, tanks and drones",
+    "theme": "veena",
+    "img": "/images/showcase/rcoutlet-nl.webp"
+  },
+  {
+    "slug": "pivotclothing-com-au",
+    "name": "Pivot Clothing",
+    "url": "https://www.pivotclothing.com.au/",
+    "category": "Fashion",
+    "text": "Gym wear, hoodies and track pants",
+    "theme": "piano",
+    "img": "/images/showcase/pivotclothing-com-au.webp"
+  },
+  {
+    "slug": "eurasiadecor-com",
+    "name": "Eurasia Decor",
+    "url": "https://eurasiadecor.com/",
+    "category": "Home",
+    "text": "Hand-embroidered and printed cushion covers",
+    "theme": "piano",
+    "img": "/images/showcase/eurasiadecor-com.webp"
+  },
+  {
+    "slug": "deathbeforedesigners-com",
+    "name": "Death Before Designers",
+    "url": "https://deathbeforedesigners.com/",
+    "category": "Fashion",
+    "text": "Streetwear hoodies and tees",
+    "theme": "cello",
+    "img": "/images/showcase/deathbeforedesigners-com.webp"
+  },
+  {
+    "slug": "atoto-jp",
+    "name": "ATOTO Japan",
+    "url": "https://atoto.jp/",
+    "category": "Automotive",
+    "text": "Car displays, navigation and CarPlay boxes",
+    "theme": "viola",
+    "img": "/images/showcase/atoto-jp.webp"
+  },
+  {
+    "slug": "thequickfood-com",
+    "name": "The Quick Food",
+    "url": "https://thequickfood.com/",
+    "category": "Food & Drink",
+    "text": "Freeze-dried fruits and snacks in India",
+    "theme": "veena",
+    "img": "/images/showcase/thequickfood-com.webp"
+  },
+  {
+    "slug": "trinitytriathlon-com",
+    "name": "Trinity Triathlon",
+    "url": "https://trinitytriathlon.com/",
+    "category": "Sports",
+    "text": "Triathlon coaching and training plans",
+    "theme": "cello",
+    "img": "/images/showcase/trinitytriathlon-com.webp"
+  },
+  {
+    "slug": "yodolla-com",
+    "name": "Yodolla",
+    "url": "https://yodolla.com/",
+    "category": "Home",
+    "text": "Patio furniture, gazebos and sheds",
+    "theme": "veena",
+    "img": "/images/showcase/yodolla-com.webp"
+  },
+  {
+    "slug": "nylavee-com",
+    "name": "Nylavee",
+    "url": "https://nylavee.com/",
+    "category": "Electronics",
+    "text": "Computer speakers, soundbars and headphones",
+    "theme": "cello",
+    "img": "/images/showcase/nylavee-com.webp"
+  },
+  {
+    "slug": "givethembeer-com",
+    "name": "GiveThemBeer",
+    "url": "https://www.givethembeer.com/",
+    "category": "Gifts & Cards",
+    "text": "Beer and whiskey gift baskets",
+    "theme": "veena",
+    "img": "/images/showcase/givethembeer-com.webp"
+  },
+  {
+    "slug": "dripflavors-com",
+    "name": "Drip Flavors",
+    "url": "https://www.dripflavors.com/",
+    "category": "Vape & Hemp",
+    "text": "Tobacco-free nicotine pouches",
+    "theme": "cello",
+    "img": "/images/showcase/dripflavors-com.webp"
+  },
+  {
+    "slug": "wildwestcrafted-com",
+    "name": "Wild West Crafted",
+    "url": "https://wildwestcrafted.com/",
+    "category": "Fashion",
+    "text": "Handmade leather bags and wallets in Turkey",
+    "theme": "cello",
+    "img": "/images/showcase/wildwestcrafted-com.webp"
+  },
+  {
+    "slug": "facerealityskincare-com",
+    "name": "Face Reality Skincare",
+    "url": "https://facerealityskincare.com/",
+    "category": "Beauty",
+    "text": "Skincare for acne-prone skin",
+    "theme": "veena",
+    "img": "/images/showcase/facerealityskincare-com.webp"
+  },
+  {
+    "slug": "barf-tiernahrung-de",
+    "name": "BARF-Tiernahrung",
+    "url": "https://barf-tiernahrung.de/",
+    "category": "Food & Drink",
+    "text": "Natural raw dog food in Germany",
+    "theme": "cello",
+    "img": "/images/showcase/barf-tiernahrung-de.webp"
+  },
+  {
+    "slug": "savannabeautysupply-com",
+    "name": "Savanna Beauty Supply",
+    "url": "https://www.savannabeautysupply.com/",
+    "category": "Beauty",
+    "text": "Hair care, wigs and braiding hair",
+    "theme": "viola",
+    "img": "/images/showcase/savannabeautysupply-com.webp"
+  },
+  {
+    "slug": "mrboots-us",
+    "name": "Mr. Boots",
+    "url": "https://mrboots.us/",
+    "category": "Fashion",
+    "text": "Western boots, hats and clothing",
+    "theme": "veena",
+    "img": "/images/showcase/mrboots-us.webp"
+  },
+  {
+    "slug": "yummytable-online",
+    "name": "Yummy Table",
+    "url": "https://www.yummytable.online/",
+    "category": "Food & Drink",
+    "text": "Gourmet food from across Japan",
+    "theme": "cello",
+    "img": "/images/showcase/yummytable-online.webp"
+  },
+  {
+    "slug": "babypro-shop",
+    "name": "Babypro",
+    "url": "https://babypro.shop/",
+    "category": "Gifts & Cards",
+    "text": "Soft sensory toys for babies",
+    "theme": "piano",
+    "img": "/images/showcase/babypro-shop.webp"
+  },
+  {
+    "slug": "biamonde-co-uk",
+    "name": "Biamonde",
+    "url": "https://biamonde.co.uk/",
+    "category": "Fashion",
+    "text": "Bridesmaid dresses and wedding guest outfits",
+    "theme": "piano",
+    "img": "/images/showcase/biamonde-co-uk.webp"
+  },
+  {
+    "slug": "tscables-com",
+    "name": "Turnstone Cables",
+    "url": "https://tscables.com/",
+    "category": "Electronics",
+    "text": "Ethernet and fibre optic cables",
+    "theme": "veena",
+    "img": "/images/showcase/tscables-com.webp"
+  },
+  {
+    "slug": "liliscrochetmx-com",
+    "name": "Liliscrochetmx",
+    "url": "https://liliscrochetmx.com/",
+    "category": "Jewelry",
+    "text": "Handmade beaded bracelets from Mexico",
+    "theme": "cello",
+    "img": "/images/showcase/liliscrochetmx-com.webp"
+  },
+  {
+    "slug": "saporepuro-com",
+    "name": "SaporePuro",
+    "url": "https://saporepuro.com/",
+    "category": "Food & Drink",
+    "text": "Gelato and pastry ingredients from Italy",
+    "theme": "koto",
+    "img": "/images/showcase/saporepuro-com.webp"
+  },
+  {
+    "slug": "elitegermanparts-com",
+    "name": "EliteGermanParts",
+    "url": "https://elitegermanparts.com/",
+    "category": "Automotive",
+    "text": "Aero parts and body kits for Audi and BMW",
+    "theme": "cello",
+    "img": "/images/showcase/elitegermanparts-com.webp"
+  },
+  {
+    "slug": "wellnessbetter-com",
+    "name": "WellnessBetter",
+    "url": "https://wellnessbetter.com/",
+    "category": "Beauty",
+    "text": "Health, beauty and wellness essentials",
+    "theme": "viola",
+    "img": "/images/showcase/wellnessbetter-com.webp"
+  },
+  {
+    "slug": "lvadgear-com",
+    "name": "LVAD Gear",
+    "url": "https://www.lvadgear.com/",
+    "category": "Fashion",
+    "text": "Clothing made for LVAD heart patients",
+    "theme": "koto",
+    "img": "/images/showcase/lvadgear-com.webp"
+  },
+  {
+    "slug": "hockeyeshop-com",
+    "name": "HOCKEYeSHOP",
+    "url": "https://www.hockeyeshop.com/",
+    "category": "Sports",
+    "text": "Ice hockey gear for players in Korea",
+    "theme": "cello",
+    "img": "/images/showcase/hockeyeshop-com.webp"
+  },
+  {
+    "slug": "gummia-se",
+    "name": "Gummia",
+    "url": "https://www.gummia.se/",
+    "category": "Fashion",
+    "text": "Hair accessories and fashion from Sweden",
+    "theme": "piano",
+    "img": "/images/showcase/gummia-se.webp"
+  },
+  {
+    "slug": "lehx-official-com",
+    "name": "LEHX",
+    "url": "https://lehx-official.com/",
+    "category": "Automotive",
+    "text": "Car radios and multimedia players",
+    "theme": "viola",
+    "img": "/images/showcase/lehx-official-com.webp"
+  },
+  {
+    "slug": "ipecommerce-store",
+    "name": "IPeCommerce",
+    "url": "https://ipecommerce.store/",
+    "category": "Home",
+    "text": "Kitchen, garden and DIY tools from Italy",
+    "theme": "piano",
+    "img": "/images/showcase/ipecommerce-store.webp"
+  },
+  {
+    "slug": "goldenstrandsshop-com",
+    "name": "Golden Strands",
+    "url": "https://goldenstrandsshop.com/",
+    "category": "Jewelry",
+    "text": "Necklaces, rings, earrings and belts",
+    "theme": "cello",
+    "img": "/images/showcase/goldenstrandsshop-com.webp"
+  },
+  {
+    "slug": "jaipurcasuals-com",
+    "name": "Jaipur Casuals",
+    "url": "https://jaipurcasuals.com/",
+    "category": "Fashion",
+    "text": "Kurta sets and Indian ethnic wear",
+    "theme": "piano",
+    "img": "/images/showcase/jaipurcasuals-com.webp"
+  },
+  {
+    "slug": "clayjex-de",
+    "name": "ClayJex",
+    "url": "https://www.clayjex.de/",
+    "category": "Jewelry",
+    "text": "Handmade polymer clay earrings",
+    "theme": "cello",
+    "img": "/images/showcase/clayjex-de.webp"
+  },
+  {
+    "slug": "stamporaa-com",
+    "name": "Stamporaa",
+    "url": "https://stamporaa.com/",
+    "category": "Gifts & Cards",
+    "text": "Personalized gifts and photo mugs in India",
+    "theme": "cello",
+    "img": "/images/showcase/stamporaa-com.webp"
+  },
+  {
+    "slug": "spiritbalanceshop-com",
+    "name": "Spiritbalance",
+    "url": "https://www.spiritbalanceshop.com/",
+    "category": "Gifts & Cards",
+    "text": "Malas, rudraksha and spiritual items",
+    "theme": "viola",
+    "img": "/images/showcase/spiritbalanceshop-com.webp"
+  },
+  {
+    "slug": "esim-piao2-shop",
+    "name": "PIAO2 eSIM",
+    "url": "https://esim.piao2.shop/",
+    "category": "Electronics",
+    "text": "Travel eSIM data plans from Taiwan",
+    "theme": "cello",
+    "img": "/images/showcase/esim-piao2-shop.webp"
+  },
+  {
+    "slug": "amusengames-ca",
+    "name": "A Muse N Games",
+    "url": "https://amusengames.ca/",
+    "category": "Hobbies",
+    "text": "Local game store with weekly events",
+    "theme": "viola",
+    "img": "/images/showcase/amusengames-ca.webp"
+  },
+  {
+    "slug": "brewingculture-com-au",
+    "name": "Brewing Culture",
+    "url": "https://brewingculture.com.au/",
+    "category": "Home",
+    "text": "Espresso tools and coffee accessories",
+    "theme": "viola",
+    "img": "/images/showcase/brewingculture-com-au.webp"
+  },
+  {
+    "slug": "saborysazon-com-mx",
+    "name": "Sabor y Sazón",
+    "url": "https://saborysazon.com.mx/",
+    "category": "Food & Drink",
+    "text": "Frozen homemade meals in Mexico City",
+    "theme": "viola",
+    "img": "/images/showcase/saborysazon-com-mx.webp"
+  },
+  {
+    "slug": "customtonclavier-fr",
+    "name": "CustomTonClavier",
+    "url": "https://customtonclavier.fr/",
+    "category": "Electronics",
+    "text": "Custom keyboards and keycaps in France",
+    "theme": "veena",
+    "img": "/images/showcase/customtonclavier-fr.webp"
+  },
+  {
+    "slug": "rubiesinc-ca",
+    "name": "Rubies Inc.",
+    "url": "https://www.rubiesinc.ca/",
+    "category": "Gifts & Cards",
+    "text": "Engraved gifts, awards and trophies",
+    "theme": "piano",
+    "img": "/images/showcase/rubiesinc-ca.webp"
+  },
+  {
+    "slug": "buildiyo-store",
+    "name": "Buildiyo",
+    "url": "https://buildiyo.store/",
+    "category": "Business",
+    "text": "Cement, steel and building materials in Chennai",
+    "theme": "cello",
+    "img": "/images/showcase/buildiyo-store.webp"
+  },
+  {
+    "slug": "dmesuperstore-com",
+    "name": "DMEsuperstore",
+    "url": "https://dmesuperstore.com/",
+    "category": "Business",
+    "text": "Medical supplies and mobility equipment",
+    "theme": "veena",
+    "img": "/images/showcase/dmesuperstore-com.webp"
+  },
+  {
+    "slug": "wcbatteries-com",
+    "name": "West Coast Batteries",
+    "url": "https://wcbatteries.com/",
+    "category": "Automotive",
+    "text": "AGM batteries and accessories",
+    "theme": "cello",
+    "img": "/images/showcase/wcbatteries-com.webp"
+  },
+  {
+    "slug": "hk-baofuling-com",
+    "name": "Bao Fu Ling Hong Kong",
+    "url": "https://hk.baofuling.com/",
+    "category": "Beauty",
+    "text": "Herbal skincare creams and balms",
+    "theme": "cello",
+    "img": "/images/showcase/hk-baofuling-com.webp"
+  },
+  {
+    "slug": "explorersgift-ca",
+    "name": "Explorers Gifts",
+    "url": "https://explorersgift.ca/",
+    "category": "Gifts & Cards",
+    "text": "Toys, puzzles and gifts in Regina",
+    "theme": "koto",
+    "img": "/images/showcase/explorersgift-ca.webp"
+  },
+  {
+    "slug": "citall-store",
+    "name": "C it all",
+    "url": "https://citall.store/",
+    "category": "Crafts",
+    "text": "Printables and 3D-printed items from Sweden",
+    "theme": "koto",
+    "img": "/images/showcase/citall-store.webp"
+  },
+  {
+    "slug": "lopidesign-is",
+    "name": "Lopidesign",
+    "url": "https://www.lopidesign.is/",
+    "category": "Crafts",
+    "text": "Knitting patterns for Icelandic Lopi wool",
+    "theme": "viola",
+    "img": "/images/showcase/lopidesign-is.webp"
+  },
+  {
+    "slug": "maxexcell-com",
+    "name": "MaxExcell",
+    "url": "https://maxexcell.com/",
+    "category": "Electronics",
+    "text": "Phone and computer accessories in Italy",
+    "theme": "cello",
+    "img": "/images/showcase/maxexcell-com.webp"
+  },
+  {
+    "slug": "domesti-k-com-co",
+    "name": "Domésti-K",
+    "url": "https://www.domesti-k.com.co/",
+    "category": "Business",
+    "text": "Payroll for household staff in Colombia",
+    "theme": "cello",
+    "img": "/images/showcase/domesti-k-com-co.webp"
+  },
+  {
+    "slug": "rigstrips-com",
+    "name": "RigStrips",
+    "url": "https://www.rigstrips.com/",
+    "category": "Automotive",
+    "text": "Adventure-ready gear for trucks and rigs",
+    "theme": "lyra",
+    "img": "/images/showcase/rigstrips-com.webp"
+  },
+  {
+    "slug": "sastioilmill-com",
+    "name": "Sasti Oil Mill",
+    "url": "https://sastioilmill.com/",
+    "category": "Food & Drink",
+    "text": "Cold-pressed oils and groceries from India",
+    "theme": "viola",
+    "img": "/images/showcase/sastioilmill-com.webp"
+  },
+  {
+    "slug": "finetoys-ca",
+    "name": "Fine Toys",
+    "url": "https://www.finetoys.ca/",
+    "category": "Hobbies",
+    "text": "Trading cards, figures and collectibles",
+    "theme": "lyra",
+    "img": "/images/showcase/finetoys-ca.webp"
+  },
+  {
+    "slug": "skyenergi-com",
+    "name": "SkyEnergi",
+    "url": "https://skyenergi.com/",
+    "category": "Electronics",
+    "text": "Lithium batteries and solar power systems",
+    "theme": "koto",
+    "img": "/images/showcase/skyenergi-com.webp"
+  },
+  {
+    "slug": "luxurythugs-com",
+    "name": "Luxury Thugs",
+    "url": "https://luxurythugs.com/",
+    "category": "Fashion",
+    "text": "Streetwear brand from Osaka, Japan",
+    "theme": "cello",
+    "img": "/images/showcase/luxurythugs-com.webp"
+  },
+  {
+    "slug": "blacktech-ro",
+    "name": "Black Tech",
+    "url": "https://blacktech.ro/",
+    "category": "Electronics",
+    "text": "Smart home gadgets and phones in Romania",
+    "theme": "veena",
+    "img": "/images/showcase/blacktech-ro.webp"
+  },
+  {
+    "slug": "bashafoods-ca",
+    "name": "Basha Foods International",
+    "url": "https://www.bashafoods.ca/",
+    "category": "Food & Drink",
+    "text": "Halal meats and Middle Eastern groceries",
+    "theme": "cello",
+    "img": "/images/showcase/bashafoods-ca.webp"
+  },
+  {
+    "slug": "cosmetics-lk",
+    "name": "Cosmetics.lk",
+    "url": "https://cosmetics.lk/",
+    "category": "Beauty",
+    "text": "Skincare and makeup in Sri Lanka",
+    "theme": "viola",
+    "img": "/images/showcase/cosmetics-lk.webp"
+  },
+  {
+    "slug": "pooltime-se",
+    "name": "Pooltime",
+    "url": "https://www.pooltime.se/",
+    "category": "Home",
+    "text": "Swimming pools and pool covers in Sweden",
+    "theme": "viola",
+    "img": "/images/showcase/pooltime-se.webp"
+  },
+  {
+    "slug": "toolmart-ae",
+    "name": "Tool Mart UAE",
+    "url": "https://toolmart.ae/",
+    "category": "Business",
+    "text": "Power tools and industrial equipment",
+    "theme": "veena",
+    "img": "/images/showcase/toolmart-ae.webp"
+  },
+  {
+    "slug": "uspashop-com",
+    "name": "USPA Shop",
+    "url": "https://www.uspashop.com/",
+    "category": "Fashion",
+    "text": "Polo clothing from the National Polo Center",
+    "theme": "lyra",
+    "img": "/images/showcase/uspashop-com.webp"
+  },
+  {
+    "slug": "clutchdenim-co-za",
+    "name": "Clutch Denim",
+    "url": "https://clutchdenim.co.za/",
+    "category": "Fashion",
+    "text": "Denim jeans and jackets from South Africa",
+    "theme": "cello",
+    "img": "/images/showcase/clutchdenim-co-za.webp"
+  },
+  {
+    "slug": "marisoland-com",
+    "name": "Marisoland",
+    "url": "https://marisoland.com/",
+    "category": "Gifts & Cards",
+    "text": "Art prints, stationery and handmade gifts",
+    "theme": "piano",
+    "img": "/images/showcase/marisoland-com.webp"
+  },
+  {
+    "slug": "trueworldfoods-eu",
+    "name": "True World Foods EU",
+    "url": "https://trueworldfoods.eu/",
+    "category": "Food & Drink",
+    "text": "Korean food wholesale in Germany",
+    "theme": "viola",
+    "img": "/images/showcase/trueworldfoods-eu.webp"
+  },
+  {
+    "slug": "leraydrew-com",
+    "name": "LeRayDrew",
+    "url": "https://leraydrew.com/",
+    "category": "Fashion",
+    "text": "Christian T-shirts, hoodies and journals",
+    "theme": "cello",
+    "img": "/images/showcase/leraydrew-com.webp"
+  },
+  {
+    "slug": "anolecarwrap-com",
+    "name": "Anole Car Wrap",
+    "url": "https://anolecarwrap.com/",
+    "category": "Automotive",
+    "text": "Vinyl car wrap films and tools",
+    "theme": "koto",
+    "img": "/images/showcase/anolecarwrap-com.webp"
+  },
+  {
+    "slug": "boatsuppliesdirect-com",
+    "name": "Boat Supplies Direct",
+    "url": "https://boatsuppliesdirect.com/",
+    "category": "Automotive",
+    "text": "Boat parts, marine electronics and gear",
+    "theme": "koto",
+    "img": "/images/showcase/boatsuppliesdirect-com.webp"
+  },
+  {
+    "slug": "promojet-com-tr",
+    "name": "PromoJet",
+    "url": "https://promojet.com.tr/",
+    "category": "Business",
+    "text": "Promotional products with your logo in Turkey",
+    "theme": "koto",
+    "img": "/images/showcase/promojet-com-tr.webp"
+  },
+  {
+    "slug": "co2meter-com",
+    "name": "CO2Meter",
+    "url": "https://www.co2meter.com/",
+    "category": "Electronics",
+    "text": "CO2 monitors, sensors and gas detectors",
+    "theme": "veena",
+    "img": "/images/showcase/co2meter-com.webp"
+  },
+  {
+    "slug": "datumworkholding-com",
+    "name": "Datum Workholding",
+    "url": "https://datumworkholding.com/",
+    "category": "Business",
+    "text": "CNC vices, fixtures and clamps from the UK",
+    "theme": "koto",
+    "img": "/images/showcase/datumworkholding-com.webp"
+  },
+  {
+    "slug": "bevcool-co-uk",
+    "name": "BevCool",
+    "url": "https://bevcool.co.uk/",
+    "category": "Business",
+    "text": "Beer, wine and water cooling systems in the UK",
+    "theme": "cello",
+    "img": "/images/showcase/bevcool-co-uk.webp"
+  },
+  {
+    "slug": "roll-ez-com",
+    "name": "Roll-EZ Wheels",
+    "url": "https://roll-ez.com/",
+    "category": "Hobbies",
+    "text": "G-scale model trains and accessories",
+    "theme": "cello",
+    "img": "/images/showcase/roll-ez-com.webp"
+  },
+  {
+    "slug": "wonka-audio-de",
+    "name": "Wonka Audio",
+    "url": "https://www.wonka-audio.de/",
+    "category": "Electronics",
+    "text": "Film sound equipment and rental in Germany",
+    "theme": "cello",
+    "img": "/images/showcase/wonka-audio-de.webp"
+  },
+  {
+    "slug": "factoryshoeoutlet-ca",
+    "name": "Factory Shoe Outlet",
+    "url": "https://factoryshoeoutlet.ca/",
+    "category": "Fashion",
+    "text": "Shoes and boots for the family in Canada",
+    "theme": "veena",
+    "img": "/images/showcase/factoryshoeoutlet-ca.webp"
+  },
+  {
+    "slug": "e-incalzireelectrica-ro",
+    "name": "Cipec",
+    "url": "https://e-incalzireelectrica.ro/",
+    "category": "Home",
+    "text": "Electric underfloor heating in Romania",
+    "theme": "veena",
+    "img": "/images/showcase/e-incalzireelectrica-ro.webp"
+  },
+  {
+    "slug": "rabricstores-com",
+    "name": "Rabric",
+    "url": "https://www.rabricstores.com/",
+    "category": "Fashion",
+    "text": "Women's kurtis and ethnic wear from India",
+    "theme": "cello",
+    "img": "/images/showcase/rabricstores-com.webp"
+  },
+  {
+    "slug": "passievoorthee-nl",
+    "name": "Passie voor Thee",
+    "url": "https://www.passievoorthee.nl/",
+    "category": "Food & Drink",
+    "text": "Loose tea and tea accessories in the Netherlands",
+    "theme": "viola",
+    "img": "/images/showcase/passievoorthee-nl.webp"
+  },
+  {
+    "slug": "zaydiant-no",
+    "name": "Zaydiant",
+    "url": "https://www.zaydiant.no/",
+    "category": "Jewelry",
+    "text": "Handmade natural stone jewelry from Norway",
+    "theme": "cello",
+    "img": "/images/showcase/zaydiant-no.webp"
+  },
+  {
+    "slug": "mecamoda-it",
+    "name": "Meca Moda",
+    "url": "https://mecamoda.it/",
+    "category": "Fashion",
+    "text": "Clothes and shoes for the family in Italy",
+    "theme": "veena",
+    "img": "/images/showcase/mecamoda-it.webp"
+  },
+  {
+    "slug": "alamoana-official-com",
+    "name": "Ala Moana",
+    "url": "https://alamoana-official.com/",
+    "category": "Sports",
+    "text": "Compression activewear for women",
+    "theme": "piano",
+    "img": "/images/showcase/alamoana-official-com.webp"
+  },
+  {
+    "slug": "worldsbestdealsshop-myshopify-com",
+    "name": "Nickston Best Deals",
+    "url": "https://worldsbestdealsshop.myshopify.com/",
+    "category": "Home",
+    "text": "Everyday deals on home, beauty and tech",
+    "theme": "veena",
+    "img": "/images/showcase/worldsbestdealsshop-myshopify-com.webp"
+  },
+  {
+    "slug": "dhaarafoods-co-uk",
+    "name": "Dhaara Foods",
+    "url": "https://www.dhaarafoods.co.uk/",
+    "category": "Food & Drink",
+    "text": "Indian groceries and fresh vegetables in the UK",
+    "theme": "viola",
+    "img": "/images/showcase/dhaarafoods-co-uk.webp"
+  },
+  {
+    "slug": "thelimitlesschapters-com",
+    "name": "Limitless Chapters",
+    "url": "https://thelimitlesschapters.com/",
+    "category": "Hobbies",
+    "text": "Book box sets, manga and special editions",
+    "theme": "koto",
+    "img": "/images/showcase/thelimitlesschapters-com.webp"
+  },
+  {
+    "slug": "drydenjewelry-com",
+    "name": "Dryden Jewelry",
+    "url": "https://drydenjewelry.com/",
+    "category": "Jewelry",
+    "text": "Handcrafted demi-fine jewelry from Hong Kong",
+    "theme": "lyra",
+    "img": "/images/showcase/drydenjewelry-com.webp"
+  },
+  {
+    "slug": "lebanonsketchingtour-com",
+    "name": "Lebanon Sketching Tour",
+    "url": "https://www.lebanonsketchingtour.com/",
+    "category": "Gifts & Cards",
+    "text": "Hand-sketched Lebanese posters and mugs",
+    "theme": "piano",
+    "img": "/images/showcase/lebanonsketchingtour-com.webp"
+  },
+  {
+    "slug": "klaraallen-com",
+    "name": "Klara Allen",
+    "url": "https://klaraallen.com/",
+    "category": "Jewelry",
+    "text": "Lab-grown diamond rings and fine jewelry",
+    "theme": "lyra",
+    "img": "/images/showcase/klaraallen-com.webp"
+  },
+  {
+    "slug": "sanyeh-eu",
+    "name": "Sanyeh",
+    "url": "https://sanyeh.eu/",
+    "category": "Food & Drink",
+    "text": "Saudi dates delivered across Europe",
+    "theme": "viola",
+    "img": "/images/showcase/sanyeh-eu.webp"
+  },
+  {
+    "slug": "everlux-it",
+    "name": "Everlux",
+    "url": "https://www.everlux.it/",
+    "category": "Electronics",
+    "text": "LED lighting and electrical supplies in Italy",
+    "theme": "cello",
+    "img": "/images/showcase/everlux-it.webp"
+  },
+  {
+    "slug": "ka2w1t-ca-myshopify-com",
+    "name": "JPN2AUS",
+    "url": "https://ka2w1t-ca.myshopify.com/",
+    "category": "Hobbies",
+    "text": "Japanese Pokémon cards for Australia",
+    "theme": "viola",
+    "img": "/images/showcase/ka2w1t-ca-myshopify-com.webp"
+  },
+  {
+    "slug": "atscents-com",
+    "name": "AT Scents",
+    "url": "https://atscents.com/",
+    "category": "Beauty",
+    "text": "Designer and niche perfume samples in the UK",
+    "theme": "viola",
+    "img": "/images/showcase/atscents-com.webp"
+  },
+  {
+    "slug": "pronobel-cl",
+    "name": "Pronobel",
+    "url": "https://pronobel.cl/",
+    "category": "Gifts & Cards",
+    "text": "Toys, party and school supplies in Chile",
+    "theme": "veena",
+    "img": "/images/showcase/pronobel-cl.webp"
+  },
+  {
+    "slug": "theinkspot-co-nz",
+    "name": "The Ink Spot",
+    "url": "https://www.theinkspot.co.nz/",
+    "category": "Crafts",
+    "text": "Art supplies and stationery in New Zealand",
+    "theme": "piano",
+    "img": "/images/showcase/theinkspot-co-nz.webp"
+  },
+  {
+    "slug": "chelseyscollections-com",
+    "name": "Chelsey's Collections",
+    "url": "https://www.chelseyscollections.com/",
+    "category": "Beauty",
+    "text": "Whipped body butters and body oils",
+    "theme": "lyra",
+    "img": "/images/showcase/chelseyscollections-com.webp"
+  },
+  {
+    "slug": "quickrefresh24-at",
+    "name": "QuickRefresh24",
+    "url": "https://quickrefresh24.at/",
+    "category": "Business",
+    "text": "Vending machine service in Austria",
+    "theme": "viola",
+    "img": "/images/showcase/quickrefresh24-at.webp"
+  },
+  {
+    "slug": "cedarfoodsgroup-com",
+    "name": "Cedar Foods",
+    "url": "https://cedarfoodsgroup.com/",
+    "category": "Food & Drink",
+    "text": "Mediterranean and Middle Eastern groceries",
+    "theme": "viola",
+    "img": "/images/showcase/cedarfoodsgroup-com.webp"
+  },
+  {
+    "slug": "jakcomputer-com",
+    "name": "JAK Computer",
+    "url": "https://jakcomputer.com/",
+    "category": "Electronics",
+    "text": "Laptops, MacBooks and gaming PCs in Lebanon",
+    "theme": "cello",
+    "img": "/images/showcase/jakcomputer-com.webp"
+  },
+  {
+    "slug": "wolffcards-com",
+    "name": "Wolffcards",
+    "url": "https://wolffcards.com/",
+    "category": "Hobbies",
+    "text": "Pokémon and Magic trading cards from Austria",
+    "theme": "cello",
+    "img": "/images/showcase/wolffcards-com.webp"
+  },
+  {
+    "slug": "heilsaogutlit-is",
+    "name": "Heilsa og útlit",
+    "url": "https://www.heilsaogutlit.is/",
+    "category": "Beauty",
+    "text": "Beauty salon and skincare in Iceland",
+    "theme": "piano",
+    "img": "/images/showcase/heilsaogutlit-is.webp"
+  },
+  {
+    "slug": "phoneandmore-be",
+    "name": "Phone & More",
+    "url": "https://phoneandmore.be/",
+    "category": "Electronics",
+    "text": "Wholesale phones and tablets in Europe",
+    "theme": "lyra",
+    "img": "/images/showcase/phoneandmore-be.webp"
+  },
+  {
+    "slug": "bossciglam-com",
+    "name": "Bossci Glam",
+    "url": "https://bossciglam.com/",
+    "category": "Fashion",
+    "text": "Shapewear and waist trainers for women",
+    "theme": "piano",
+    "img": "/images/showcase/bossciglam-com.webp"
+  },
+  {
+    "slug": "royalsovereign-outletstore-ca",
+    "name": "Royal Sovereign Outlet",
+    "url": "https://royalsovereign-outletstore.ca/",
+    "category": "Business",
+    "text": "Office machines and appliances in Canada",
+    "theme": "veena",
+    "img": "/images/showcase/royalsovereign-outletstore-ca.webp"
+  },
+  {
+    "slug": "quirkycotton-com",
+    "name": "Quirky Cotton",
+    "url": "https://quirkycotton.com/",
+    "category": "Fashion",
+    "text": "Funny graphic T-shirts and apparel",
+    "theme": "lyra",
+    "img": "/images/showcase/quirkycotton-com.webp"
+  },
+  {
+    "slug": "zentha-dk",
+    "name": "Zentha Gems",
+    "url": "https://zentha.dk/",
+    "category": "Jewelry",
+    "text": "Certified Ceylon sapphires and gemstones",
+    "theme": "cello",
+    "img": "/images/showcase/zentha-dk.webp"
+  },
+  {
+    "slug": "maliblue-com-br",
+    "name": "Maliblue",
+    "url": "https://maliblue.com.br/",
+    "category": "Fashion",
+    "text": "Swimwear and resortwear from Brazil",
+    "theme": "flute",
+    "img": "/images/showcase/maliblue-com-br.webp"
+  },
+  {
+    "slug": "clinitafrance-com",
+    "name": "Clinita France",
+    "url": "https://clinitafrance.com/",
+    "category": "Beauty",
+    "text": "Professional permanent makeup pigments",
+    "theme": "piano",
+    "img": "/images/showcase/clinitafrance-com.webp"
+  },
+  {
+    "slug": "gemsandjewelsuk-com",
+    "name": "Gems and Jewels UK",
+    "url": "https://gemsandjewelsuk.com/",
+    "category": "Jewelry",
+    "text": "Fine gemstones and vintage jewellery",
+    "theme": "piano",
+    "img": "/images/showcase/gemsandjewelsuk-com.webp"
+  },
+  {
+    "slug": "chemicalguysth-com",
+    "name": "Chemical Guys Thailand",
+    "url": "https://www.chemicalguysth.com/",
+    "category": "Automotive",
+    "text": "Car wash and detailing products",
+    "theme": "veena",
+    "img": "/images/showcase/chemicalguysth-com.webp"
+  },
+  {
+    "slug": "full-sport-com",
+    "name": "FullSport",
+    "url": "https://full-sport.com/",
+    "category": "Sports",
+    "text": "Sports shoes and sportswear in France",
+    "theme": "flute",
+    "img": "/images/showcase/full-sport-com.webp"
+  },
+  {
+    "slug": "savrabysuvigya-com",
+    "name": "Savra by Suvigya",
+    "url": "https://savrabysuvigya.com/",
+    "category": "Jewelry",
+    "text": "Handcrafted 92.5 silver jewellery from India",
+    "theme": "cello",
+    "img": "/images/showcase/savrabysuvigya-com.webp"
+  },
+  {
+    "slug": "premium-k-com",
+    "name": "Premium K",
+    "url": "https://premium-k.com/",
+    "category": "Food & Drink",
+    "text": "Premium Korean groceries in the USA",
+    "theme": "viola",
+    "img": "/images/showcase/premium-k-com.webp"
+  },
+  {
+    "slug": "arcticdistributions-ca",
+    "name": "Arctic Distributions",
+    "url": "https://arcticdistributions.ca/",
+    "category": "Vape & Hemp",
+    "text": "Wholesale vapes and e-liquid in Canada",
+    "theme": "cello",
+    "img": "/images/showcase/arcticdistributions-ca.webp"
+  },
+  {
+    "slug": "bbdecordesign-com",
+    "name": "BBDecorDesign",
+    "url": "https://bbdecordesign.com/",
+    "category": "Home",
+    "text": "Handmade epoxy resin lamps",
+    "theme": "veena",
+    "img": "/images/showcase/bbdecordesign-com.webp"
+  },
+  {
+    "slug": "kyoto-toishiya-com",
+    "name": "Kyoto Whetstone Shop",
+    "url": "https://kyoto-toishiya.com/",
+    "category": "Home",
+    "text": "Natural Japanese sharpening stones",
+    "theme": "veena",
+    "img": "/images/showcase/kyoto-toishiya-com.webp"
+  },
+  {
+    "slug": "pawsometime-de",
+    "name": "Pawsometime",
+    "url": "https://pawsometime.de/",
+    "category": "Home",
+    "text": "Creative dog and cat toys from Germany",
+    "theme": "veena",
+    "img": "/images/showcase/pawsometime-de.webp"
+  },
+  {
+    "slug": "dolcesalato-ae",
+    "name": "Dolce & Salato",
+    "url": "https://dolcesalato.ae/",
+    "category": "Food & Drink",
+    "text": "Italian gourmet food delivered in the UAE",
+    "theme": "koto",
+    "img": "/images/showcase/dolcesalato-ae.webp"
+  },
+  {
+    "slug": "revolvermenswear-co-uk",
+    "name": "Revolver Menswear",
+    "url": "https://www.revolvermenswear.co.uk/",
+    "category": "Fashion",
+    "text": "Designer menswear and wedding suits in the UK",
+    "theme": "lyra",
+    "img": "/images/showcase/revolvermenswear-co-uk.webp"
+  },
+  {
+    "slug": "connecto-ma",
+    "name": "Connecto",
+    "url": "https://connecto.ma/",
+    "category": "Electronics",
+    "text": "Computers, gaming and tech in Morocco",
+    "theme": "cello",
+    "img": "/images/showcase/connecto-ma.webp"
+  },
+  {
+    "slug": "paneli-hr",
+    "name": "Paneli.hr",
+    "url": "https://paneli.hr/",
+    "category": "Home",
+    "text": "Decorative wall panels in Croatia",
+    "theme": "koto",
+    "img": "/images/showcase/paneli-hr.webp"
+  },
+  {
+    "slug": "bubinna-com",
+    "name": "Bubinna",
+    "url": "https://bubinna.com/",
+    "category": "Gifts & Cards",
+    "text": "Educational toys for every age",
+    "theme": "cello",
+    "img": "/images/showcase/bubinna-com.webp"
+  },
+  {
+    "slug": "pfonline-co-nz",
+    "name": "Prime Foods Online",
+    "url": "https://pfonline.co.nz/",
+    "category": "Food & Drink",
+    "text": "South Asian groceries in New Zealand",
+    "theme": "viola",
+    "img": "/images/showcase/pfonline-co-nz.webp"
+  },
+  {
+    "slug": "stampandcovergalaxy-com",
+    "name": "Stamp and Cover Galaxy",
+    "url": "https://stampandcovergalaxy.com/",
+    "category": "Hobbies",
+    "text": "Collectible stamps and covers from India",
+    "theme": "piano",
+    "img": "/images/showcase/stampandcovergalaxy-com.webp"
+  },
+  {
+    "slug": "shop-rulouridegazon-ro",
+    "name": "Rulouri de Gazon",
+    "url": "https://shop.rulouridegazon.ro/",
+    "category": "Home",
+    "text": "Natural lawn turf and garden care in Romania",
+    "theme": "piano",
+    "img": "/images/showcase/shop-rulouridegazon-ro.webp"
+  },
+  {
+    "slug": "nationalelectronics-fr",
+    "name": "National Electronics",
+    "url": "https://nationalelectronics.fr/",
+    "category": "Electronics",
+    "text": "Sound systems and DJ gear in Guadeloupe",
+    "theme": "veena",
+    "img": "/images/showcase/nationalelectronics-fr.webp"
+  },
+  {
+    "slug": "mylocalpostoffice-co-uk",
+    "name": "The Home of Cards and Gifts",
+    "url": "https://mylocalpostoffice.co.uk/",
+    "category": "Gifts & Cards",
+    "text": "Cards, gifts and Frenchic paint in the UK",
+    "theme": "veena",
+    "img": "/images/showcase/mylocalpostoffice-co-uk.webp"
+  },
+  {
+    "slug": "padelexpress-com-tr",
+    "name": "Padel Express",
+    "url": "https://padelexpress.com.tr/",
+    "category": "Sports",
+    "text": "Padel rackets, shoes and balls in Turkey",
+    "theme": "flute",
+    "img": "/images/showcase/padelexpress-com-tr.webp"
+  },
+  {
+    "slug": "asiannichehouse-com",
+    "name": "Asian Niche House",
+    "url": "https://asiannichehouse.com/",
+    "category": "Beauty",
+    "text": "Rare Asian perfumes and samples in the UK",
+    "theme": "viola",
+    "img": "/images/showcase/asiannichehouse-com.webp"
+  },
+  {
+    "slug": "trailcorporates-com",
+    "name": "Trail Corporates",
+    "url": "https://trailcorporates.com/",
+    "category": "Gifts & Cards",
+    "text": "Corporate gifts and custom bags from India",
+    "theme": "cello",
+    "img": "/images/showcase/trailcorporates-com.webp"
+  },
+  {
+    "slug": "showcomms-co-uk",
+    "name": "Showcomms",
+    "url": "https://showcomms.co.uk/",
+    "category": "Electronics",
+    "text": "Headsets and intercoms for live events",
+    "theme": "cello",
+    "img": "/images/showcase/showcomms-co-uk.webp"
+  },
+  {
+    "slug": "mvpdistribuicoes-com",
+    "name": "MVP Distribuições",
+    "url": "https://www.mvpdistribuicoes.com/",
+    "category": "Beauty",
+    "text": "Professional salon and barber supplies",
+    "theme": "veena",
+    "img": "/images/showcase/mvpdistribuicoes-com.webp"
+  },
+  {
+    "slug": "dazzlecrest-com",
+    "name": "Dazzlecrest",
+    "url": "https://dazzlecrest.com/",
+    "category": "Jewelry",
+    "text": "Pearl and fashion jewellery from India",
+    "theme": "cello",
+    "img": "/images/showcase/dazzlecrest-com.webp"
+  },
+  {
+    "slug": "audiohub-ae",
+    "name": "AudioHub",
+    "url": "https://audiohub.ae/",
+    "category": "Electronics",
+    "text": "Hi-Fi speakers and amplifiers in the UAE",
+    "theme": "veena",
+    "img": "/images/showcase/audiohub-ae.webp"
+  },
+  {
+    "slug": "ryanscott-com",
+    "name": "Ryan Scott",
+    "url": "https://ryanscott.com/",
+    "category": "Beauty",
+    "text": "Hair care products made in the USA",
+    "theme": "lyra",
+    "img": "/images/showcase/ryanscott-com.webp"
+  },
+  {
+    "slug": "suppliersdirect-co-uk",
+    "name": "Suppliers Direct",
+    "url": "https://suppliersdirect.co.uk/",
+    "category": "Home",
+    "text": "Home, beauty and tech essentials in the UK",
+    "theme": "koto",
+    "img": "/images/showcase/suppliersdirect-co-uk.webp"
+  },
+  {
+    "slug": "collectclub-fr",
+    "name": "Collect Club",
+    "url": "https://collectclub.fr/",
+    "category": "Hobbies",
+    "text": "Pokémon and One Piece cards in France",
+    "theme": "koto",
+    "img": "/images/showcase/collectclub-fr.webp"
+  },
+  {
+    "slug": "brickforge-shop",
+    "name": "Brickforge",
+    "url": "https://brickforge.shop/",
+    "category": "Hobbies",
+    "text": "Building bricks and parts for builders",
+    "theme": "koto",
+    "img": "/images/showcase/brickforge-shop.webp"
+  },
+  {
+    "slug": "fietsleasewinkel-nl",
+    "name": "Fietsleasewinkel",
+    "url": "https://fietsleasewinkel.nl/",
+    "category": "Sports",
+    "text": "Bike leasing in the Netherlands",
+    "theme": "viola",
+    "img": "/images/showcase/fietsleasewinkel-nl.webp"
+  },
+  {
+    "slug": "lilsweettreat-com",
+    "name": "Lil Sweet Treat",
+    "url": "https://lilsweettreat.com/",
+    "category": "Food & Drink",
+    "text": "Hand-picked candy from around the world",
+    "theme": "koto",
+    "img": "/images/showcase/lilsweettreat-com.webp"
+  },
+  {
+    "slug": "swanlaundry-com",
+    "name": "Swan Laundry",
+    "url": "https://swanlaundry.com/",
+    "category": "Business",
+    "text": "Laundry and dry cleaning in Vancouver",
+    "theme": "viola",
+    "img": "/images/showcase/swanlaundry-com.webp"
+  },
+  {
+    "slug": "mcgrathstockfeeds-com-au",
+    "name": "McGrath Stockfeeds",
+    "url": "https://mcgrathstockfeeds.com.au/",
+    "category": "Business",
+    "text": "Farm and pet animal feed in Australia",
+    "theme": "cello",
+    "img": "/images/showcase/mcgrathstockfeeds-com-au.webp"
+  },
+  {
+    "slug": "luxaracrafts-com",
+    "name": "Luxara Crafts",
+    "url": "https://luxaracrafts.com/",
+    "category": "Fashion",
+    "text": "Handmade leather phone cases and bags",
+    "theme": "cello",
+    "img": "/images/showcase/luxaracrafts-com.webp"
+  },
+  {
+    "slug": "gaiiaonline-com",
+    "name": "GAIIA",
+    "url": "https://gaiiaonline.com/",
+    "category": "Fashion",
+    "text": "Premium dresses and occasion wear",
+    "theme": "cello",
+    "img": "/images/showcase/gaiiaonline-com.webp"
+  },
+  {
+    "slug": "montessorilernwelt-com",
+    "name": "Montessori Lernwelt",
+    "url": "https://montessorilernwelt.com/",
+    "category": "Gifts & Cards",
+    "text": "Montessori toys and building blocks",
+    "theme": "cello",
+    "img": "/images/showcase/montessorilernwelt-com.webp"
+  },
+  {
+    "slug": "easure-net",
+    "name": "Easure",
+    "url": "https://easure.net/",
+    "category": "Fashion",
+    "text": "Gothic and dark art clothing",
+    "theme": "koto",
+    "img": "/images/showcase/easure-net.webp"
+  },
+  {
+    "slug": "mall-ggbingo-vn",
+    "name": "GGBingo",
+    "url": "https://mall.ggbingo.vn/",
+    "category": "Home",
+    "text": "Gadgets, bags and home goods in Vietnam",
+    "theme": "cello",
+    "img": "/images/showcase/mall-ggbingo-vn.webp"
+  },
+  {
+    "slug": "foxenhair-com",
+    "name": "Foxen Hair",
+    "url": "https://foxenhair.com/",
+    "category": "Beauty",
+    "text": "Wholesale human hair wigs and closures",
+    "theme": "cello",
+    "img": "/images/showcase/foxenhair-com.webp"
+  },
+  {
+    "slug": "gomixlb-com",
+    "name": "Gomix Brands Outlet",
+    "url": "https://gomixlb.com/",
+    "category": "Home",
+    "text": "Original home and fashion brands in Lebanon",
+    "theme": "cello",
+    "img": "/images/showcase/gomixlb-com.webp"
+  },
+  {
+    "slug": "marksquickprinting-com",
+    "name": "Mark's Quick Printing",
+    "url": "https://marksquickprinting.com/",
+    "category": "Business",
+    "text": "Signs, cards and custom prints in St. Louis",
+    "theme": "cello",
+    "img": "/images/showcase/marksquickprinting-com.webp"
+  },
+  {
+    "slug": "inashadiamonds-com",
+    "name": "Inasha Diamonds",
+    "url": "https://inashadiamonds.com/",
+    "category": "Jewelry",
+    "text": "Lab-grown diamond jewellery from India",
+    "theme": "cello",
+    "img": "/images/showcase/inashadiamonds-com.webp"
+  },
+  {
+    "slug": "gpimoto-com",
+    "name": "GPI Moto",
+    "url": "https://www.gpimoto.com/",
+    "category": "Automotive",
+    "text": "Motorcycle jackets, gloves and riding gear",
+    "theme": "flute",
+    "img": "/images/showcase/gpimoto-com.webp"
+  },
+  {
+    "slug": "dhph-store",
+    "name": "Dragon's Hoard PH",
+    "url": "https://dhph.store/",
+    "category": "Hobbies",
+    "text": "Magic: The Gathering cards in the Philippines",
+    "theme": "koto",
+    "img": "/images/showcase/dhph-store.webp"
+  },
+  {
+    "slug": "afscooters-com",
+    "name": "AF Scooters",
+    "url": "https://afscooters.com/",
+    "category": "Automotive",
+    "text": "Electric scooter parts and batteries in Spain",
+    "theme": "koto",
+    "img": "/images/showcase/afscooters-com.webp"
+  },
+  {
+    "slug": "soundmaxx-online-de",
+    "name": "Soundmaxx",
+    "url": "https://soundmaxx-online.de/",
+    "category": "Electronics",
+    "text": "Retro and modern radios and speakers in Germany",
+    "theme": "cello",
+    "img": "/images/showcase/soundmaxx-online-de.webp"
+  },
+  {
+    "slug": "premier-parking-co-uk",
+    "name": "Premier Parking Manchester",
+    "url": "https://premier-parking.co.uk/",
+    "category": "Business",
+    "text": "Secure event parking in Manchester",
+    "theme": "viola",
+    "img": "/images/showcase/premier-parking-co-uk.webp"
+  },
+  {
+    "slug": "sandrasirles-com",
+    "name": "Sandra Sirles",
+    "url": "https://sandrasirles.com/",
+    "category": "Crafts",
+    "text": "Jewelry making tools and design boxes",
+    "theme": "viola",
+    "img": "/images/showcase/sandrasirles-com.webp"
+  },
+  {
+    "slug": "corral-running-com",
+    "name": "Corral Running",
+    "url": "https://corral-running.com/",
+    "category": "Sports",
+    "text": "Marathon inspired running wear in the UK",
+    "theme": "piano",
+    "img": "/images/showcase/corral-running-com.webp"
+  },
+  {
+    "slug": "merciboutique-com",
+    "name": "Merci",
+    "url": "https://merciboutique.com/",
+    "category": "Fashion",
+    "text": "Boutique handbags, purses and clutches",
+    "theme": "flute",
+    "img": "/images/showcase/merciboutique-com.webp"
+  },
+  {
+    "slug": "everkids-cl",
+    "name": "Everkids",
+    "url": "https://www.everkids.cl/",
+    "category": "Gifts & Cards",
+    "text": "Toys and craft kits for kids in Chile",
+    "theme": "piano",
+    "img": "/images/showcase/everkids-cl.webp"
+  },
+  {
+    "slug": "youngeastb2b-com",
+    "name": "YoungEast",
+    "url": "https://youngeastb2b.com/",
+    "category": "Electronics",
+    "text": "Wholesale smart watches and gadgets",
+    "theme": "poco",
+    "img": "/images/showcase/youngeastb2b-com.webp"
+  },
+  {
+    "slug": "carnivoreusa-com",
+    "name": "Carnivore USA",
+    "url": "https://carnivoreusa.com/",
+    "category": "Fashion",
+    "text": "T-shirts for the carnivore lifestyle",
+    "theme": "poco",
+    "img": "/images/showcase/carnivoreusa-com.webp"
+  },
+  {
+    "slug": "pavaful-com",
+    "name": "Pavaful",
+    "url": "https://www.pavaful.com/",
+    "category": "Electronics",
+    "text": "Phone and audio accessories in Hong Kong",
+    "theme": "cello",
+    "img": "/images/showcase/pavaful-com.webp"
+  },
+  {
+    "slug": "vanisweets-com",
+    "name": "Vani Sweets",
+    "url": "https://vanisweets.com/",
+    "category": "Food & Drink",
+    "text": "Andhra sweets, snacks and pickles from India",
+    "theme": "viola",
+    "img": "/images/showcase/vanisweets-com.webp"
+  },
+  {
+    "slug": "ladodecasa-com-br",
+    "name": "Lado de Casa",
+    "url": "https://www.ladodecasa.com.br/",
+    "category": "Home",
+    "text": "Home decor and tableware in Brazil",
+    "theme": "viola",
+    "img": "/images/showcase/ladodecasa-com-br.webp"
+  },
+  {
+    "slug": "caratixjewelry-com",
+    "name": "Caratix Jewelry",
+    "url": "https://caratixjewelry.com/",
+    "category": "Jewelry",
+    "text": "Cuban chains and moissanite jewelry",
+    "theme": "cello",
+    "img": "/images/showcase/caratixjewelry-com.webp"
+  },
+  {
+    "slug": "lapeaucosmetics-com",
+    "name": "La Peau Cosmetics",
+    "url": "https://lapeaucosmetics.com/",
+    "category": "Beauty",
+    "text": "Korean skincare and routines in French",
+    "theme": "piano",
+    "img": "/images/showcase/lapeaucosmetics-com.webp"
+  },
+  {
+    "slug": "ferrobattutoonline-it",
+    "name": "FerroBattutoOnline",
+    "url": "https://ferrobattutoonline.it/",
+    "category": "Home",
+    "text": "Wrought iron and metal parts in Italy",
+    "theme": "veena",
+    "img": "/images/showcase/ferrobattutoonline-it.webp"
+  },
+  {
+    "slug": "commwork-jp",
+    "name": "CommWork",
+    "url": "https://commwork.jp/",
+    "category": "Fashion",
+    "text": "Workwear and safety shoes in Japan",
+    "theme": "cello",
+    "img": "/images/showcase/commwork-jp.webp"
+  },
+  {
+    "slug": "sparetronix-in",
+    "name": "Sparetronix",
+    "url": "https://sparetronix.in/",
+    "category": "Electronics",
+    "text": "Apple device spare parts in India",
+    "theme": "cello",
+    "img": "/images/showcase/sparetronix-in.webp"
+  },
+  {
+    "slug": "insta-veg-com",
+    "name": "InstaVeg",
+    "url": "https://insta-veg.com/",
+    "category": "Food & Drink",
+    "text": "Fresh fruit and veg delivery in Los Angeles",
+    "theme": "viola",
+    "img": "/images/showcase/insta-veg-com.webp"
+  },
+  {
+    "slug": "nrecollection-com",
+    "name": "NRE Collection",
+    "url": "https://www.nrecollection.com/",
+    "category": "Fashion",
+    "text": "Embroidered chiffon and silk dresses",
+    "theme": "viola",
+    "img": "/images/showcase/nrecollection-com.webp"
+  },
+  {
+    "slug": "fruitfulv-com",
+    "name": "Fruitful Ventures",
+    "url": "https://fruitfulv.com/",
+    "category": "Food & Drink",
+    "text": "Fresh fruit and gift hampers in Singapore",
+    "theme": "poco",
+    "img": "/images/showcase/fruitfulv-com.webp"
+  },
+  {
+    "slug": "keymotive-com",
+    "name": "Keymotive",
+    "url": "https://www.keymotive.com/",
+    "category": "Automotive",
+    "text": "Mobile car key service in Texas",
+    "theme": "viola",
+    "img": "/images/showcase/keymotive-com.webp"
+  },
+  {
+    "slug": "my-swag-catalog-com",
+    "name": "ClearZero Design",
+    "url": "https://my-swag-catalog.com/",
+    "category": "Business",
+    "text": "Custom company swag and branding",
+    "theme": "viola",
+    "img": "/images/showcase/my-swag-catalog-com.webp"
+  },
+  {
+    "slug": "bloodlinestreetwear-com",
+    "name": "Bloodline Streetwear",
+    "url": "https://bloodlinestreetwear.com/",
+    "category": "Fashion",
+    "text": "Graphic hoodies, tees and sweatsuits",
+    "theme": "cello",
+    "img": "/images/showcase/bloodlinestreetwear-com.webp"
+  },
+  {
+    "slug": "lollsea-com",
+    "name": "Lollsea",
+    "url": "https://www.lollsea.com/",
+    "category": "Beauty",
+    "text": "Gentle skincare for glowing, healthy skin",
+    "theme": "viola",
+    "img": "/images/showcase/lollsea-com.webp"
+  },
+  {
+    "slug": "beautykorea-nl",
+    "name": "Beauty Korea",
+    "url": "https://beautykorea.nl/",
+    "category": "Beauty",
+    "text": "Korean skincare in the Netherlands",
+    "theme": "piano",
+    "img": "/images/showcase/beautykorea-nl.webp"
+  },
+  {
+    "slug": "sg-kempstoncontrols-com",
+    "name": "PAC Components",
+    "url": "https://sg.kempstoncontrols.com/",
+    "category": "Electronics",
+    "text": "Electrical and electronic parts in Singapore",
+    "theme": "veena",
+    "img": "/images/showcase/sg-kempstoncontrols-com.webp"
+  },
+  {
+    "slug": "shipmyfloors-com",
+    "name": "Ship My Floors",
+    "url": "https://shipmyfloors.com/",
+    "category": "Home",
+    "text": "Hardwood, tile, carpet and vinyl flooring",
+    "theme": "veena",
+    "img": "/images/showcase/shipmyfloors-com.webp"
+  },
+  {
+    "slug": "merlinsminiatures-co-uk",
+    "name": "Merlins Miniatures",
+    "url": "https://merlinsminiatures.co.uk/",
+    "category": "Hobbies",
+    "text": "Warhammer, miniatures and hobby supplies",
+    "theme": "veena",
+    "img": "/images/showcase/merlinsminiatures-co-uk.webp"
+  },
+  {
+    "slug": "green2you-pt",
+    "name": "Green2You",
+    "url": "https://green2you.pt/",
+    "category": "Home",
+    "text": "Zero-waste grocery and eco goods in Portugal",
+    "theme": "viola",
+    "img": "/images/showcase/green2you-pt.webp"
+  },
+  {
+    "slug": "visiontrain-org",
+    "name": "Vision Train",
+    "url": "https://visiontrain.org/",
+    "category": "Business",
+    "text": "Global online community for artists",
+    "theme": "piano",
+    "img": "/images/showcase/visiontrain-org.webp"
+  },
+  {
+    "slug": "whistleandflute-com",
+    "name": "Whistle & Flute",
+    "url": "https://whistleandflute.com/",
+    "category": "Fashion",
+    "text": "Gender-free kids and family clothing in Canada",
+    "theme": "koto",
+    "img": "/images/showcase/whistleandflute-com.webp"
+  },
+  {
+    "slug": "latikajewelry-com",
+    "name": "Latika Jewelry",
+    "url": "https://latikajewelry.com/",
+    "category": "Jewelry",
+    "text": "Handcrafted gold and silver jewelry",
+    "theme": "cello",
+    "img": "/images/showcase/latikajewelry-com.webp"
+  },
+  {
+    "slug": "trestlesclothingcompany-com",
+    "name": "Trestles Clothing Company",
+    "url": "https://trestlesclothingcompany.com/",
+    "category": "Fashion",
+    "text": "Boho beach dresses and vintage styles",
+    "theme": "piano",
+    "img": "/images/showcase/trestlesclothingcompany-com.webp"
+  },
+  {
+    "slug": "ahrtalfotos-de",
+    "name": "Ahrtalfotos",
+    "url": "https://www.ahrtalfotos.de/",
+    "category": "Home",
+    "text": "Wall art and photo calendars from Germany",
+    "theme": "piano",
+    "img": "/images/showcase/ahrtalfotos-de.webp"
+  },
+  {
+    "slug": "mdcflexiclean-co-uk",
+    "name": "Flexiclean",
+    "url": "https://mdcflexiclean.co.uk/",
+    "category": "Business",
+    "text": "Commercial cleaning services in Scotland",
+    "theme": "viola",
+    "img": "/images/showcase/mdcflexiclean-co-uk.webp"
+  },
+  {
+    "slug": "locuino-ro",
+    "name": "Locuino",
+    "url": "https://locuino.ro/",
+    "category": "Home",
+    "text": "Home, beauty and baby products in Romania",
+    "theme": "cello",
+    "img": "/images/showcase/locuino-ro.webp"
+  },
+  {
+    "slug": "soothee-store-com",
+    "name": "Soothee",
+    "url": "https://soothee-store.com/",
+    "category": "Crafts",
+    "text": "DIY book nook and miniature house kits",
+    "theme": "cello",
+    "img": "/images/showcase/soothee-store-com.webp"
+  },
+  {
+    "slug": "adlibfashion-com",
+    "name": "ad-lib",
+    "url": "https://www.adlibfashion.com/",
+    "category": "Fashion",
+    "text": "Casual fashion label from Hong Kong",
+    "theme": "lyra",
+    "img": "/images/showcase/adlibfashion-com.webp"
+  },
+  {
+    "slug": "shop-calicuttextiles-com",
+    "name": "Calicut Textiles",
+    "url": "https://shop.calicuttextiles.com/",
+    "category": "Fashion",
+    "text": "Silk sarees and dress materials from India",
+    "theme": "cello",
+    "img": "/images/showcase/shop-calicuttextiles-com.webp"
+  },
+  {
+    "slug": "spaarsh-in",
+    "name": "Spaarsh",
+    "url": "https://spaarsh.in/",
+    "category": "Jewelry",
+    "text": "Gold-plated traditional jewellery from India",
+    "theme": "piano",
+    "img": "/images/showcase/spaarsh-in.webp"
+  },
+  {
+    "slug": "trumarkcollective-com",
+    "name": "TruMark Collective",
+    "url": "https://www.trumarkcollective.com/",
+    "category": "Business",
+    "text": "Custom printed apparel for brands",
+    "theme": "piano",
+    "img": "/images/showcase/trumarkcollective-com.webp"
+  },
+  {
+    "slug": "farmex-cl",
+    "name": "Farmex",
+    "url": "https://farmex.cl/",
+    "category": "Beauty",
+    "text": "Online pharmacy and skincare in Chile",
+    "theme": "veena",
+    "img": "/images/showcase/farmex-cl.webp"
+  },
+  {
+    "slug": "autopartstr-com",
+    "name": "AutoPartsTR",
+    "url": "https://autopartstr.com/",
+    "category": "Automotive",
+    "text": "Original car spare parts in Turkey",
+    "theme": "cello",
+    "img": "/images/showcase/autopartstr-com.webp"
+  },
+  {
+    "slug": "shopyneer-com",
+    "name": "Shopyneer",
+    "url": "https://shopyneer.com/",
+    "category": "Fashion",
+    "text": "Women's innerwear and homewear in Egypt",
+    "theme": "poco",
+    "img": "/images/showcase/shopyneer-com.webp"
+  },
+  {
+    "slug": "shop-sg-canon",
+    "name": "Canon Singapore",
+    "url": "https://shop.sg.canon/",
+    "category": "Electronics",
+    "text": "Cameras, lenses and printers in Singapore",
+    "theme": "cello",
+    "img": "/images/showcase/shop-sg-canon.webp"
+  },
+  {
+    "slug": "noshi-lt",
+    "name": "Noshi",
+    "url": "https://noshi.lt/",
+    "category": "Food & Drink",
+    "text": "Japanese and Asian snacks in Lithuania",
+    "theme": "koto",
+    "img": "/images/showcase/noshi-lt.webp"
+  },
+  {
+    "slug": "loveandsweetga-com",
+    "name": "Love & Sweet GA",
+    "url": "https://loveandsweetga.com/",
+    "category": "Gifts & Cards",
+    "text": "Rose bouquets, balloons and gift trays",
+    "theme": "piano",
+    "img": "/images/showcase/loveandsweetga-com.webp"
+  },
+  {
+    "slug": "casehappy-co-uk",
+    "name": "Case Happy",
+    "url": "https://casehappy.co.uk/",
+    "category": "Electronics",
+    "text": "Kindle, iPad and phone cases in the UK",
+    "theme": "veena",
+    "img": "/images/showcase/casehappy-co-uk.webp"
+  },
+  {
+    "slug": "indiaathome-com-au",
+    "name": "India At Home",
+    "url": "https://www.indiaathome.com.au/",
+    "category": "Food & Drink",
+    "text": "Indian grocery store in Melbourne",
+    "theme": "poco",
+    "img": "/images/showcase/indiaathome-com-au.webp"
+  },
+  {
+    "slug": "pgs-ne-jp",
+    "name": "PGS",
+    "url": "https://www.pgs.ne.jp/",
+    "category": "Hobbies",
+    "text": "Official music, movie and anime merch in Japan",
+    "theme": "koto",
+    "img": "/images/showcase/pgs-ne-jp.webp"
+  },
+  {
+    "slug": "thelostvault-co-uk",
+    "name": "The Lost Vault",
+    "url": "https://thelostvault.co.uk/",
+    "category": "Hobbies",
+    "text": "Collectibles, trading cards and memorabilia",
+    "theme": "piano",
+    "img": "/images/showcase/thelostvault-co-uk.webp"
+  },
+  {
+    "slug": "sellthevision-com",
+    "name": "Sell The Vision",
+    "url": "https://sellthevision.com/",
+    "category": "Business",
+    "text": "Marketing agency in Connecticut",
+    "theme": "viola",
+    "img": "/images/showcase/sellthevision-com.webp"
+  },
+  {
+    "slug": "holypaperco-com",
+    "name": "HolyPaperCo",
+    "url": "https://www.holypaperco.com/",
+    "category": "Gifts & Cards",
+    "text": "Scripture-based sticky note tracts",
+    "theme": "viola",
+    "img": "/images/showcase/holypaperco-com.webp"
+  },
+  {
+    "slug": "cyconveni-com",
+    "name": "CyConveni",
+    "url": "https://cyconveni.com/",
+    "category": "Hobbies",
+    "text": "Official Cygames game merch from Japan",
+    "theme": "koto",
+    "img": "/images/showcase/cyconveni-com.webp"
+  },
+  {
+    "slug": "ashokathreads-com",
+    "name": "Ashoka Threads",
+    "url": "https://ashokathreads.com/",
+    "category": "Fashion",
+    "text": "Ready-to-ship silk sarees and kurtas from India",
+    "theme": "flute",
+    "img": "/images/showcase/ashokathreads-com.webp"
+  },
+  {
+    "slug": "food-share-vn",
+    "name": "Share Circle",
+    "url": "https://food-share.vn/",
+    "category": "Food & Drink",
+    "text": "Fresh meat and fine wine in Ho Chi Minh City",
+    "theme": "cello",
+    "img": "/images/showcase/food-share-vn.webp"
+  },
+  {
+    "slug": "onurla-com",
+    "name": "Onurla",
+    "url": "https://www.onurla.com/",
+    "category": "Jewelry",
+    "text": "Natural stone and silver bracelets from Turkey",
+    "theme": "cello",
+    "img": "/images/showcase/onurla-com.webp"
+  },
+  {
+    "slug": "firewoodfactory-co-nz",
+    "name": "Firewood Factory",
+    "url": "https://www.firewoodfactory.co.nz/",
+    "category": "Home",
+    "text": "Premium dry firewood in Waikato, New Zealand",
+    "theme": "lyra",
+    "img": "/images/showcase/firewoodfactory-co-nz.webp"
+  },
+  {
+    "slug": "shophydraxpress-com",
+    "name": "HydraXpress",
+    "url": "https://shophydraxpress.com/",
+    "category": "Business",
+    "text": "Custom printed clothing, mugs and tumblers",
+    "theme": "cello",
+    "img": "/images/showcase/shophydraxpress-com.webp"
+  },
+  {
+    "slug": "nueaffair-com",
+    "name": "Nue Affair",
+    "url": "https://nueaffair.com/",
+    "category": "Fashion",
+    "text": "Comfort innerwear and nightwear from India",
+    "theme": "flute",
+    "img": "/images/showcase/nueaffair-com.webp"
+  },
+  {
+    "slug": "hoihoiacessorios-com-br",
+    "name": "Hoihoi",
+    "url": "https://www.hoihoiacessorios.com.br/",
+    "category": "Jewelry",
+    "text": "Gemstone rings, earrings and necklaces in Brazil",
+    "theme": "lyra",
+    "img": "/images/showcase/hoihoiacessorios-com-br.webp"
+  },
+  {
+    "slug": "pdrinox-com",
+    "name": "PDR INOX",
+    "url": "https://pdrinox.com/",
+    "category": "Automotive",
+    "text": "Professional paintless dent repair tools",
+    "theme": "poco",
+    "img": "/images/showcase/pdrinox-com.webp"
+  },
+  {
+    "slug": "ajdrinks-be",
+    "name": "AJDrinks",
+    "url": "https://ajdrinks.be/",
+    "category": "Food & Drink",
+    "text": "Irish stout and beer in Belgium",
+    "theme": "viola",
+    "img": "/images/showcase/ajdrinks-be.webp"
+  },
+  {
+    "slug": "wetceaom-com",
+    "name": "Wetceaom",
+    "url": "https://www.wetceaom.com/",
+    "category": "Hobbies",
+    "text": "Display cases and frames for LEGO models",
+    "theme": "cello",
+    "img": "/images/showcase/wetceaom-com.webp"
+  },
+  {
+    "slug": "fotocentreindia-com",
+    "name": "Foto Centre India",
+    "url": "https://fotocentreindia.com/",
+    "category": "Electronics",
+    "text": "Cameras, lenses and pro audio in Mumbai",
+    "theme": "lyra",
+    "img": "/images/showcase/fotocentreindia-com.webp"
+  },
+  {
+    "slug": "springandrepublic-com",
+    "name": "Spring And Republic",
+    "url": "https://springandrepublic.com/",
+    "category": "Fashion",
+    "text": "Organic cotton clothing from Iceland",
+    "theme": "piano",
+    "img": "/images/showcase/springandrepublic-com.webp"
+  },
+  {
+    "slug": "baterista-sales-com",
+    "name": "Baterista Sales",
+    "url": "https://baterista-sales.com/",
+    "category": "Hobbies",
+    "text": "Drums, cymbals and drumheads in Canada",
+    "theme": "koto",
+    "img": "/images/showcase/baterista-sales-com.webp"
+  },
+  {
+    "slug": "hayat-organic-com",
+    "name": "Hayat Organic",
+    "url": "https://hayat-organic.com/",
+    "category": "Beauty",
+    "text": "Organic wellness products in Kuwait",
+    "theme": "viola",
+    "img": "/images/showcase/hayat-organic-com.webp"
+  },
+  {
+    "slug": "eoatecnologia-com",
+    "name": "EOA Tecnología",
+    "url": "https://eoatecnologia.com/",
+    "category": "Electronics",
+    "text": "Cameras, lenses and drones in Colombia",
+    "theme": "koto",
+    "img": "/images/showcase/eoatecnologia-com.webp"
+  },
+  {
+    "slug": "euronovadeli-com",
+    "name": "EuroNova Deli",
+    "url": "https://euronovadeli.com/",
+    "category": "Food & Drink",
+    "text": "European deli foods and sweets in Canada",
+    "theme": "viola",
+    "img": "/images/showcase/euronovadeli-com.webp"
+  },
+  {
+    "slug": "butterscotchsofa-com",
+    "name": "Butterscotch",
+    "url": "https://butterscotchsofa.com/",
+    "category": "Home",
+    "text": "Modular sofas with washable covers",
+    "theme": "veena",
+    "img": "/images/showcase/butterscotchsofa-com.webp"
+  },
+  {
+    "slug": "arkfurnitures-com",
+    "name": "ARK Furnitures",
+    "url": "https://arkfurnitures.com/",
+    "category": "Home",
+    "text": "Office furniture and workspace solutions",
+    "theme": "veena",
+    "img": "/images/showcase/arkfurnitures-com.webp"
+  },
+  {
+    "slug": "assemblr-nl",
+    "name": "Assemblr",
+    "url": "https://www.assemblr.nl/",
+    "category": "Crafts",
+    "text": "Wooden 3D kits and book nooks, Netherlands",
+    "theme": "veena",
+    "img": "/images/showcase/assemblr-nl.webp"
+  },
+  {
+    "slug": "petruzzellimoda-it",
+    "name": "Petruzzelli Moda",
+    "url": "https://petruzzellimoda.it/",
+    "category": "Fashion",
+    "text": "Designer fashion boutique in Italy",
+    "theme": "cello",
+    "img": "/images/showcase/petruzzellimoda-it.webp"
+  },
+  {
+    "slug": "germainedecapuccini-com-sg",
+    "name": "Germaine de Capuccini",
+    "url": "https://www.germainedecapuccini.com.sg/",
+    "category": "Beauty",
+    "text": "Professional Spanish skincare in Singapore",
+    "theme": "lyra",
+    "img": "/images/showcase/germainedecapuccini-com-sg.webp"
+  },
+  {
+    "slug": "miaslatinsupermarket-com",
+    "name": "Mia's Latin Supermarket",
+    "url": "https://miaslatinsupermarket.com/",
+    "category": "Food & Drink",
+    "text": "Latin grocery store in Savannah, Georgia",
+    "theme": "poco",
+    "img": "/images/showcase/miaslatinsupermarket-com.webp"
+  },
+  {
+    "slug": "kawaiistore-in",
+    "name": "Kawaii Store",
+    "url": "https://kawaiistore.in/",
+    "category": "Gifts & Cards",
+    "text": "Cute toys and character gifts in India",
+    "theme": "cello",
+    "img": "/images/showcase/kawaiistore-in.webp"
+  },
+  {
+    "slug": "soleiabeachwear-com",
+    "name": "Soleia",
+    "url": "https://www.soleiabeachwear.com/",
+    "category": "Fashion",
+    "text": "Handmade beach and resort wear from Dubai",
+    "theme": "flute",
+    "img": "/images/showcase/soleiabeachwear-com.webp"
+  },
+  {
+    "slug": "arsarma-net",
+    "name": "Ars Arma",
+    "url": "https://arsarma.net/",
+    "category": "Sports",
+    "text": "Tactical gear, belts and protective wear",
+    "theme": "veena",
+    "img": "/images/showcase/arsarma-net.webp"
+  },
+  {
+    "slug": "eu-aeke-com",
+    "name": "AEKE",
+    "url": "https://eu.aeke.com/",
+    "category": "Sports",
+    "text": "AI-powered smart home gyms",
+    "theme": "lyra",
+    "img": "/images/showcase/eu-aeke-com.webp"
+  },
+  {
+    "slug": "collective97-com",
+    "name": "Collective97",
+    "url": "https://collective97.com/",
+    "category": "Fashion",
+    "text": "Premium streetwear and leather goods",
+    "theme": "lyra",
+    "img": "/images/showcase/collective97-com.webp"
+  },
+  {
+    "slug": "online-microworldinfosol-com",
+    "name": "Microworld Infosol",
+    "url": "https://online.microworldinfosol.com/",
+    "category": "Electronics",
+    "text": "HP laptops and Huion tablets in India",
+    "theme": "veena",
+    "img": "/images/showcase/online-microworldinfosol-com.webp"
+  },
+  {
+    "slug": "webshop-texport-at",
+    "name": "TEXPORT",
+    "url": "https://webshop.texport.at/",
+    "category": "Gifts & Cards",
+    "text": "Firefighter bags, bears and fan gifts, Austria",
+    "theme": "lyra",
+    "img": "/images/showcase/webshop-texport-at.webp"
+  },
+  {
+    "slug": "crownindustrialsupplies-co-za",
+    "name": "Crown Industrial Supplies",
+    "url": "https://crownindustrialsupplies.co.za/",
+    "category": "Business",
+    "text": "Tools and workshop gear in South Africa",
+    "theme": "cello",
+    "img": "/images/showcase/crownindustrialsupplies-co-za.webp"
+  },
+  {
+    "slug": "kelonaplay-com",
+    "name": "Kelona",
+    "url": "https://kelonaplay.com/",
+    "category": "Hobbies",
+    "text": "Educational play mats for children, UAE",
+    "theme": "koto",
+    "img": "/images/showcase/kelonaplay-com.webp"
+  },
+  {
+    "slug": "activeava-com",
+    "name": "ActiveAva",
+    "url": "https://www.activeava.com/",
+    "category": "Fashion",
+    "text": "Women's leggings, tops and activewear",
+    "theme": "lyra",
+    "img": "/images/showcase/activeava-com.webp"
+  },
+  {
+    "slug": "x431store-de",
+    "name": "X431 Store",
+    "url": "https://www.x431store.de/",
+    "category": "Automotive",
+    "text": "Launch car diagnostic tools in Germany",
+    "theme": "cello",
+    "img": "/images/showcase/x431store-de.webp"
+  },
+  {
+    "slug": "khaddykidsshoppingworld-com",
+    "name": "Khaddy Kids",
+    "url": "https://khaddykidsshoppingworld.com/",
+    "category": "Fashion",
+    "text": "Baby and kids clothing, toys and gifts",
+    "theme": "veena",
+    "img": "/images/showcase/khaddykidsshoppingworld-com.webp"
+  },
+  {
+    "slug": "topstar-co-nz",
+    "name": "Top Star Services",
+    "url": "https://topstar.co.nz/",
+    "category": "Business",
+    "text": "Professional cleaning services in New Zealand",
+    "theme": "viola",
+    "img": "/images/showcase/topstar-co-nz.webp"
+  },
+  {
+    "slug": "truspec-com",
+    "name": "Tru-Spec",
+    "url": "https://www.truspec.com/",
+    "category": "Fashion",
+    "text": "Tactical clothing for first responders",
+    "theme": "cello",
+    "img": "/images/showcase/truspec-com.webp"
+  },
+  {
+    "slug": "steelroots-co-uk",
+    "name": "SteelRoots",
+    "url": "https://steelroots.co.uk/",
+    "category": "Home",
+    "text": "Hydroponics and indoor gardening, Chesterfield",
+    "theme": "cello",
+    "img": "/images/showcase/steelroots-co-uk.webp"
+  },
+  {
+    "slug": "morethanparty-com-au",
+    "name": "More Than Party",
+    "url": "https://www.morethanparty.com.au/",
+    "category": "Gifts & Cards",
+    "text": "Party decorations and supplies, Australia",
+    "theme": "poco",
+    "img": "/images/showcase/morethanparty-com-au.webp"
+  },
+  {
+    "slug": "kikwetu-us",
+    "name": "Kikwetu",
+    "url": "https://kikwetu.us/",
+    "category": "Fashion",
+    "text": "Kenyan-inspired clothing and accessories",
+    "theme": "viola",
+    "img": "/images/showcase/kikwetu-us.webp"
+  },
+  {
+    "slug": "klaptap-com",
+    "name": "Klaptap",
+    "url": "https://klaptap.com/",
+    "category": "Hobbies",
+    "text": "LEGO sets and collectibles in Lebanon",
+    "theme": "veena",
+    "img": "/images/showcase/klaptap-com.webp"
+  },
+  {
+    "slug": "rugwyn-com",
+    "name": "Rugwyn",
+    "url": "https://rugwyn.com/",
+    "category": "Home",
+    "text": "Hand-tufted wool rugs made in India",
+    "theme": "poco",
+    "img": "/images/showcase/rugwyn-com.webp"
+  },
+  {
+    "slug": "neveeparis-com",
+    "name": "Névée Paré",
+    "url": "https://neveeparis.com/",
+    "category": "Beauty",
+    "text": "Luxury skincare rituals",
+    "theme": "lyra",
+    "img": "/images/showcase/neveeparis-com.webp"
+  },
+  {
+    "slug": "wishimicrogreens-com",
+    "name": "Wishi Fresh Farms",
+    "url": "https://wishimicrogreens.com/",
+    "category": "Food & Drink",
+    "text": "Fresh microgreens delivered in India",
+    "theme": "viola",
+    "img": "/images/showcase/wishimicrogreens-com.webp"
+  },
+  {
+    "slug": "nesteliohome-com",
+    "name": "Nestelio",
+    "url": "https://nesteliohome.com/",
+    "category": "Home",
+    "text": "Sofas, tables and couch covers",
+    "theme": "piano",
+    "img": "/images/showcase/nesteliohome-com.webp"
+  },
+  {
+    "slug": "faceaestheticclinic-ie",
+    "name": "FACE Aesthetic Clinic",
+    "url": "https://faceaestheticclinic.ie/",
+    "category": "Beauty",
+    "text": "Skin and laser clinic in Mayo, Ireland",
+    "theme": "flute",
+    "img": "/images/showcase/faceaestheticclinic-ie.webp"
+  },
+  {
+    "slug": "produktyzfarmy-pl",
+    "name": "Produkty z Farmy",
+    "url": "https://produktyzfarmy.pl/",
+    "category": "Food & Drink",
+    "text": "Organic farm food in Poland",
+    "theme": "viola",
+    "img": "/images/showcase/produktyzfarmy-pl.webp"
+  },
+  {
+    "slug": "krystaljones-ca",
+    "name": "Gaias Glasswear",
+    "url": "https://www.krystaljones.ca/",
+    "category": "Crafts",
+    "text": "Handmade glass art from Alberta, Canada",
+    "theme": "piano",
+    "img": "/images/showcase/krystaljones-ca.webp"
+  },
+  {
+    "slug": "maxxkidz-nl",
+    "name": "Maxxkidz",
+    "url": "https://maxxkidz.nl/",
+    "category": "Hobbies",
+    "text": "Wooden toys and play kitchens, Netherlands",
+    "theme": "piano",
+    "img": "/images/showcase/maxxkidz-nl.webp"
+  },
+  {
+    "slug": "lora-bio",
+    "name": "LORA",
+    "url": "https://www.lora.bio/",
+    "category": "Beauty",
+    "text": "Sugar-free vitamin strips for kids",
+    "theme": "koto",
+    "img": "/images/showcase/lora-bio.webp"
+  },
+  {
+    "slug": "thefactoryrateshop-com",
+    "name": "The Factory Rate Shop",
+    "url": "https://www.thefactoryrateshop.com/",
+    "category": "Fashion",
+    "text": "Men's kurtas, jackets and ethnic wear",
+    "theme": "koto",
+    "img": "/images/showcase/thefactoryrateshop-com.webp"
+  },
+  {
+    "slug": "organicvit-nl",
+    "name": "Organic Vit",
+    "url": "https://organicvit.nl/",
+    "category": "Beauty",
+    "text": "Vitamins, beauty and baby care, Netherlands",
+    "theme": "poco",
+    "img": "/images/showcase/organicvit-nl.webp"
+  },
+  {
+    "slug": "eyasplatamexicana-com",
+    "name": "Eya's Plata Mexicana",
+    "url": "https://eyasplatamexicana.com/",
+    "category": "Jewelry",
+    "text": "Handmade .925 silver jewelry from Taxco",
+    "theme": "cello",
+    "img": "/images/showcase/eyasplatamexicana-com.webp"
+  },
+  {
+    "slug": "buyanwar-com",
+    "name": "Anwar Al Mohammediya",
+    "url": "https://buyanwar.com/",
+    "category": "Electronics",
+    "text": "Network and IT equipment in Kuwait",
+    "theme": "cello",
+    "img": "/images/showcase/buyanwar-com.webp"
+  },
+  {
+    "slug": "caelequipment-com",
+    "name": "Capital Automotive Equipment",
+    "url": "https://caelequipment.com/",
+    "category": "Automotive",
+    "text": "Car lifts, forklifts and garage equipment",
+    "theme": "koto",
+    "img": "/images/showcase/caelequipment-com.webp"
+  },
+  {
+    "slug": "discoverytoys-us",
+    "name": "Discovery Toys",
+    "url": "https://www.discoverytoys.us/",
+    "category": "Hobbies",
+    "text": "Educational toys, books and games",
+    "theme": "cello",
+    "img": "/images/showcase/discoverytoys-us.webp"
+  },
+  {
+    "slug": "meats-com-sa",
+    "name": "Meat and More",
+    "url": "https://meats.com.sa/",
+    "category": "Food & Drink",
+    "text": "Fresh meat and butchery in Saudi Arabia",
+    "theme": "poco",
+    "img": "/images/showcase/meats-com-sa.webp"
+  },
+  {
+    "slug": "joyfuldreamer-com",
+    "name": "Joyful Dreamer",
+    "url": "https://www.joyfuldreamer.com/",
+    "category": "Gifts & Cards",
+    "text": "Personalized gifts and home decor",
+    "theme": "piano",
+    "img": "/images/showcase/joyfuldreamer-com.webp"
+  },
+  {
+    "slug": "pflegediscount-de",
+    "name": "Pflege-Discount",
+    "url": "https://pflegediscount.de/",
+    "category": "Beauty",
+    "text": "Home care products in Germany",
+    "theme": "viola",
+    "img": "/images/showcase/pflegediscount-de.webp"
+  },
+  {
+    "slug": "memoncloth-com",
+    "name": "Memon Cloth",
+    "url": "https://memoncloth.com/",
+    "category": "Fashion",
+    "text": "Embroidered lawn and cotton suits",
+    "theme": "veena",
+    "img": "/images/showcase/memoncloth-com.webp"
+  },
+  {
+    "slug": "weleny-com",
+    "name": "WELENY",
+    "url": "https://www.weleny.com/",
+    "category": "Fashion",
+    "text": "White tailored sets for women",
+    "theme": "flute",
+    "img": "/images/showcase/weleny-com.webp"
+  },
+  {
+    "slug": "twiggpuzzles-com-au",
+    "name": "Twigg Puzzles",
+    "url": "https://twiggpuzzles.com.au/",
+    "category": "Hobbies",
+    "text": "Hand-drawn wooden puzzles from Australia",
+    "theme": "cello",
+    "img": "/images/showcase/twiggpuzzles-com-au.webp"
+  },
+  {
+    "slug": "betterbrewer-com-au",
+    "name": "Better Brewer",
+    "url": "https://www.betterbrewer.com.au/",
+    "category": "Food & Drink",
+    "text": "Homebrew and distilling shop, Australia",
+    "theme": "cello",
+    "img": "/images/showcase/betterbrewer-com-au.webp"
+  },
+  {
+    "slug": "hermosa-online-com",
+    "name": "HERMOSA",
+    "url": "https://hermosa-online.com/",
+    "category": "Home",
+    "text": "Lighting and interiors from Kamakura, Japan",
+    "theme": "koto",
+    "img": "/images/showcase/hermosa-online-com.webp"
+  },
+  {
+    "slug": "moorxmoro-com",
+    "name": "MOORXMORO",
+    "url": "https://www.moorxmoro.com/",
+    "category": "Fashion",
+    "text": "Men's jeans, shirts and cargo pants, India",
+    "theme": "cello",
+    "img": "/images/showcase/moorxmoro-com.webp"
+  },
+  {
+    "slug": "formatoart-com",
+    "name": "Formato Fine Arts",
+    "url": "https://formatoart.com/",
+    "category": "Crafts",
+    "text": "Paintings, ceramics and prints from Virginia",
+    "theme": "piano",
+    "img": "/images/showcase/formatoart-com.webp"
+  },
+  {
+    "slug": "tattooedandsuccessful-com",
+    "name": "Tattooed & Successful",
+    "url": "https://tattooedandsuccessful.com/",
+    "category": "Fashion",
+    "text": "Tattoo-inspired clothing and apparel",
+    "theme": "viola",
+    "img": "/images/showcase/tattooedandsuccessful-com.webp"
+  },
+  {
+    "slug": "cobeek-com",
+    "name": "COBEEK",
+    "url": "https://cobeek.com/",
+    "category": "Beauty",
+    "text": "Ultrasonic cleaners for dental appliances",
+    "theme": "veena",
+    "img": "/images/showcase/cobeek-com.webp"
+  },
+  {
+    "slug": "fuelcoparts-com-au",
+    "name": "Fuelco Parts",
+    "url": "https://www.fuelcoparts.com.au/",
+    "category": "Automotive",
+    "text": "Fuel tanks, pumps and parts in Australia",
+    "theme": "veena",
+    "img": "/images/showcase/fuelcoparts-com-au.webp"
+  },
+  {
+    "slug": "outleck-com",
+    "name": "Outleck",
+    "url": "https://outleck.com/",
+    "category": "Home",
+    "text": "Indoor and outdoor lighting from Liverpool",
+    "theme": "piano",
+    "img": "/images/showcase/outleck-com.webp"
+  },
+  {
+    "slug": "nvskids-com",
+    "name": "NVS Kids",
+    "url": "https://nvskids.com/",
+    "category": "Hobbies",
+    "text": "Premium baby bedding and feeding essentials",
+    "theme": "koto",
+    "img": "/images/showcase/nvskids-com.webp"
+  },
+  {
+    "slug": "zainexa-kbeauty-com",
+    "name": "Zainexa K-Beauty",
+    "url": "https://www.zainexa-kbeauty.com/",
+    "category": "Beauty",
+    "text": "Korean skincare and beauty products",
+    "theme": "cello",
+    "img": "/images/showcase/zainexa-kbeauty-com.webp"
+  },
+  {
+    "slug": "hotpods-in",
+    "name": "Hotpods",
+    "url": "https://hotpods.in/",
+    "category": "Electronics",
+    "text": "Wireless earbuds and smart gadgets, India",
+    "theme": "poco",
+    "img": "/images/showcase/hotpods-in.webp"
+  },
+  {
+    "slug": "sportzone-co",
+    "name": "Sportzone",
+    "url": "https://sportzone.co/",
+    "category": "Sports",
+    "text": "Sports shoes and clothing in Colombia",
+    "theme": "flute",
+    "img": "/images/showcase/sportzone-co.webp"
+  },
+  {
+    "slug": "kit-schmuck-de",
+    "name": "KIT-Schmuck",
+    "url": "https://www.kit-schmuck.de/",
+    "category": "Jewelry",
+    "text": "Jewelry supplies and silver from Germany",
+    "theme": "viola",
+    "img": "/images/showcase/kit-schmuck-de.webp"
+  },
+  {
+    "slug": "inkindiacompany-com",
+    "name": "Ink India Company",
+    "url": "https://inkindiacompany.com/",
+    "category": "Fashion",
+    "text": "Men's shirts, kurtas and co-ord sets",
+    "theme": "piano",
+    "img": "/images/showcase/inkindiacompany-com.webp"
+  },
+  {
+    "slug": "blunique-it",
+    "name": "Blunique",
+    "url": "https://blunique.it/",
+    "category": "Fashion",
+    "text": "Innerwear for women and men, Italy",
+    "theme": "veena",
+    "img": "/images/showcase/blunique-it.webp"
+  },
+  {
+    "slug": "security-keys-com",
+    "name": "Security-Keys",
+    "url": "https://security-keys.com/",
+    "category": "Business",
+    "text": "Keys, cylinders and locks from France",
+    "theme": "viola",
+    "img": "/images/showcase/security-keys-com.webp"
+  },
+  {
+    "slug": "cutecollectablesnz-co-nz",
+    "name": "Cute Collectables NZ",
+    "url": "https://cutecollectablesnz.co.nz/",
+    "category": "Hobbies",
+    "text": "Blind boxes and cute collectables",
+    "theme": "cello",
+    "img": "/images/showcase/cutecollectablesnz-co-nz.webp"
+  },
+  {
+    "slug": "magtribe-com",
+    "name": "Magtribe",
+    "url": "https://magtribe.com/",
+    "category": "Hobbies",
+    "text": "Magnetic building block toys",
+    "theme": "piano",
+    "img": "/images/showcase/magtribe-com.webp"
+  },
+  {
+    "slug": "capitalautoequipment-com",
+    "name": "Capital Automotive Canada",
+    "url": "https://capitalautoequipment.com/",
+    "category": "Automotive",
+    "text": "Car lifts and garage equipment in Canada",
+    "theme": "koto",
+    "img": "/images/showcase/capitalautoequipment-com.webp"
+  },
+  {
+    "slug": "seriva-tr",
+    "name": "Seriva",
+    "url": "https://seriva.tr/",
+    "category": "Jewelry",
+    "text": "Gold-tone earrings, rings and necklaces, Türkiye",
+    "theme": "cello",
+    "img": "/images/showcase/seriva-tr.webp"
+  },
+  {
+    "slug": "centraltek-fr",
+    "name": "Centraltek",
+    "url": "https://centraltek.fr/",
+    "category": "Electronics",
+    "text": "High-tech gear and accessories in France",
+    "theme": "cello",
+    "img": "/images/showcase/centraltek-fr.webp"
+  },
+  {
+    "slug": "elitehairproduct-com",
+    "name": "Elite Hair Products",
+    "url": "https://elitehairproduct.com/",
+    "category": "Beauty",
+    "text": "Salon-grade hair care in Egypt",
+    "theme": "piano",
+    "img": "/images/showcase/elitehairproduct-com.webp"
+  },
+  {
+    "slug": "classichcl-co-nz",
+    "name": "Classic Cookers",
+    "url": "https://www.classichcl.co.nz/",
+    "category": "Home",
+    "text": "Cookers, heating and outdoor fires, New Zealand",
+    "theme": "cello",
+    "img": "/images/showcase/classichcl-co-nz.webp"
+  },
+  {
+    "slug": "rekleta-com",
+    "name": "Rekleta",
+    "url": "https://rekleta.com/",
+    "category": "Home",
+    "text": "Garden power tools and pressure washers",
+    "theme": "cello",
+    "img": "/images/showcase/rekleta-com.webp"
+  },
+  {
+    "slug": "lerfies-com",
+    "name": "Lerfies",
+    "url": "https://lerfies.com/",
+    "category": "Jewelry",
+    "text": "Handmade personalized jewellery",
+    "theme": "lyra",
+    "img": "/images/showcase/lerfies-com.webp"
+  },
+  {
+    "slug": "shop-foreverlawn-com",
+    "name": "ForeverLawn",
+    "url": "https://shop.foreverlawn.com/",
+    "category": "Home",
+    "text": "Artificial grass mats and turf care",
+    "theme": "veena",
+    "img": "/images/showcase/shop-foreverlawn-com.webp"
+  },
+  {
+    "slug": "yywings-com",
+    "name": "YYwings",
+    "url": "https://yywings.com/",
+    "category": "Hobbies",
+    "text": "Diecast aircraft models for collectors",
+    "theme": "poco",
+    "img": "/images/showcase/yywings-com.webp"
+  },
+  {
+    "slug": "lowquay-com-au",
+    "name": "LowQuay",
+    "url": "https://lowquay.com.au/",
+    "category": "Fashion",
+    "text": "Women's travelwear from Australia",
+    "theme": "lyra",
+    "img": "/images/showcase/lowquay-com-au.webp"
+  },
+  {
+    "slug": "backyardfunzone-store",
+    "name": "Backyard Fun Zone",
+    "url": "https://www.backyardfunzone.store/",
+    "category": "Sports",
+    "text": "Trampolines, swings and basketball hoops",
+    "theme": "koto",
+    "img": "/images/showcase/backyardfunzone-store.webp"
+  },
+  {
+    "slug": "privatomobile-com",
+    "name": "Privato Mobile",
+    "url": "https://privatomobile.com/",
+    "category": "Electronics",
+    "text": "Smartphones and accessories in Lebanon",
+    "theme": "cello",
+    "img": "/images/showcase/privatomobile-com.webp"
+  },
+  {
+    "slug": "tangkula-ca",
+    "name": "Tangkula Canada",
+    "url": "https://www.tangkula.ca/",
+    "category": "Home",
+    "text": "Home, patio and office furniture",
+    "theme": "viola",
+    "img": "/images/showcase/tangkula-ca.webp"
+  },
+  {
+    "slug": "blinklesofficial-com",
+    "name": "Blinkles Official",
+    "url": "https://blinklesofficial.com/",
+    "category": "Fashion",
+    "text": "Kids bags, bottles and school essentials",
+    "theme": "flute",
+    "img": "/images/showcase/blinklesofficial-com.webp"
+  }
+]

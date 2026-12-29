@@ -1,0 +1,12 @@
+node_modules
+.next
+.next-server
+out
+
+# admin password and backups: never share these
+.admin
+
+# only for this computer
+.claude
+*.zip
+.env*

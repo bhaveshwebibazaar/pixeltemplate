@@ -1,0 +1,2146 @@
+{
+  "tenor": {
+    "colors": { "deep": "#062e2a", "bright": "#e4ed70", "tint": "#f6f8d8", "soft": "#e7f0e3" },
+    "lead": "A premium Shopify theme for fashion, accessories, lifestyle and wellness brands. Tell your story with rich visuals, and keep shopping quick on every screen.",
+    "version": "1.0.0",
+    "released": "Nov 23, 2026",
+    "points": [ "25+ flexible sections", "One-time payment, no monthly fee", "Free theme updates", "Licence for one Shopify store" ],
+    "gallery": [
+      { "src": "/theme-details/tenor/shot-home.webp", "label": "Homepage" },
+      { "src": "/theme-details/tenor/shot-product.webp", "label": "Product page" },
+      { "src": "/theme-details/tenor/shot-collection.webp", "label": "Collection" },
+      { "src": "/theme-details/tenor/shot-search.webp", "label": "Search" },
+      { "src": "/theme-details/tenor/shot-cart.webp", "label": "Slide-out cart" },
+      { "src": "/theme-details/tenor/shot-routine.webp", "label": "Routine page" },
+      { "src": "/theme-details/tenor/shot-landing.webp", "label": "Product landing page" },
+      { "src": "/theme-details/tenor/shot-about.webp", "label": "About us" },
+      { "src": "/theme-details/tenor/shot-lab.webp", "label": "Lab tests" }
+    ],
+    "blocksDemo": "/pages/theme-features",
+    "blocks": [
+      {
+        "img": "/theme-details/tenor/part-quiz.webp",
+        "size": [ 1392, 693 ],
+        "tone": "deep",
+        "title": "A quiz that finds the right product",
+        "text": "Shoppers answer three short questions and get a routine that suits them, instead of guessing from a grid."
+      },
+      {
+        "img": "/theme-details/tenor/part-buybox.webp",
+        "size": [ 1000, 721 ],
+        "tone": "bright",
+        "title": "Subscribe or buy once",
+        "text": "Both prices sit side by side above the cart button. Works with your Shopify subscription app."
+      },
+      {
+        "img": "/theme-details/tenor/part-compare.webp",
+        "size": [ 1050, 875 ],
+        "title": "Comparison table",
+        "text": "Show how you differ from other brands, line by line."
+      },
+      {
+        "img": "/theme-details/tenor/part-ingredients.webp",
+        "size": [ 1000, 586 ],
+        "title": "Ingredients and materials",
+        "text": "Tabs explain what goes into a product and why it is there."
+      },
+      {
+        "img": "/theme-details/tenor/part-results.webp",
+        "size": [ 900, 546 ],
+        "title": "Results timeline",
+        "text": "Tell buyers what to expect on day 1, day 14 and day 30."
+      }
+    ],
+    "map": {
+      "thumbs": "/theme-details/tenor/map-sharp.webp",
+      "desktop": { "src": "/theme-details/tenor/home-desktop.webp", "width": 1440, "height": 13975 },
+      "phone": { "src": "/theme-details/tenor/home-phone.webp", "width": 390, "height": 14768 },
+      "sections": [
+        {
+          "name": "Curated picks",
+          "text": "Opening headline with three ways in: a hero product, a subscription and collections.",
+          "d": [ 113, 614 ],
+          "m": [ 101, 641 ]
+        },
+        {
+          "name": "Shop by goal",
+          "text": "Coloured cards that send shoppers to the collection they need.",
+          "d": [ 858, 486 ],
+          "m": [ 992, 387 ]
+        },
+        {
+          "name": "Image banners",
+          "text": "Two product banners with notes that point at the details.",
+          "d": [ 1344, 884 ],
+          "m": [ 1380, 991 ]
+        },
+        {
+          "name": "Founder’s note",
+          "text": "Your story, next to a portrait and a signature.",
+          "d": [ 2384, 685 ],
+          "m": [ 2512, 893 ]
+        },
+        {
+          "name": "Featured collection",
+          "text": "Product cards with pack options, subscription prices and quick add.",
+          "d": [ 3069, 1237 ],
+          "m": [ 3405, 1022 ]
+        },
+        {
+          "name": "Quality icons",
+          "text": "A row of icons for certificates and standards.",
+          "d": [ 4306, 386 ],
+          "m": [ 4427, 305 ]
+        },
+        {
+          "name": "Ingredient tabs",
+          "text": "One tab per ingredient, with dose, origin and proof.",
+          "d": [ 4693, 691 ],
+          "m": [ 4731, 1092 ]
+        },
+        { "name": "Batch journey", "text": "Four steps from source to sealed pack.", "d": [ 5384, 253 ], "m": [ 5823, 211 ] },
+        {
+          "name": "Brand numbers",
+          "text": "Reviews, batches and orders, counted up on scroll.",
+          "d": [ 5637, 744 ],
+          "m": [ 6034, 592 ]
+        },
+        {
+          "name": "Product quiz",
+          "text": "Three questions, one personal recommendation.",
+          "d": [ 6381, 775 ],
+          "m": [ 6626, 954 ]
+        },
+        {
+          "name": "Results timeline",
+          "text": "What changes on day 1, day 14 and day 30.",
+          "d": [ 7156, 642 ],
+          "m": [ 7581, 904 ]
+        },
+        {
+          "name": "Community stories",
+          "text": "Portrait cards with quotes from real people.",
+          "d": [ 7798, 801 ],
+          "m": [ 8485, 747 ]
+        },
+        { "name": "Product comparison", "text": "You against the others, line by line.", "d": [ 8599, 942 ], "m": [ 9232, 907 ] },
+        {
+          "name": "Image with text",
+          "text": "A large photo with a checklist and a call to action.",
+          "d": [ 9541, 850 ],
+          "m": [ 10139, 1007 ]
+        },
+        {
+          "name": "Customer reviews",
+          "text": "Star ratings and short quotes in a row.",
+          "d": [ 10391, 760 ],
+          "m": [ 11146, 499 ]
+        },
+        { "name": "Blog posts", "text": "Latest articles with tags and dates.", "d": [ 11150, 859 ], "m": [ 11646, 694 ] },
+        { "name": "FAQ", "text": "Common questions with a support card beside them.", "d": [ 12009, 702 ], "m": [ 12340, 1157 ] },
+        {
+          "name": "Footer",
+          "text": "Menus, a promo card with QR code and a large brand name.",
+          "d": [ 12711, 1264 ],
+          "m": [ 13497, 1271 ]
+        }
+      ]
+    },
+    "features": [
+      {
+        "name": "Cart and checkout",
+        "items": [ "Cart notes", "In-store pickups", "Pre-order", "Quick buy", "Sign in with Shop", "Slide-out cart", "Sticky cart" ]
+      },
+      {
+        "name": "Marketing and conversion",
+        "items": [
+          "Blogs",
+          "Countdown timer",
+          "EU translations (EN, FR, IT, DE, ES)",
+          "FAQ page",
+          "In-menu promos",
+          "Product badges",
+          "Promo banners",
+          "Promo tiles",
+          "Quantity pricing (Shopify Plus)",
+          "Quick view",
+          "Trust badges"
+        ]
+      },
+      {
+        "name": "Merchandising",
+        "items": [
+          "Animation",
+          "Color swatches",
+          "Combined listing (Shopify Plus)",
+          "High-resolution images",
+          "Image galleries",
+          "Image hotspot",
+          "Image rollover",
+          "Image zoom",
+          "Ingredients or nutritional information",
+          "Lookbooks",
+          "Product options",
+          "Product videos",
+          "Shipping/delivery information",
+          "Size chart",
+          "Slideshow",
+          "Usage information"
+        ]
+      },
+      {
+        "name": "Product discovery",
+        "items": [
+          "Back-to-top button",
+          "Breadcrumbs",
+          "Collection page navigation",
+          "Enhanced search",
+          "Infinite scroll",
+          "Mega menu",
+          "Product filtering and sorting",
+          "Recently viewed",
+          "Recommended products",
+          "Sticky header",
+          "Swatch filters"
+        ]
+      },
+      {
+        "name": "Customer accounts",
+        "items": [ "Account menu" ]
+      }
+    ],
+    "pages": [
+      {
+        "name": "Product page",
+        "path": "/products/omega-3-softgels",
+        "img": "/theme-details/tenor/page-product.webp",
+        "size": [ 640, 3677 ]
+      },
+      {
+        "name": "Collection",
+        "path": "/collections/immunity",
+        "img": "/theme-details/tenor/page-collection.webp",
+        "size": [ 640, 2412 ]
+      },
+      {
+        "name": "Routine page",
+        "path": "/pages/routine-page",
+        "img": "/theme-details/tenor/page-routine.webp",
+        "size": [ 640, 2132 ]
+      },
+      {
+        "name": "Product landing page",
+        "path": "/pages/multivitamins-page",
+        "img": "/theme-details/tenor/page-multivitamins.webp",
+        "size": [ 640, 2364 ]
+      },
+      { "name": "About us", "path": "/pages/about-us", "img": "/theme-details/tenor/page-about.webp", "size": [ 640, 2560 ] },
+      {
+        "name": "Science page",
+        "path": "/pages/nature-science-page",
+        "img": "/theme-details/tenor/page-science.webp",
+        "size": [ 640, 2428 ]
+      },
+      { "name": "Lab tests", "path": "/pages/lab", "img": "/theme-details/tenor/page-lab.webp", "size": [ 640, 1622 ] },
+      {
+        "name": "Blog article",
+        "path": "/blogs/news/omega-3-benefits-for-heart-and-brain-health",
+        "img": "/theme-details/tenor/page-article.webp",
+        "size": [ 640, 1636 ]
+      }
+    ],
+    "specs": [
+      [ "Suits", "Fashion, bags, accessories, lifestyle, beauty and wellness" ],
+      [ "Presets", "1 (Tenor)" ],
+      [ "Sections", "25+ flexible sections" ],
+      [ "Languages", "English, French, Italian, German and Spanish" ],
+      [ "Shopify Plus", "Quantity pricing and combined listings" ],
+      [ "Licence", "One Shopify store" ]
+    ],
+    "faq": [
+      [
+        "Can I try Tenor before I pay?",
+        "Yes. Add it to your store from the Shopify Theme Store and customize it for as long as you like. You only pay when you publish it."
+      ],
+      [ "Is there a monthly fee?", "No. You pay once, and the licence for your store does not expire." ],
+      [
+        "My store is not about wellness. Will it still fit?",
+        "Yes. The demo shows a wellness brand, but Tenor is made for fashion, bags, accessories and lifestyle stores too. You change the images, colors and sections in the theme editor."
+      ],
+      [
+        "Can I use it on more than one store?",
+        "One licence covers one Shopify store. For a second store you need a second licence."
+      ],
+      [
+        "Who helps me if I get stuck?",
+        "Our own team, the people who built the theme. Start with the documentation, or write to us from the contact page."
+      ]
+    ]
+  },
+  "piano": {
+    "colors": { "deep": "#1c130e", "bright": "#f2d3b3", "tint": "#f7ede3", "soft": "#f4eee8" },
+    "lead": "An elegant Shopify theme for fashion, jewelry, toys, art and home decor. Pick one of five ready-made designs and let large photos do the selling.",
+    "version": "2.0.8",
+    "released": "Oct 13, 2026",
+    "points": [ "5 ready-made designs", "One-time payment, no monthly fee", "Free theme updates", "Licence for one Shopify store" ],
+    "gallery": [
+      { "src": "/theme-details/piano/shot-home.webp", "label": "Homepage" },
+      { "src": "/theme-details/piano/shot-product.webp", "label": "Product page" },
+      { "src": "/theme-details/piano/shot-collection.webp", "label": "Collection" },
+      { "src": "/theme-details/piano/shot-filters.webp", "label": "Filters and product grid" },
+      { "src": "/theme-details/piano/shot-search.webp", "label": "Search" },
+      { "src": "/theme-details/piano/shot-cart.webp", "label": "Slide-out cart" },
+      { "src": "/theme-details/piano/shot-featured.webp", "label": "Featured product section" },
+      { "src": "/theme-details/piano/shot-about.webp", "label": "About us" },
+      { "src": "/theme-details/piano/shot-article.webp", "label": "Blog article" }
+    ],
+    "blocksDemo": "/pages/feature",
+    "blocks": [
+      {
+        "img": "/theme-details/piano/part-lookbook.webp",
+        "size": [ 1392, 629 ],
+        "tone": "deep",
+        "title": "A lookbook people can shop",
+        "text": "Put dots on a photo. Each one opens the product someone is wearing, so shoppers buy the look and not just the jacket."
+      },
+      {
+        "img": "/theme-details/piano/part-buybox.webp",
+        "size": [ 970, 850 ],
+        "tone": "bright",
+        "title": "A product page inside your homepage",
+        "text": "Colors, stock level, quantity and both buy buttons, without leaving the page."
+      },
+      {
+        "img": "/theme-details/piano/part-countdown.webp",
+        "size": [ 1000, 503 ],
+        "title": "Offer countdown",
+        "text": "A moving headline and a live timer for a sale that has an end date."
+      },
+      {
+        "img": "/theme-details/piano/part-filter.webp",
+        "size": [ 900, 660 ],
+        "title": "Filters with color swatches",
+        "text": "Shoppers narrow by size, color and stock. Promo tiles sit between the products."
+      },
+      {
+        "img": "/theme-details/piano/part-search.webp",
+        "size": [ 1072, 700 ],
+        "title": "Search that answers as you type",
+        "text": "Products, collections and suggestions appear before anyone presses Enter."
+      }
+    ],
+    "map": {
+      "thumbs": "/theme-details/piano/map-sharp.webp",
+      "desktop": { "src": "/theme-details/piano/home-desktop.webp", "width": 1440, "height": 9184 },
+      "phone": { "src": "/theme-details/piano/home-phone.webp", "width": 390, "height": 8791 },
+      "sections": [
+        {
+          "name": "Slideshow",
+          "text": "Full-width photos with a headline and one clear button.",
+          "d": [ 33, 867 ],
+          "m": [ 28, 818 ]
+        },
+        {
+          "name": "Collection list",
+          "text": "Four photo cards that show how many products are inside.",
+          "d": [ 900, 674 ],
+          "m": [ 846, 456 ]
+        },
+        {
+          "name": "Offer banner",
+          "text": "A countdown between two moving lines of text.",
+          "d": [ 1574, 440 ],
+          "m": [ 1302, 423 ]
+        },
+        {
+          "name": "New arrivals",
+          "text": "Product cards with discount badges and color swatches.",
+          "d": [ 2014, 703 ],
+          "m": [ 1724, 602 ]
+        },
+        {
+          "name": "Twin image banners",
+          "text": "Two large photos side by side, each with its own button.",
+          "d": [ 2717, 634 ],
+          "m": [ 2327, 655 ]
+        },
+        {
+          "name": "Store promises",
+          "text": "Returns, shipping, payment and support in one row.",
+          "d": [ 3351, 284 ],
+          "m": [ 2982, 208 ]
+        },
+        {
+          "name": "Featured product",
+          "text": "One product with its photos, colors and buy buttons.",
+          "d": [ 3635, 838 ],
+          "m": [ 3190, 1153 ]
+        },
+        {
+          "name": "Lookbook",
+          "text": "A photo with dots that lead to the products in it.",
+          "d": [ 4473, 587 ],
+          "m": [ 4343, 628 ]
+        },
+        {
+          "name": "Trending styles",
+          "text": "A tall photo with ribbon text, next to a product slider.",
+          "d": [ 5059, 813 ],
+          "m": [ 4971, 1060 ]
+        },
+        { "name": "Video", "text": "A full-width video to show how clothes move.", "d": [5873, 576], "m": [6031, 293] },
+        {
+          "name": "Customer reviews",
+          "text": "Star ratings with a name, a photo and a short quote.",
+          "d": [ 6449, 423 ],
+          "m": [ 6323, 357 ]
+        },
+        { "name": "Blog posts", "text": "Latest articles with photos and dates.", "d": [6871, 598], "m": [6680, 478] },
+        {
+          "name": "Social gallery",
+          "text": "Customer photos in a row, with your Instagram name.",
+          "d": [ 7470, 503 ],
+          "m": [ 7158, 384 ]
+        },
+        {
+          "name": "Store visit",
+          "text": "A photo and a few lines that invite people to your shop.",
+          "d": [ 7972, 502 ],
+          "m": [ 7542, 440 ]
+        },
+        { "name": "Newsletter", "text": "Email sign-up on a photo background.", "d": [8474, 181], "m": [7982, 220] },
+        {
+          "name": "Footer",
+          "text": "Contact details, four menus and payment icons.",
+          "d": [ 8655, 529 ],
+          "m": [ 8202, 589 ]
+        }
+      ]
+    },
+    "features": [
+      {
+        "name": "Cart and checkout",
+        "items": [ "Cart notes", "In-store pickups", "Pre-order", "Quick buy", "Slide-out cart" ]
+      },
+      {
+        "name": "Marketing and conversion",
+        "items": [
+          "Age verifier",
+          "Blogs",
+          "Countdown timer",
+          "Customizable contact form",
+          "EU translations (EN, FR, IT, DE, ES)",
+          "FAQ page",
+          "In-menu promos",
+          "Product badges",
+          "Promo banners",
+          "Promo tiles",
+          "Quantity pricing (Shopify Plus)",
+          "Quick order list",
+          "Quick view",
+          "Recommended products",
+          "Stock counter",
+          "Trust badges"
+        ]
+      },
+      {
+        "name": "Merchandising",
+        "items": [
+          "Animation",
+          "Before/after image slider",
+          "Color swatches",
+          "Combined listing (Shopify Plus)",
+          "High-resolution images",
+          "Image galleries",
+          "Image hotspot",
+          "Image rollover",
+          "Image zoom",
+          "Ingredients or nutritional information",
+          "Lookbooks",
+          "Product options",
+          "Product videos",
+          "Shipping/delivery information",
+          "Size chart",
+          "Slideshow"
+        ]
+      },
+      {
+        "name": "Product discovery",
+        "items": [
+          "Back-to-top button",
+          "Breadcrumbs",
+          "Collection page navigation",
+          "Enhanced search",
+          "Mega menu",
+          "Product filtering and sorting",
+          "Sticky header",
+          "Swatch filters"
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "name": "Product page",
+        "path": "/products/v-neck-pleated-bell-sleeve-dress",
+        "img": "/theme-details/piano/page-product.webp",
+        "size": [ 640, 2333 ]
+      },
+      {
+        "name": "Collection",
+        "path": "/collections/dresses",
+        "img": "/theme-details/piano/page-coll.webp",
+        "size": [ 640, 2627 ]
+      },
+      {
+        "name": "Theme features",
+        "path": "/pages/feature",
+        "img": "/theme-details/piano/page-feature.webp",
+        "size": [ 640, 1711 ]
+      },
+      {
+        "name": "About us",
+        "path": "/pages/about-us",
+        "img": "/theme-details/piano/page-about.webp",
+        "size": [ 640, 1249 ]
+      },
+      {
+        "name": "All collections",
+        "path": "/collections",
+        "img": "/theme-details/piano/page-colls.webp",
+        "size": [ 640, 1882 ]
+      },
+      {
+        "name": "Blog article",
+        "path": "/blogs/fashion-clothes/the-power-of-fashion-more-than-just-clothing",
+        "img": "/theme-details/piano/page-article.webp",
+        "size": [ 640, 1130 ]
+      },
+      { "name": "FAQ page", "path": "/pages/faqs", "img": "/theme-details/piano/page-faq.webp", "size": [640, 676] },
+      {
+        "name": "Contact",
+        "path": "/pages/contact",
+        "img": "/theme-details/piano/page-contact.webp",
+        "size": [ 640, 661 ]
+      }
+    ],
+    "specs": [
+      [ "Suits", "Fashion, beauty, jewelry, art, toys and home decor" ],
+      [ "Presets", "5 (Piano, Sparkle, Giggles, Buffet, Doodle)" ],
+      [ "Languages", "English, French, Italian, German and Spanish" ],
+      [ "Shopify Plus", "Quantity pricing and combined listings" ],
+      [ "Licence", "One Shopify store" ]
+    ],
+    "faq": [
+      [
+        "Can I try Piano before I pay?",
+        "Yes. Add it to your store from the Shopify Theme Store and customize it for as long as you like. You only pay when you publish it."
+      ],
+      [ "Is there a monthly fee?", "No. You pay once, and the licence for your store does not expire." ],
+      [
+        "What do I get with the five designs?",
+        "Piano, Sparkle, Giggles, Buffet and Doodle are all part of the same theme and the same price. Choose the one closest to your store, then change the images, colors and sections in the theme editor."
+      ],
+      [
+        "Can I use it on more than one store?",
+        "One licence covers one Shopify store. For a second store you need a second licence."
+      ],
+      [
+        "Who helps me if I get stuck?",
+        "Our own team, the people who built the theme. Start with the documentation, or write to us from the contact page."
+      ]
+    ]
+  },
+  "poco": {
+    "colors": { "deep": "#1f1c08", "bright": "#ffdd1f", "tint": "#fff8d2", "soft": "#f8f5e6" },
+    "lead": "A Shopify theme for grocery and quick commerce. Shoppers fill a cart fast, and every card can show pickup, delivery time and stock.",
+    "version": "1.0.7",
+    "released": "Dec 2, 2026",
+    "points": [ "3 ready-made designs", "One-time payment, no monthly fee", "Free theme updates", "Licence for one Shopify store" ],
+    "gallery": [
+      { "src": "/theme-details/poco/shot-home.webp", "label": "Homepage" },
+      { "src": "/theme-details/poco/shot-product.webp", "label": "Product page" },
+      { "src": "/theme-details/poco/shot-collection.webp", "label": "Collection" },
+      { "src": "/theme-details/poco/shot-search.webp", "label": "Search" },
+      { "src": "/theme-details/poco/shot-cart.webp", "label": "Slide-out cart" },
+      { "src": "/theme-details/poco/shot-section1.webp", "label": "Banner with products" },
+      { "src": "/theme-details/poco/shot-section2.webp", "label": "Bestseller section" },
+      { "src": "/theme-details/poco/shot-about.webp", "label": "About us" },
+      { "src": "/theme-details/poco/shot-extra.webp", "label": "Blog article" }
+    ],
+    "blocksDemo": "/pages/featured-product-displays",
+    "blocks": [
+      {
+        "img": "/theme-details/poco/part-1.webp",
+        "size": [ 1392, 887 ],
+        "tone": "deep",
+        "title": "Banner on one side, products on the other",
+        "text": "A tall offer banner next to a grid of ten products, each with its own add button."
+      },
+      {
+        "img": "/theme-details/poco/part-2.webp",
+        "size": [ 1000, 474 ],
+        "tone": "bright",
+        "title": "Coupon codes to copy",
+        "text": "Each card shows the offer and a code shoppers copy with one tap."
+      },
+      {
+        "img": "/theme-details/poco/part-3.webp",
+        "size": [ 1000, 803 ],
+        "title": "Cards that say when it arrives",
+        "text": "Pickup, pack size and delivery time sit under every price."
+      },
+      {
+        "img": "/theme-details/poco/part-4.webp",
+        "size": [ 1000, 535 ],
+        "title": "Color cards for hero products",
+        "text": "Give one product a full card, with the price and add button on it."
+      },
+      {
+        "img": "/theme-details/poco/part-5.webp",
+        "size": [ 900, 525 ],
+        "title": "Search that answers as you type",
+        "text": "Products and suggestions appear before anyone presses Enter."
+      }
+    ],
+    "map": {
+      "thumbs": "/theme-details/poco/map-sharp.webp",
+      "desktop": { "src": "/theme-details/poco/home-desktop.webp", "width": 1440, "height": 8101 },
+      "phone": { "src": "/theme-details/poco/home-phone.webp", "width": 390, "height": 10266 },
+      "sections": [
+        {
+          "name": "Product highlights",
+          "text": "Color cards that each push one product.",
+          "d": [ 180, 289 ],
+          "m": [ 115, 234 ]
+        },
+        { "name": "Wide banners", "text": "Two banners for the offers of the week.", "d": [469, 233], "m": [349, 119] },
+        {
+          "name": "Category icons",
+          "text": "A row of small pictures that lead to each aisle.",
+          "d": [ 702, 143 ],
+          "m": [ 468, 560 ]
+        },
+        {
+          "name": "Fresh deals",
+          "text": "Product cards with pickup, pack size and delivery time.",
+          "d": [ 845, 566 ],
+          "m": [ 1029, 444 ]
+        },
+        {
+          "name": "Trending essentials",
+          "text": "Large product cards with an add button.",
+          "d": [ 1411, 415 ],
+          "m": [ 1473, 358 ]
+        },
+        {
+          "name": "Everyday deals",
+          "text": "Discount badges and timers on the cards.",
+          "d": [ 1826, 562 ],
+          "m": [ 1831, 536 ]
+        },
+        { "name": "Discount cards", "text": "Four color cards, one saving on each.", "d": [2388, 553], "m": [2366, 364] },
+        {
+          "name": "Banner with products",
+          "text": "A tall banner next to a grid of ten products.",
+          "d": [ 3030, 931 ],
+          "m": [ 2792, 1334 ]
+        },
+        { "name": "Coupon codes", "text": "Codes shoppers copy with one tap.", "d": [4053, 342], "m": [4189, 697] },
+        {
+          "name": "Product tabs",
+          "text": "Switch between bakery, fruits, coffee and more.",
+          "d": [ 4395, 697 ],
+          "m": [ 4886, 616 ]
+        },
+        { "name": "Brands", "text": "The brands you stock, in one row.", "d": [5092, 236], "m": [5502, 231] },
+        {
+          "name": "Service banners",
+          "text": "Delivery and membership offers side by side.",
+          "d": [ 5328, 313 ],
+          "m": [ 5733, 291 ]
+        },
+        {
+          "name": "Popular searches",
+          "text": "Quick links to what people look for most.",
+          "d": [ 5641, 177 ],
+          "m": [ 6023, 265 ]
+        },
+        {
+          "name": "Bestseller",
+          "text": "One product with its packs, timer and related items.",
+          "d": [ 5817, 999 ],
+          "m": [ 6288, 2120 ]
+        },
+        { "name": "Services", "text": "Gift cards, order and collect, and reorder.", "d": [6817, 341], "m": [8408, 345] },
+        { "name": "Footer", "text": "Newsletter, menus, contact and payment icons.", "d": [7356, 744], "m": [9343, 923] }
+      ]
+    },
+    "features": [
+      { "name": "Cart and checkout", "items": ["Cart notes", "Sticky cart"] },
+      {
+        "name": "Marketing and conversion",
+        "items": [
+          "Blogs",
+          "Countdown timer",
+          "EU translations (EN, FR, IT, DE, ES)",
+          "FAQ page",
+          "Product badges",
+          "Promo banners",
+          "Promo tiles",
+          "Quick order list",
+          "Quick view",
+          "Recommended products",
+          "Right-to-left",
+          "Stock counter",
+          "Trust badges"
+        ]
+      },
+      {
+        "name": "Merchandising",
+        "items": [
+          "Animation",
+          "Color swatches",
+          "Combined listing (Shopify Plus)",
+          "Lookbooks",
+          "Product options",
+          "Product tabs",
+          "Product videos",
+          "Size chart",
+          "Slideshow",
+          "Usage information"
+        ]
+      },
+      {
+        "name": "Product discovery",
+        "items": [
+          "Back-to-top button",
+          "Breadcrumbs",
+          "Enhanced search",
+          "Mega menu",
+          "Recently viewed",
+          "Sticky header",
+          "Swatch filters"
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "name": "Product page",
+        "path": "/products/chocolate-flavored-protein-milk",
+        "img": "/theme-details/poco/page-product.webp",
+        "size": [ 640, 1082 ]
+      },
+      {
+        "name": "Collection",
+        "path": "/collections/snacks",
+        "img": "/theme-details/poco/page-coll.webp",
+        "size": [ 640, 1399 ]
+      },
+      {
+        "name": "Product displays",
+        "path": "/pages/featured-product-displays",
+        "img": "/theme-details/poco/page-feature.webp",
+        "size": [ 640, 2444 ]
+      },
+      {
+        "name": "About us",
+        "path": "/pages/about-us",
+        "img": "/theme-details/poco/page-about.webp",
+        "size": [ 640, 2270 ]
+      },
+      {
+        "name": "Blog article",
+        "path": "/blogs/news/plates-playtime-creative-meal-ideas-for-picky-eaters",
+        "img": "/theme-details/poco/page-extra.webp",
+        "size": [ 640, 1186 ]
+      },
+      { "name": "FAQ page", "path": "/pages/faqs", "img": "/theme-details/poco/page-faq.webp", "size": [640, 883] }
+    ],
+    "specs": [
+      [ "Suits", "Grocery, quick commerce, electronics and home stores" ],
+      [ "Presets", "3 (Poco, Techmart, Elmora)" ],
+      [ "Languages", "English, French, Italian, German and Spanish, plus right-to-left layouts" ],
+      [ "Shopify Plus", "Combined listings" ],
+      [ "Licence", "One Shopify store" ]
+    ],
+    "faq": [
+      [
+        "Can I try Poco before I pay?",
+        "Yes. Add it to your store from the Shopify Theme Store and customize it for as long as you like. You only pay when you publish it."
+      ],
+      [ "Is there a monthly fee?", "No. You pay once, and the licence for your store does not expire." ],
+      [
+        "What is it best for?",
+        "Stores with many everyday products: grocery, snacks, home care. The Techmart and Elmora designs show it with electronics and home goods."
+      ],
+      [
+        "Can I use it on more than one store?",
+        "One licence covers one Shopify store. For a second store you need a second licence."
+      ],
+      [
+        "Who helps me if I get stuck?",
+        "Our own team, the people who built the theme. Start with the documentation, or write to us from the contact page."
+      ]
+    ]
+  },
+  "flute": {
+    "colors": { "deep": "#16302a", "bright": "#cfe6dd", "tint": "#e9f3ef", "soft": "#eef4f1" },
+    "lead": "A Shopify theme for fashion, bags and beauty. Big photos lead, and shoppers can buy the whole look from one picture.",
+    "version": "1.0.8",
+    "released": "Dec 3, 2026",
+    "points": [ "5 ready-made designs", "One-time payment, no monthly fee", "Free theme updates", "Licence for one Shopify store" ],
+    "gallery": [
+      { "src": "/theme-details/flute/shot-home.webp", "label": "Homepage" },
+      { "src": "/theme-details/flute/shot-product.webp", "label": "Product page" },
+      { "src": "/theme-details/flute/shot-collection.webp", "label": "Collection" },
+      { "src": "/theme-details/flute/shot-search.webp", "label": "Search" },
+      { "src": "/theme-details/flute/shot-cart.webp", "label": "Slide-out cart" },
+      { "src": "/theme-details/flute/shot-section1.webp", "label": "Lookbook section" },
+      { "src": "/theme-details/flute/shot-section2.webp", "label": "Collection showcase" },
+      { "src": "/theme-details/flute/shot-about.webp", "label": "About us" },
+      { "src": "/theme-details/flute/shot-extra.webp", "label": "Blog article" }
+    ],
+    "blocksDemo": "/pages/product-page",
+    "blocks": [
+      {
+        "img": "/theme-details/flute/part-1.webp",
+        "size": [ 1392, 690 ],
+        "tone": "deep",
+        "title": "A lookbook people can shop",
+        "text": "Tabs change the photo. Dots show the product each person wears, with its price."
+      },
+      {
+        "img": "/theme-details/flute/part-2.webp",
+        "size": [ 1000, 457 ],
+        "tone": "bright",
+        "title": "Sale countdown",
+        "text": "A live timer above the button, for a sale with an end date."
+      },
+      {
+        "img": "/theme-details/flute/part-3.webp",
+        "size": [ 1000, 607 ],
+        "title": "Frequently bought together",
+        "text": "Shoppers tick matching items and add them all with one button."
+      },
+      {
+        "img": "/theme-details/flute/part-4.webp",
+        "size": [ 1000, 848 ],
+        "title": "A photo for every color",
+        "text": "Small photos under each product instead of plain color dots."
+      },
+      {
+        "img": "/theme-details/flute/part-5.webp",
+        "size": [ 1000, 810 ],
+        "title": "Reviews with the product",
+        "text": "Every quote shows what the customer bought and its price."
+      }
+    ],
+    "map": {
+      "thumbs": "/theme-details/flute/map-sharp.webp",
+      "desktop": { "src": "/theme-details/flute/home-desktop.webp", "width": 1440, "height": 8981 },
+      "phone": { "src": "/theme-details/flute/home-phone.webp", "width": 390, "height": 7665 },
+      "sections": [
+        {
+          "name": "Slideshow",
+          "text": "Full-screen photos with a headline and one button.",
+          "d": [ 0, 900 ],
+          "m": [ 0, 844 ]
+        },
+        {
+          "name": "Featured collection",
+          "text": "Product cards with a photo for each color.",
+          "d": [ 900, 801 ],
+          "m": [ 844, 618 ]
+        },
+        { "name": "Sliding text", "text": "One message that moves across the page.", "d": [1700, 188], "m": [1461, 120] },
+        {
+          "name": "Collection story",
+          "text": "Photos change as shoppers scroll through the names.",
+          "d": [ 1888, 850 ],
+          "m": [ 1581, 740 ]
+        },
+        {
+          "name": "Shop by color",
+          "text": "Color dots that open a collection in that shade.",
+          "d": [ 2818, 98 ],
+          "m": [ 2369, 280 ]
+        },
+        { "name": "Collection list", "text": "Photo cards for each style.", "d": [2916, 377], "m": [2649, 422] },
+        { "name": "Sale countdown", "text": "A live timer above the shop button.", "d": [3292, 438], "m": [3070, 300] },
+        { "name": "Campaign banner", "text": "One wide photo for the season.", "d": [3730, 600], "m": [3370, 163] },
+        {
+          "name": "Collection showcase",
+          "text": "A photo and text above seven product types.",
+          "d": [ 4402, 762 ],
+          "m": [ 3575, 690 ]
+        },
+        { "name": "Video", "text": "A full-width film of your products.", "d": [5164, 874], "m": [4266, 257] },
+        { "name": "Brand logos", "text": "Logos next to a short brand line.", "d": [6038, 236], "m": [4523, 206] },
+        {
+          "name": "Lookbook",
+          "text": "Tabs change the photo, dots show the products.",
+          "d": [ 6274, 695 ],
+          "m": [ 4729, 597 ]
+        },
+        {
+          "name": "Customer reviews",
+          "text": "Each review shows the product it is about.",
+          "d": [ 6968, 583 ],
+          "m": [ 5326, 908 ]
+        },
+        { "name": "Instagram", "text": "A row of photos and a follow button.", "d": [7551, 651], "m": [6234, 582] },
+        {
+          "name": "Footer",
+          "text": "Contact details, menus and newsletter sign-up.",
+          "d": [ 8201, 779 ],
+          "m": [ 6816, 849 ]
+        }
+      ]
+    },
+    "features": [
+      {
+        "name": "Cart and checkout",
+        "items": [ "Cart notes", "Gift wrapping", "Pre-order", "Quick buy", "Slide-out cart", "Sticky cart" ]
+      },
+      {
+        "name": "Marketing and conversion",
+        "items": [
+          "Blogs",
+          "Countdown timer",
+          "Cross-selling",
+          "EU translations (EN, FR, IT, DE, ES)",
+          "FAQ page",
+          "In-menu promos",
+          "Product badges",
+          "Promo banners",
+          "Promo tiles",
+          "Quantity pricing (Shopify Plus)",
+          "Quick order list",
+          "Quick view",
+          "Recently viewed",
+          "Recommended products",
+          "Stock counter",
+          "Trust badges"
+        ]
+      },
+      {
+        "name": "Merchandising",
+        "items": [
+          "Animation",
+          "Before/after image slider",
+          "Color swatches",
+          "Combined listing (Shopify Plus)",
+          "High-resolution images",
+          "Image galleries",
+          "Image rollover",
+          "Image zoom",
+          "Ingredients or nutritional information",
+          "Lookbooks",
+          "Product options",
+          "Product tabs",
+          "Product videos",
+          "Shipping/delivery information",
+          "Size chart",
+          "Slideshow"
+        ]
+      },
+      {
+        "name": "Product discovery",
+        "items": [
+          "Back-to-top button",
+          "Breadcrumbs",
+          "Collection page navigation",
+          "Enhanced search",
+          "Mega menu",
+          "Product filtering and sorting",
+          "Sticky header",
+          "Swatch filters"
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "name": "Product page",
+        "path": "/products/classic-one-piece-swimsuit",
+        "img": "/theme-details/flute/page-product.webp",
+        "size": [ 640, 2444 ]
+      },
+      {
+        "name": "Collection",
+        "path": "/collections/lounge-robes",
+        "img": "/theme-details/flute/page-coll.webp",
+        "size": [ 640, 1478 ]
+      },
+      {
+        "name": "Theme features",
+        "path": "/pages/features",
+        "img": "/theme-details/flute/page-feature.webp",
+        "size": [ 640, 1348 ]
+      },
+      {
+        "name": "About us",
+        "path": "/pages/about-us",
+        "img": "/theme-details/flute/page-about.webp",
+        "size": [ 640, 1660 ]
+      },
+      {
+        "name": "Blog article",
+        "path": "/blogs/news/discover-the-most-comfortable-swimwear-brands",
+        "img": "/theme-details/flute/page-extra.webp",
+        "size": [ 640, 1407 ]
+      },
+      { "name": "FAQ page", "path": "/pages/faqs", "img": "/theme-details/flute/page-faq.webp", "size": [640, 622] }
+    ],
+    "specs": [
+      [ "Suits", "Fashion, swimwear, lingerie, bags and beauty" ],
+      [ "Presets", "5 (Flute, Track, Pretiosa, Glaze, Vista)" ],
+      [ "Languages", "English, French, Italian, German and Spanish" ],
+      [ "Shopify Plus", "Quantity pricing and combined listings" ],
+      [ "Licence", "One Shopify store" ]
+    ],
+    "faq": [
+      [
+        "Can I try Flute before I pay?",
+        "Yes. Add it to your store from the Shopify Theme Store and customize it for as long as you like. You only pay when you publish it."
+      ],
+      [ "Is there a monthly fee?", "No. You pay once, and the licence for your store does not expire." ],
+      [
+        "My store does not sell swimwear. Will it still fit?",
+        "Yes. Track, Pretiosa, Glaze and Vista are part of the same theme and show it with other products, such as bags and beauty. You change the images, colors and sections in the theme editor."
+      ],
+      [
+        "Can I use it on more than one store?",
+        "One licence covers one Shopify store. For a second store you need a second licence."
+      ],
+      [
+        "Who helps me if I get stuck?",
+        "Our own team, the people who built the theme. Start with the documentation, or write to us from the contact page."
+      ]
+    ]
+  },
+  "lyra": {
+    "colors": { "deep": "#17130f", "bright": "#e8c887", "tint": "#f6efe2", "soft": "#f4f0e8" },
+    "lead": "A Shopify theme for jewelry, fashion, beauty and more. It gives each piece room, then tells the story behind it.",
+    "version": "1.1.0",
+    "released": "Dec 2, 2026",
+    "points": [ "5 ready-made designs", "One-time payment, no monthly fee", "Free theme updates", "Licence for one Shopify store" ],
+    "gallery": [
+      { "src": "/theme-details/lyra/shot-home.webp", "label": "Homepage" },
+      { "src": "/theme-details/lyra/shot-product.webp", "label": "Product page" },
+      { "src": "/theme-details/lyra/shot-collection.webp", "label": "Collection" },
+      { "src": "/theme-details/lyra/shot-search.webp", "label": "Search" },
+      { "src": "/theme-details/lyra/shot-cart.webp", "label": "Slide-out cart" },
+      { "src": "/theme-details/lyra/shot-section1.webp", "label": "Signature collections" },
+      { "src": "/theme-details/lyra/shot-section2.webp", "label": "Timeline section" },
+      { "src": "/theme-details/lyra/shot-about.webp", "label": "About us" },
+      { "src": "/theme-details/lyra/shot-extra.webp", "label": "Lookbook" }
+    ],
+    "blocksDemo": "/",
+    "blocks": [
+      {
+        "img": "/theme-details/lyra/part-1.webp",
+        "size": [ 1392, 612 ],
+        "tone": "deep",
+        "title": "Shop straight from the photo",
+        "text": "Dots mark each piece in the picture, so shoppers find the ring they just saw."
+      },
+      {
+        "img": "/theme-details/lyra/part-2.webp",
+        "size": [ 558, 466 ],
+        "tone": "bright",
+        "title": "A cart that shows free shipping",
+        "text": "A progress bar tells shoppers how close they are to free delivery."
+      },
+      {
+        "img": "/theme-details/lyra/part-3.webp",
+        "size": [ 1000, 803 ],
+        "title": "Your story as a timeline",
+        "text": "Dates, a few lines and small photos for each step of your brand."
+      },
+      {
+        "img": "/theme-details/lyra/part-4.webp",
+        "size": [ 1000, 726 ],
+        "title": "Staggered collection photos",
+        "text": "Four large photos that send shoppers to your main collections."
+      },
+      {
+        "img": "/theme-details/lyra/part-5.webp",
+        "size": [ 900, 610 ],
+        "title": "Search that answers as you type",
+        "text": "Products, collections and articles appear before anyone presses Enter."
+      }
+    ],
+    "map": {
+      "thumbs": "/theme-details/lyra/map-sharp.webp",
+      "desktop": { "src": "/theme-details/lyra/home-desktop.webp", "width": 1440, "height": 10898 },
+      "phone": { "src": "/theme-details/lyra/home-phone.webp", "width": 390, "height": 11148 },
+      "sections": [
+        { "name": "Slideshow", "text": "A wide photo with a headline and one button.", "d": [106, 615], "m": [93, 736] },
+        { "name": "Brand statement", "text": "A few lines in large type.", "d": [721, 282], "m": [829, 293] },
+        { "name": "Category photos", "text": "Four tall photos, one per category.", "d": [1003, 472], "m": [1122, 367] },
+        {
+          "name": "Popular products",
+          "text": "Product cards with metal swatches and discounts.",
+          "d": [ 1476, 633 ],
+          "m": [ 1489, 452 ]
+        },
+        {
+          "name": "Shoppable photos",
+          "text": "Dots on the photos show which piece is worn.",
+          "d": [ 2108, 610 ],
+          "m": [ 1941, 1139 ]
+        },
+        { "name": "Brand logos", "text": "Logos with a short text above.", "d": [2719, 417], "m": [3080, 474] },
+        {
+          "name": "Signature collections",
+          "text": "Four large photos in a staggered grid.",
+          "d": [ 3136, 1794 ],
+          "m": [ 3554, 986 ]
+        },
+        {
+          "name": "Parallax banner",
+          "text": "A wide photo that moves slower than the page.",
+          "d": [ 4929, 570 ],
+          "m": [ 4540, 721 ]
+        },
+        { "name": "Timeline", "text": "Your story, one date at a time.", "d": [5499, 936], "m": [5261, 820] },
+        {
+          "name": "Moving headline",
+          "text": "Large words and small photos that scroll sideways.",
+          "d": [ 6435, 220 ],
+          "m": [ 6081, 160 ]
+        },
+        {
+          "name": "Collection banner",
+          "text": "Point at a card and the large photo changes.",
+          "d": [ 6655, 540 ],
+          "m": [ 6241, 305 ]
+        },
+        {
+          "name": "Customer reviews",
+          "text": "A quote, the product and a portrait.",
+          "d": [ 7195, 638 ],
+          "m": [ 6545, 802 ]
+        },
+        { "name": "FAQ", "text": "Common questions in two columns.", "d": [7833, 455], "m": [7347, 677] },
+        { "name": "Social photos", "text": "Six photos from your customers.", "d": [8288, 407], "m": [8024, 263] },
+        {
+          "name": "Store promises",
+          "text": "Shipping, returns, payment and support.",
+          "d": [ 8694, 283 ],
+          "m": [ 8287, 202 ]
+        },
+        {
+          "name": "Store map",
+          "text": "Addresses and opening hours of your shops.",
+          "d": [ 8977, 673 ],
+          "m": [ 8490, 1025 ]
+        },
+        { "name": "Footer", "text": "Popular searches, newsletter and menus.", "d": [9649, 1249], "m": [9514, 1634] }
+      ]
+    },
+    "features": [
+      {
+        "name": "Cart and checkout",
+        "items": [ "Cart notes", "Gift wrapping", "In-store pickups", "Pre-order", "Quick buy", "Slide-out cart", "Sticky cart" ]
+      },
+      {
+        "name": "Marketing and conversion",
+        "items": [
+          "Blogs",
+          "Countdown timer",
+          "EU translations (EN, FR, IT, DE, ES)",
+          "FAQ page",
+          "In-menu promos",
+          "Product badges",
+          "Promo banners",
+          "Promo popups",
+          "Promo tiles",
+          "Quantity pricing (Shopify Plus)",
+          "Quick order list",
+          "Quick view",
+          "Recommended products",
+          "Trust badges"
+        ]
+      },
+      {
+        "name": "Merchandising",
+        "items": [
+          "Animation",
+          "Before/after image slider",
+          "Color swatches",
+          "Combined listing (Shopify Plus)",
+          "High-resolution images",
+          "Image galleries",
+          "Image hotspot",
+          "Image rollover",
+          "Image zoom",
+          "Ingredients or nutritional information",
+          "Lookbooks",
+          "Product options",
+          "Product tabs",
+          "Product videos",
+          "Shipping/delivery information",
+          "Size chart",
+          "Slideshow"
+        ]
+      },
+      {
+        "name": "Product discovery",
+        "items": [
+          "Back-to-top button",
+          "Breadcrumbs",
+          "Collection page navigation",
+          "Enhanced search",
+          "Mega menu",
+          "Product filtering and sorting",
+          "Sticky header",
+          "Swatch filters"
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "name": "Product page",
+        "path": "/products/sparkling-link-chain-bracelets",
+        "img": "/theme-details/lyra/page-product.webp",
+        "size": [ 640, 2163 ]
+      },
+      {
+        "name": "Collection",
+        "path": "/collections/necklace",
+        "img": "/theme-details/lyra/page-coll.webp",
+        "size": [ 640, 1396 ]
+      },
+      {
+        "name": "Lookbook",
+        "path": "/pages/lookbook",
+        "img": "/theme-details/lyra/page-extra.webp",
+        "size": [ 640, 1054 ]
+      },
+      {
+        "name": "Timeline",
+        "path": "/pages/timeline-1",
+        "img": "/theme-details/lyra/page-feature.webp",
+        "size": [ 640, 1140 ]
+      },
+      {
+        "name": "About us",
+        "path": "/pages/about-us",
+        "img": "/theme-details/lyra/page-about.webp",
+        "size": [ 640, 1456 ]
+      },
+      { "name": "FAQ page", "path": "/pages/faqs", "img": "/theme-details/lyra/page-faq.webp", "size": [640, 973] }
+    ],
+    "specs": [
+      [ "Suits", "Jewelry, fashion, beauty and multi-purpose stores" ],
+      [ "Presets", "5 (Lyra, Thread, Pixel, Glossy, Bonsai)" ],
+      [ "Languages", "English, French, Italian, German and Spanish" ],
+      [ "Shopify Plus", "Quantity pricing and combined listings" ],
+      [ "Licence", "One Shopify store" ]
+    ],
+    "faq": [
+      [
+        "Can I try Lyra before I pay?",
+        "Yes. Add it to your store from the Shopify Theme Store and customize it for as long as you like. You only pay when you publish it."
+      ],
+      [ "Is there a monthly fee?", "No. You pay once, and the licence for your store does not expire." ],
+      [
+        "My store is not about jewelry. Will it still fit?",
+        "Yes. Thread, Pixel, Glossy and Bonsai are part of the same theme and show it with other kinds of stores. You change the images, colors and sections in the theme editor."
+      ],
+      [
+        "Can I use it on more than one store?",
+        "One licence covers one Shopify store. For a second store you need a second licence."
+      ],
+      [
+        "Who helps me if I get stuck?",
+        "Our own team, the people who built the theme. Start with the documentation, or write to us from the contact page."
+      ]
+    ]
+  },
+  "koto": {
+    "colors": { "deep": "#10165a", "bright": "#ffd84d", "tint": "#e8ebfb", "soft": "#eef0f8" },
+    "lead": "A Shopify theme for stores with a lot to show. Categories stay in reach, and offers sit right where people shop.",
+    "version": "2.1.0",
+    "released": "Dec 2, 2026",
+    "points": [ "5 ready-made designs", "One-time payment, no monthly fee", "Free theme updates", "Licence for one Shopify store" ],
+    "gallery": [
+      { "src": "/theme-details/koto/shot-home.webp", "label": "Homepage" },
+      { "src": "/theme-details/koto/shot-product.webp", "label": "Product page" },
+      { "src": "/theme-details/koto/shot-collection.webp", "label": "Collection" },
+      { "src": "/theme-details/koto/shot-search.webp", "label": "Search" },
+      { "src": "/theme-details/koto/shot-cart.webp", "label": "Slide-out cart" },
+      { "src": "/theme-details/koto/shot-section1.webp", "label": "Featured product section" },
+      { "src": "/theme-details/koto/shot-section2.webp", "label": "Shoppable videos" },
+      { "src": "/theme-details/koto/shot-about.webp", "label": "About us" },
+      { "src": "/theme-details/koto/shot-extra.webp", "label": "Blog article" }
+    ],
+    "blocksDemo": "/pages/features",
+    "blocks": [
+      {
+        "img": "/theme-details/koto/part-1.webp",
+        "size": [ 565, 457 ],
+        "tone": "deep",
+        "title": "Videos people can shop",
+        "text": "Tall clips in a row. Each one shows the product and price at the bottom."
+      },
+      {
+        "img": "/theme-details/koto/part-2.webp",
+        "size": [ 1000, 788 ],
+        "tone": "bright",
+        "title": "A product page inside your homepage",
+        "text": "Colors, sizes, size guide and both buy buttons, without leaving the page."
+      },
+      {
+        "img": "/theme-details/koto/part-3.webp",
+        "size": [ 880, 533 ],
+        "title": "Categories always in reach",
+        "text": "An icon bar under the menu keeps ten categories one click away."
+      },
+      {
+        "img": "/theme-details/koto/part-4.webp",
+        "size": [ 450, 430 ],
+        "title": "A cart that shows free shipping",
+        "text": "Shoppers see how much more they need, and which discount applies."
+      },
+      {
+        "img": "/theme-details/koto/part-5.webp",
+        "size": [ 502, 510 ],
+        "title": "Search that answers as you type",
+        "text": "Photos, prices and stock appear before anyone presses Enter."
+      }
+    ],
+    "map": {
+      "thumbs": "/theme-details/koto/map-sharp.webp",
+      "desktop": { "src": "/theme-details/koto/home-desktop.webp", "width": 1440, "height": 6525 },
+      "phone": { "src": "/theme-details/koto/home-phone.webp", "width": 390, "height": 7576 },
+      "sections": [
+        { "name": "Category icon bar", "text": "Ten categories, always one click away.", "d": [119, 79], "m": [98, 68] },
+        { "name": "Slideshow", "text": "Wide slides with the next one peeking in.", "d": [198, 373], "m": [165, 397] },
+        {
+          "name": "Limited-time offers",
+          "text": "Small photo cards, one deal on each.",
+          "d": [ 631, 288 ],
+          "m": [ 592, 264 ]
+        },
+        {
+          "name": "Category photos",
+          "text": "Three large photos for women, winter and men.",
+          "d": [ 979, 421 ],
+          "m": [ 886, 619 ]
+        },
+        {
+          "name": "Style picks",
+          "text": "A product slider with sale and new badges.",
+          "d": [ 1460, 389 ],
+          "m": [ 1536, 354 ]
+        },
+        { "name": "Brand logos", "text": "The brands you sell, in one row.", "d": [1909, 127], "m": [1919, 75] },
+        {
+          "name": "Trending this week",
+          "text": "A second slider for what sells now.",
+          "d": [ 2096, 389 ],
+          "m": [ 2024, 337 ]
+        },
+        { "name": "Moving praise", "text": "Short customer lines that scroll across.", "d": [2545, 75], "m": [2391, 54] },
+        {
+          "name": "Featured product",
+          "text": "Colors, sizes and size guide on the homepage.",
+          "d": [ 2680, 714 ],
+          "m": [ 2475, 1165 ]
+        },
+        { "name": "Video banner", "text": "A wide photo that plays a video.", "d": [3454, 525], "m": [3669, 234] },
+        { "name": "Top offers", "text": "Three poster-style sale cards.", "d": [4039, 249], "m": [3933, 612] },
+        { "name": "All categories", "text": "Round buttons with color icons.", "d": [4349, 264], "m": [4575, 194] },
+        {
+          "name": "Shoppable videos",
+          "text": "Tall videos, each with its product and price.",
+          "d": [ 4673, 501 ],
+          "m": [ 4800, 501 ]
+        },
+        {
+          "name": "Blog, social and FAQ",
+          "text": "Articles, follower counts and answers together.",
+          "d": [ 5234, 819 ],
+          "m": [ 5331, 1485 ]
+        },
+        { "name": "Footer", "text": "Newsletter, menus and contact.", "d": [6113, 413], "m": [6843, 681] }
+      ]
+    },
+    "features": [
+      { "name": "Cart and checkout", "items": ["Cart notes", "Gift wrapping", "Quick buy", "Sticky cart"] },
+      {
+        "name": "Marketing and conversion",
+        "items": [
+          "Back-in-stock alert",
+          "Blogs",
+          "EU translations (EN, FR, IT, DE, ES)",
+          "FAQ page",
+          "In-menu promos",
+          "Product badges",
+          "Promo banners",
+          "Promo popups",
+          "Quantity pricing (Shopify Plus)",
+          "Quick order list",
+          "Quick view",
+          "Recently viewed",
+          "Recommended products",
+          "Right-to-left",
+          "Stock counter",
+          "Trust badges"
+        ]
+      },
+      {
+        "name": "Merchandising",
+        "items": [
+          "Color swatches",
+          "Combined listing (Shopify Plus)",
+          "High-resolution images",
+          "Image galleries",
+          "Image hotspot",
+          "Image zoom",
+          "Ingredients or nutritional information",
+          "Lookbooks",
+          "Product options",
+          "Product videos",
+          "Size chart",
+          "Slideshow",
+          "Usage information"
+        ]
+      },
+      {
+        "name": "Product discovery",
+        "items": [
+          "Back-to-top button",
+          "Breadcrumbs",
+          "Collection page navigation",
+          "Enhanced search",
+          "Mega menu",
+          "Product filtering and sorting",
+          "Sticky header",
+          "Swatch filters"
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "name": "Product page",
+        "path": "/products/long-sleeve-crinkle-dress",
+        "img": "/theme-details/koto/page-product.webp",
+        "size": [ 640, 1408 ]
+      },
+      {
+        "name": "Collection",
+        "path": "/collections/women",
+        "img": "/theme-details/koto/page-coll.webp",
+        "size": [ 640, 1430 ]
+      },
+      {
+        "name": "Theme features",
+        "path": "/pages/features",
+        "img": "/theme-details/koto/page-feature.webp",
+        "size": [ 640, 2444 ]
+      },
+      {
+        "name": "About us",
+        "path": "/pages/about-us",
+        "img": "/theme-details/koto/page-about.webp",
+        "size": [ 640, 1398 ]
+      },
+      {
+        "name": "Blog article",
+        "path": "/blogs/news/the-best-jacket-for-any-weather",
+        "img": "/theme-details/koto/page-extra.webp",
+        "size": [ 640, 1219 ]
+      },
+      { "name": "FAQ page", "path": "/pages/faqs", "img": "/theme-details/koto/page-faq.webp", "size": [640, 629] }
+    ],
+    "specs": [
+      [ "Suits", "Fashion, electronics, supermarket, hardware and kids stores" ],
+      [ "Presets", "5 (Koto, Rinku, Mochi, Spanner, Carnival)" ],
+      [ "Languages", "English, French, Italian, German and Spanish, plus right-to-left layouts" ],
+      [ "Shopify Plus", "Quantity pricing and combined listings" ],
+      [ "Licence", "One Shopify store" ]
+    ],
+    "faq": [
+      [
+        "Can I try Koto before I pay?",
+        "Yes. Add it to your store from the Shopify Theme Store and customize it for as long as you like. You only pay when you publish it."
+      ],
+      [ "Is there a monthly fee?", "No. You pay once, and the licence for your store does not expire." ],
+      [
+        "Does it work for shops other than fashion?",
+        "Yes. Rinku shows electronics, Mochi a supermarket, Spanner hardware and Carnival kids products. All five designs are part of the same theme and price."
+      ],
+      [
+        "Can I use it on more than one store?",
+        "One licence covers one Shopify store. For a second store you need a second licence."
+      ],
+      [
+        "Who helps me if I get stuck?",
+        "Our own team, the people who built the theme. Start with the documentation, or write to us from the contact page."
+      ]
+    ]
+  },
+  "cello": {
+    "colors": { "deep": "#00226b", "bright": "#ffc629", "tint": "#e4edfb", "soft": "#edf2fa" },
+    "lead": "A Shopify theme for electronics, fashion and more. Specs, colors and stock are easy to compare, even in a large catalog.",
+    "version": "3.1.0",
+    "released": "Dec 2, 2026",
+    "points": [ "5 ready-made designs", "One-time payment, no monthly fee", "Free theme updates", "Licence for one Shopify store" ],
+    "gallery": [
+      { "src": "/theme-details/cello/shot-home.webp", "label": "Homepage" },
+      { "src": "/theme-details/cello/shot-product.webp", "label": "Product page" },
+      { "src": "/theme-details/cello/shot-collection.webp", "label": "Collection" },
+      { "src": "/theme-details/cello/shot-search.webp", "label": "Search" },
+      { "src": "/theme-details/cello/shot-cart.webp", "label": "Slide-out cart" },
+      { "src": "/theme-details/cello/shot-section1.webp", "label": "Featured product section" },
+      { "src": "/theme-details/cello/shot-section2.webp", "label": "Top sellers" },
+      { "src": "/theme-details/cello/shot-about.webp", "label": "About us" },
+      { "src": "/theme-details/cello/shot-extra.webp", "label": "Blog article" }
+    ],
+    "blocksDemo": "/pages/features",
+    "blocks": [
+      {
+        "img": "/theme-details/cello/part-1.webp",
+        "size": [ 520, 423 ],
+        "tone": "deep",
+        "title": "A campaign next to the products",
+        "text": "A tall banner for the launch, with the bestsellers right beside it."
+      },
+      {
+        "img": "/theme-details/cello/part-2.webp",
+        "size": [ 1000, 1000 ],
+        "tone": "bright",
+        "title": "A product page inside your homepage",
+        "text": "Memory, chip, color and stock, with both buy buttons."
+      },
+      {
+        "img": "/theme-details/cello/part-3.webp",
+        "size": [ 1000, 806 ],
+        "title": "Colors on every card",
+        "text": "Swatches, savings and a quick look, right in the product grid."
+      },
+      {
+        "img": "/theme-details/cello/part-4.webp",
+        "size": [ 502, 560 ],
+        "title": "Slide-out cart",
+        "text": "A free shipping bar and matching products, without leaving the page."
+      },
+      {
+        "img": "/theme-details/cello/part-5.webp",
+        "size": [ 980, 500 ],
+        "title": "Search that answers as you type",
+        "text": "Products, collections and suggestions appear before anyone presses Enter."
+      }
+    ],
+    "map": {
+      "thumbs": "/theme-details/cello/map-sharp.webp",
+      "desktop": { "src": "/theme-details/cello/home-desktop.webp", "width": 1440, "height": 8343 },
+      "phone": { "src": "/theme-details/cello/home-phone.webp", "width": 390, "height": 8151 },
+      "sections": [
+        { "name": "Slideshow", "text": "Full-width slides for your newest products.", "d": [162, 525], "m": [146, 432] },
+        {
+          "name": "Category grid",
+          "text": "Ten small pictures that lead to each category.",
+          "d": [ 687, 506 ],
+          "m": [ 579, 381 ]
+        },
+        { "name": "Moving text", "text": "A blue bar for this week’s message.", "d": [1193, 54], "m": [960, 50] },
+        {
+          "name": "Trending deals",
+          "text": "Product cards with savings and color swatches.",
+          "d": [ 1247, 673 ],
+          "m": [ 1010, 552 ]
+        },
+        { "name": "Timed deals", "text": "Four products next to a countdown.", "d": [1920, 460], "m": [1562, 406] },
+        {
+          "name": "Triple banner",
+          "text": "Three photos with a short line on each.",
+          "d": [ 2380, 500 ],
+          "m": [ 1968, 1042 ]
+        },
+        {
+          "name": "Featured product",
+          "text": "Memory, chip and color options on the homepage.",
+          "d": [ 2880, 908 ],
+          "m": [ 3010, 1315 ]
+        },
+        { "name": "Offer cards", "text": "Four photos, each with one clear offer.", "d": [3787, 654], "m": [4324, 634] },
+        {
+          "name": "Top sellers",
+          "text": "A tall banner beside the bestselling products.",
+          "d": [ 4442, 593 ],
+          "m": [ 4959, 991 ]
+        },
+        { "name": "Photo banner", "text": "A wide photo with a short story.", "d": [5034, 636], "m": [5949, 225] },
+        { "name": "Recommended", "text": "Compact cards for smaller items.", "d": [5670, 643], "m": [6174, 434] },
+        { "name": "Brand logos", "text": "The brands you sell, in one row.", "d": [6314, 273], "m": [6609, 150] },
+        { "name": "Customer reviews", "text": "Stars, quotes and faces.", "d": [6586, 658], "m": [6759, 497] },
+        { "name": "Blog posts", "text": "Latest articles with a read button.", "d": [7244, 431], "m": [7256, 305] },
+        { "name": "Store promises", "text": "Delivery, support, deals and returns.", "d": [7675, 111], "m": [7561, 77] },
+        { "name": "Footer", "text": "Menus, newsletter and payment icons.", "d": [7787, 556], "m": [7638, 514] }
+      ]
+    },
+    "features": [
+      {
+        "name": "Cart and checkout",
+        "items": [ "Cart notes", "In-store pickups", "Pre-order", "Quick buy", "Slide-out cart" ]
+      },
+      {
+        "name": "Marketing and conversion",
+        "items": [
+          "Age verifier",
+          "Blogs",
+          "Countdown timer",
+          "Customizable contact form",
+          "EU translations (EN, FR, IT, DE, ES)",
+          "FAQ page",
+          "In-menu promos",
+          "Product badges",
+          "Promo banners",
+          "Promo tiles",
+          "Quantity pricing (Shopify Plus)",
+          "Quick order list",
+          "Quick view",
+          "Recommended products",
+          "Stock counter",
+          "Trust badges"
+        ]
+      },
+      {
+        "name": "Merchandising",
+        "items": [
+          "Animation",
+          "Color swatches",
+          "Combined listing (Shopify Plus)",
+          "High-resolution images",
+          "Image galleries",
+          "Image rollover",
+          "Image zoom",
+          "Ingredients or nutritional information",
+          "Lookbooks",
+          "Product options",
+          "Product videos",
+          "Shipping/delivery information",
+          "Size chart",
+          "Slideshow"
+        ]
+      },
+      {
+        "name": "Product discovery",
+        "items": [
+          "Back-to-top button",
+          "Breadcrumbs",
+          "Collection page navigation",
+          "Enhanced search",
+          "Mega menu",
+          "Product filtering and sorting",
+          "Sticky header",
+          "Swatch filters"
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "name": "Product page",
+        "path": "/products/heart-sync-smart-watch",
+        "img": "/theme-details/cello/page-product.webp",
+        "size": [ 640, 1861 ]
+      },
+      {
+        "name": "Collection",
+        "path": "/collections/laptop",
+        "img": "/theme-details/cello/page-coll.webp",
+        "size": [ 640, 1075 ]
+      },
+      {
+        "name": "Theme features",
+        "path": "/pages/features",
+        "img": "/theme-details/cello/page-feature.webp",
+        "size": [ 640, 1849 ]
+      },
+      {
+        "name": "About us",
+        "path": "/pages/about-us",
+        "img": "/theme-details/cello/page-about.webp",
+        "size": [ 640, 1310 ]
+      },
+      {
+        "name": "Blog article",
+        "path": "/blogs/news/the-top-laptop-features-you-need-now",
+        "img": "/theme-details/cello/page-extra.webp",
+        "size": [ 640, 1382 ]
+      },
+      { "name": "FAQ page", "path": "/pages/faqs", "img": "/theme-details/cello/page-faq.webp", "size": [640, 860] }
+    ],
+    "specs": [
+      [ "Suits", "Electronics, gadgets, fashion and general stores" ],
+      [ "Presets", "5 (Cello, Strings, Dazzle, Snitch, Crescendo)" ],
+      [ "Languages", "English, French, Italian, German and Spanish" ],
+      [ "Shopify Plus", "Quantity pricing and combined listings" ],
+      [ "Licence", "One Shopify store" ]
+    ],
+    "faq": [
+      [
+        "Can I try Cello before I pay?",
+        "Yes. Add it to your store from the Shopify Theme Store and customize it for as long as you like. You only pay when you publish it."
+      ],
+      [ "Is there a monthly fee?", "No. You pay once, and the licence for your store does not expire." ],
+      [
+        "What do I get with the five designs?",
+        "Cello, Strings, Dazzle, Snitch and Crescendo are all part of the same theme and the same price. Choose the one closest to your store, then change the images, colors and sections in the theme editor."
+      ],
+      [
+        "Can I use it on more than one store?",
+        "One licence covers one Shopify store. For a second store you need a second licence."
+      ],
+      [
+        "Who helps me if I get stuck?",
+        "Our own team, the people who built the theme. Start with the documentation, or write to us from the contact page."
+      ]
+    ]
+  },
+  "veena": {
+    "colors": { "deep": "#03222d", "bright": "#a9dcff", "tint": "#e3f1fb", "soft": "#eaf2f5" },
+    "lead": "A Shopify theme for electronics, fashion, furniture and pet stores. Deals, stock and delivery are easy to spot from the first screen.",
+    "version": "3.0.0",
+    "released": "Sep 28, 2026",
+    "points": [ "5 ready-made designs", "One-time payment, no monthly fee", "Free theme updates", "Licence for one Shopify store" ],
+    "gallery": [
+      { "src": "/theme-details/veena/shot-home.webp", "label": "Homepage" },
+      { "src": "/theme-details/veena/shot-product.webp", "label": "Product page" },
+      { "src": "/theme-details/veena/shot-collection.webp", "label": "Collection" },
+      { "src": "/theme-details/veena/shot-search.webp", "label": "Search" },
+      { "src": "/theme-details/veena/shot-cart.webp", "label": "Slide-out cart" },
+      { "src": "/theme-details/veena/shot-section1.webp", "label": "Offer collage" },
+      { "src": "/theme-details/veena/shot-section2.webp", "label": "Featured product section" },
+      { "src": "/theme-details/veena/shot-about.webp", "label": "About us" },
+      { "src": "/theme-details/veena/shot-extra.webp", "label": "Blog article" }
+    ],
+    "blocksDemo": "/pages/features",
+    "blocks": [
+      {
+        "img": "/theme-details/veena/part-1.webp",
+        "size": [ 1392, 795 ],
+        "tone": "deep",
+        "title": "An offer collage",
+        "text": "One large and three small banners in soft colors, each with its own button."
+      },
+      {
+        "img": "/theme-details/veena/part-2.webp",
+        "size": [ 1000, 964 ],
+        "tone": "bright",
+        "title": "A product page inside your homepage",
+        "text": "Memory, storage, color and stock, with both buy buttons."
+      },
+      {
+        "img": "/theme-details/veena/part-3.webp",
+        "size": [ 1000, 729 ],
+        "title": "Flash sale cards",
+        "text": "Discounts, stock levels and timers show what will not last."
+      },
+      {
+        "img": "/theme-details/veena/part-4.webp",
+        "size": [ 692, 620 ],
+        "title": "A cart with suggestions",
+        "text": "Matching products open next to the cart, with a free shipping bar."
+      },
+      {
+        "img": "/theme-details/veena/part-5.webp",
+        "size": [ 1000, 671 ],
+        "title": "Offer between two lists",
+        "text": "A tall banner in the middle, products to add on both sides."
+      }
+    ],
+    "map": {
+      "thumbs": "/theme-details/veena/map-sharp.webp",
+      "desktop": { "src": "/theme-details/veena/home-desktop.webp", "width": 1440, "height": 8101 },
+      "phone": { "src": "/theme-details/veena/home-phone.webp", "width": 390, "height": 8587 },
+      "sections": [
+        {
+          "name": "Slideshow",
+          "text": "Color slides with one deal and a moving text line.",
+          "d": [ 219, 459 ],
+          "m": [ 222, 266 ]
+        },
+        { "name": "Categories", "text": "Small color tiles for each category.", "d": [678, 360], "m": [488, 334] },
+        {
+          "name": "Flash sale",
+          "text": "Product cards with stock levels and a deal timer.",
+          "d": [ 1038, 800 ],
+          "m": [ 822, 718 ]
+        },
+        {
+          "name": "Offer collage",
+          "text": "One large and three small color banners.",
+          "d": [ 1838, 780 ],
+          "m": [ 1541, 1205 ]
+        },
+        {
+          "name": "Store promises",
+          "text": "Deals, returns, payment and help in one row.",
+          "d": [ 2678, 122 ],
+          "m": [ 2776, 125 ]
+        },
+        {
+          "name": "Featured product",
+          "text": "Memory, storage and color on the homepage.",
+          "d": [ 2860, 948 ],
+          "m": [ 2930, 1011 ]
+        },
+        {
+          "name": "Discount banners",
+          "text": "Three color banners, one saving on each.",
+          "d": [ 3808, 318 ],
+          "m": [ 3942, 738 ]
+        },
+        { "name": "Video banner", "text": "A wide video with text beside it.", "d": [4126, 696], "m": [4680, 255] },
+        {
+          "name": "Suggestions",
+          "text": "Two product lists around one tall banner.",
+          "d": [ 4822, 576 ],
+          "m": [ 4935, 1271 ]
+        },
+        { "name": "Customer reviews", "text": "Stars, quotes and faces.", "d": [5398, 481], "m": [6206, 375] },
+        { "name": "Brand logos", "text": "The brands you sell, in one row.", "d": [5879, 167], "m": [6581, 89] },
+        { "name": "Blog posts", "text": "Latest articles with photos and dates.", "d": [6046, 652], "m": [6670, 552] },
+        { "name": "FAQ", "text": "Common questions that open on click.", "d": [6698, 423], "m": [7222, 465] },
+        {
+          "name": "Delivery banner",
+          "text": "Next-day delivery and support in one strip.",
+          "d": [ 7181, 258 ],
+          "m": [ 7717, 350 ]
+        },
+        { "name": "Footer", "text": "Contact, menus and newsletter.", "d": [7439, 662], "m": [8067, 520] }
+      ]
+    },
+    "features": [
+      {
+        "name": "Cart and checkout",
+        "items": [ "Cart notes", "Gift wrapping", "In-store pickups", "Pre-order", "Quick buy", "Slide-out cart" ]
+      },
+      {
+        "name": "Marketing and conversion",
+        "items": [
+          "Age verifier",
+          "Blogs",
+          "Countdown timer",
+          "Customizable contact form",
+          "EU translations (EN, FR, IT, DE, ES)",
+          "FAQ page",
+          "In-menu promos",
+          "Product badges",
+          "Promo banners",
+          "Promo popups",
+          "Promo tiles",
+          "Quick view",
+          "Recommended products",
+          "Stock counter",
+          "Trust badges"
+        ]
+      },
+      {
+        "name": "Merchandising",
+        "items": [
+          "Animation",
+          "Before/after image slider",
+          "Color swatches",
+          "High-resolution images",
+          "Image rollover",
+          "Image zoom",
+          "Lookbooks",
+          "Product options",
+          "Product videos",
+          "Shipping/delivery information",
+          "Size chart",
+          "Slideshow",
+          "Usage information"
+        ]
+      },
+      {
+        "name": "Product discovery",
+        "items": [
+          "Back-to-top button",
+          "Breadcrumbs",
+          "Collection page navigation",
+          "Enhanced search",
+          "Mega menu",
+          "Product filtering and sorting",
+          "Sticky header"
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "name": "Product page",
+        "path": "/products/sony-wh-ch720n-bluetooth-headphone-with-mic-dual-noise-sensor-technology-over-ear",
+        "img": "/theme-details/veena/page-product.webp",
+        "size": [ 640, 1628 ]
+      },
+      {
+        "name": "Collection",
+        "path": "/collections/laptops",
+        "img": "/theme-details/veena/page-coll.webp",
+        "size": [ 640, 1152 ]
+      },
+      {
+        "name": "Theme features",
+        "path": "/pages/features",
+        "img": "/theme-details/veena/page-feature.webp",
+        "size": [ 640, 2444 ]
+      },
+      {
+        "name": "About us",
+        "path": "/pages/about-us",
+        "img": "/theme-details/veena/page-about.webp",
+        "size": [ 640, 977 ]
+      },
+      {
+        "name": "Blog article",
+        "path": "/blogs/news/what-is-a-bluetooth-speaker-how-does-it-work",
+        "img": "/theme-details/veena/page-extra.webp",
+        "size": [ 640, 1608 ]
+      },
+      { "name": "FAQ page", "path": "/pages/faqs", "img": "/theme-details/veena/page-faq.webp", "size": [640, 618] }
+    ],
+    "specs": [
+      [ "Suits", "Electronics, fashion, furniture and pet stores" ],
+      [ "Presets", "5 (Veena, Outfit, Spoken, Uproot, Buddy)" ],
+      [ "Languages", "English, French, Italian, German and Spanish" ],
+      [ "Licence", "One Shopify store" ]
+    ],
+    "faq": [
+      [
+        "Can I try Veena before I pay?",
+        "Yes. Add it to your store from the Shopify Theme Store and customize it for as long as you like. You only pay when you publish it."
+      ],
+      [ "Is there a monthly fee?", "No. You pay once, and the licence for your store does not expire." ],
+      [
+        "My store does not sell electronics. Will it still fit?",
+        "Yes. Outfit shows fashion, Uproot furniture and Buddy a pet store. All five designs are part of the same theme and price."
+      ],
+      [
+        "Can I use it on more than one store?",
+        "One licence covers one Shopify store. For a second store you need a second licence."
+      ],
+      [
+        "Who helps me if I get stuck?",
+        "Our own team, the people who built the theme. Start with the documentation, or write to us from the contact page."
+      ]
+    ]
+  },
+  "viola": {
+    "colors": { "deep": "#181512", "bright": "#f1df74", "tint": "#f5f1e2", "soft": "#f4f2ec" },
+    "lead": "A Shopify theme for fashion, grocery, cosmetics and decor. Strong photos on calm pages, with the buy button never far away.",
+    "version": "3.0.1",
+    "released": "Dec 21, 2026",
+    "points": [ "5 ready-made designs", "One-time payment, no monthly fee", "Free theme updates", "Licence for one Shopify store" ],
+    "gallery": [
+      { "src": "/theme-details/viola/shot-home.webp", "label": "Homepage" },
+      { "src": "/theme-details/viola/shot-product.webp", "label": "Product page" },
+      { "src": "/theme-details/viola/shot-collection.webp", "label": "Collection" },
+      { "src": "/theme-details/viola/shot-search.webp", "label": "Search" },
+      { "src": "/theme-details/viola/shot-cart.webp", "label": "Slide-out cart" },
+      { "src": "/theme-details/viola/shot-section1.webp", "label": "Shop the look" },
+      { "src": "/theme-details/viola/shot-section2.webp", "label": "Sale countdown" },
+      { "src": "/theme-details/viola/shot-about.webp", "label": "About us" },
+      { "src": "/theme-details/viola/shot-extra.webp", "label": "Blog article" }
+    ],
+    "blocksDemo": "/pages/theme-features",
+    "blocks": [
+      {
+        "img": "/theme-details/viola/part-1.webp",
+        "size": [ 1392, 1132 ],
+        "tone": "deep",
+        "title": "Shop the look",
+        "text": "Dots on the photo mark each piece, so shoppers can buy the whole outfit."
+      },
+      {
+        "img": "/theme-details/viola/part-2.webp",
+        "size": [ 960, 810 ],
+        "tone": "bright",
+        "title": "Sale countdown",
+        "text": "Days, hours, minutes and seconds above one clear button."
+      },
+      {
+        "img": "/theme-details/viola/part-3.webp",
+        "size": [ 1000, 948 ],
+        "title": "Choose on the card",
+        "text": "Colors, sizes and add to cart, before opening the product page."
+      },
+      {
+        "img": "/theme-details/viola/part-4.webp",
+        "size": [ 468, 560 ],
+        "title": "Slide-out cart",
+        "text": "A free shipping bar, notes and matching products in one panel."
+      },
+      {
+        "img": "/theme-details/viola/part-5.webp",
+        "size": [ 586, 620 ],
+        "title": "Search that answers as you type",
+        "text": "Suggestions and products appear before anyone presses Enter."
+      }
+    ],
+    "map": {
+      "thumbs": "/theme-details/viola/map-sharp.webp",
+      "desktop": { "src": "/theme-details/viola/home-desktop.webp", "width": 1440, "height": 7252 },
+      "phone": { "src": "/theme-details/viola/home-phone.webp", "width": 390, "height": 5995 },
+      "sections": [
+        { "name": "Slideshow", "text": "A wide photo with a headline and one button.", "d": [179, 563], "m": [164, 381] },
+        { "name": "Moving offer bar", "text": "One line of text for the current sale.", "d": [740, 64], "m": [545, 41] },
+        { "name": "Collection slider", "text": "A short intro beside photo cards.", "d": [804, 375], "m": [586, 508] },
+        {
+          "name": "Bestsellers",
+          "text": "Colors, sizes and add to cart on every card.",
+          "d": [ 1179, 781 ],
+          "m": [ 1093, 495 ]
+        },
+        { "name": "Sale countdown", "text": "A photo with a live timer beside it.", "d": [1960, 548], "m": [1589, 493] },
+        { "name": "Video with text", "text": "A video next to a short message.", "d": [2508, 439], "m": [2082, 409] },
+        { "name": "Image with text", "text": "One photo, one headline, one button.", "d": [2947, 553], "m": [2491, 437] },
+        {
+          "name": "Banner with products",
+          "text": "A large photo in front of a product slider.",
+          "d": [ 3500, 728 ],
+          "m": [ 2928, 411 ]
+        },
+        {
+          "name": "Store promises",
+          "text": "Shipping, support and offers in one row.",
+          "d": [ 4228, 105 ],
+          "m": [ 3339, 67 ]
+        },
+        {
+          "name": "Shop the look",
+          "text": "Dots on the photo show the products worn.",
+          "d": [ 4333, 860 ],
+          "m": [ 3407, 835 ]
+        },
+        {
+          "name": "Customer reviews",
+          "text": "A large quote with the product it is about.",
+          "d": [ 5193, 616 ],
+          "m": [ 4241, 527 ]
+        },
+        { "name": "Blog posts", "text": "Latest articles with photos and dates.", "d": [5809, 558], "m": [4769, 462] },
+        { "name": "Brand logos", "text": "The brands you work with.", "d": [6368, 264], "m": [5230, 170] },
+        { "name": "Footer", "text": "Newsletter, menus and contact.", "d": [6692, 560], "m": [5431, 564] }
+      ]
+    },
+    "features": [
+      {
+        "name": "Cart and checkout",
+        "items": [ "Cart notes", "Gift wrapping", "In-store pickups", "Quick buy", "Slide-out cart" ]
+      },
+      {
+        "name": "Marketing and conversion",
+        "items": [
+          "Age verifier",
+          "Blogs",
+          "Countdown timer",
+          "EU translations (EN, FR, IT, DE, ES)",
+          "FAQ page",
+          "In-menu promos",
+          "Product badges",
+          "Promo banners",
+          "Quick view",
+          "Recently viewed",
+          "Recommended products",
+          "Stock counter",
+          "Trust badges"
+        ]
+      },
+      {
+        "name": "Merchandising",
+        "items": [
+          "Color swatches",
+          "Combined listing (Shopify Plus)",
+          "High-resolution images",
+          "Image galleries",
+          "Image zoom",
+          "Ingredients or nutritional information",
+          "Lookbooks",
+          "Product options",
+          "Product tabs",
+          "Product videos",
+          "Shipping/delivery information",
+          "Size chart",
+          "Slideshow",
+          "Usage information"
+        ]
+      },
+      {
+        "name": "Product discovery",
+        "items": [
+          "Back-to-top button",
+          "Breadcrumbs",
+          "Enhanced search",
+          "Mega menu",
+          "Product filtering and sorting",
+          "Sticky header"
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "name": "Product page",
+        "path": "/products/satin-oversize-shirt",
+        "img": "/theme-details/viola/page-product.webp",
+        "size": [ 640, 2047 ]
+      },
+      {
+        "name": "Collection",
+        "path": "/collections/bags",
+        "img": "/theme-details/viola/page-coll.webp",
+        "size": [ 640, 1434 ]
+      },
+      {
+        "name": "Theme features",
+        "path": "/pages/theme-features",
+        "img": "/theme-details/viola/page-feature.webp",
+        "size": [ 640, 2444 ]
+      },
+      {
+        "name": "About us",
+        "path": "/pages/about-us",
+        "img": "/theme-details/viola/page-about.webp",
+        "size": [ 640, 1525 ]
+      },
+      {
+        "name": "Blog article",
+        "path": "/blogs/news/vestibulum-aliquet-tempor-laoreet-phasellus",
+        "img": "/theme-details/viola/page-extra.webp",
+        "size": [ 640, 1097 ]
+      },
+      { "name": "FAQ page", "path": "/pages/faq", "img": "/theme-details/viola/page-faq.webp", "size": [640, 844] }
+    ],
+    "specs": [
+      [ "Suits", "Fashion, grocery, cosmetics, ceramics and services" ],
+      [ "Presets", "5 (Viola, Greenhub, Thinline, Pinewood, Genius)" ],
+      [ "Languages", "English, French, Italian, German and Spanish" ],
+      [ "Shopify Plus", "Combined listings" ],
+      [ "Licence", "One Shopify store" ]
+    ],
+    "faq": [
+      [
+        "Can I try Viola before I pay?",
+        "Yes. Add it to your store from the Shopify Theme Store and customize it for as long as you like. You only pay when you publish it."
+      ],
+      [ "Is there a monthly fee?", "No. You pay once, and the licence for your store does not expire." ],
+      [
+        "What do I get with the five designs?",
+        "Viola, Greenhub, Thinline, Pinewood and Genius are all part of the same theme and the same price. Choose the one closest to your store, then change the images, colors and sections in the theme editor."
+      ],
+      [
+        "Can I use it on more than one store?",
+        "One licence covers one Shopify store. For a second store you need a second licence."
+      ],
+      [
+        "Who helps me if I get stuck?",
+        "Our own team, the people who built the theme. Start with the documentation, or write to us from the contact page."
+      ]
+    ]
+  }
+}

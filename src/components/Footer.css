@@ -1,0 +1,510 @@
+/* Footer — links on top, contact + socials in the brand column, and the full
+   Pixel template logo as a wide sign-off at the bottom. Scoped to .omf. */
+
+.omf {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 88px 0 0;
+  border-top: 1px solid #dde8f3;
+  background:
+    radial-gradient(circle, rgba(5, 89, 184, .07) 1px, transparent 1.4px) 0 0 / 22px 22px,
+    linear-gradient(180deg, #fff 0%, #fdf7f6 100%);
+  color: var(--ink);
+  margin-top: 40px;
+}
+
+/* soft brand glow behind the big logo */
+.omf-glow {
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  bottom: -260px;
+  width: min(1100px, 120vw);
+  height: 520px;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(5, 89, 184, .14), rgba(61, 80, 131, .08) 55%, transparent);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.omf-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 1.3fr) minmax(180px, 1fr) minmax(260px, 1.5fr);
+  gap: 40px 36px;
+  align-items: start;
+}
+
+/* ── Brand column ─────────────────────── */
+.omf-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.omf-kicker::before {
+  content: '';
+  width: 18px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--btn-border);
+}
+
+.omf-lead {
+  margin: 10px 0 0;
+  color: var(--ink);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.omf-text {
+  max-width: 270px;
+  margin: 10px 0 0;
+  color: #6d6d6d;
+  font-size: var(--t-xs);
+  line-height: 1.6;
+}
+
+.omf-contact {
+  display: grid;
+  gap: 8px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.omf-contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 500;
+  transition: color .15s;
+}
+
+.omf-contact svg {
+  flex: 0 0 auto;
+  padding: 7px;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.omf-contact a:hover { color: var(--primary); }
+
+.omf-social {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.omf-social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #dde8f3;
+  border-radius: 50%;
+  background: #fff;
+  color: #5f5f5f;
+  box-shadow: 0 4px 12px rgba(20, 20, 30, .05);
+  transition: color .2s, background-color .2s, border-color .2s, transform .2s;
+}
+
+.omf-social-icon svg { width: 20px; height: 20px; }
+
+.omf-social-icon:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+.omf-social-icon:hover {
+  border-color: var(--primary-fill);
+  background: var(--primary-fill);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* ── Link columns ─────────────────────── */
+.omf-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px 28px;
+  min-width: 0;
+}
+
+.omf-col { min-width: 0; }
+
+.omf h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  color: var(--ink);
+  font-size: var(--t-sm);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.omf h2::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--primary-fill);
+}
+
+.omf-col .omf-group + .omf-group { margin-top: 40px; }
+.omf-split .omf-group + .omf-group { margin-top: 0; }
+
+.omf-group ul {
+  display: grid;
+  gap: 11px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.omf-group a,
+.omf-group span {
+  display: inline-block;
+  color: #6d6d6d;
+  font-size: var(--t-sm);
+  font-weight: 400;
+  line-height: 1.45;
+}
+
+.omf-group a { transition: color .15s, transform .2s; }
+.omf-group a:hover { color: var(--primary); transform: translateX(3px); }
+
+/* ── Bottom bar ───────────────────────── */
+.omf-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 56px;
+  padding: 22px 0;
+  border-top: 1px solid #dde8f3;
+}
+
+.omf-copy {
+  margin: 0;
+  color: #6d6d6d;
+  font-size: var(--t-xs);
+}
+
+.omf-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border: 1px solid #e6dcda;
+  border-radius: var(--r-pill);
+  background: #fff;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color .2s, color .2s;
+}
+
+.omf-top svg { transition: transform .2s; }
+.omf-top:hover { border-color: var(--primary); color: var(--primary); }
+.omf-top:hover svg { transform: translateY(-2px); }
+
+/* ── Big logo sign-off ────────────────── */
+.omf-mark {
+  display: block;
+  padding: 8px 0 44px;
+  line-height: 0;
+}
+
+.omf-mark img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform .6s cubic-bezier(.22, .8, .24, 1);
+}
+
+.omf-mark:hover img { transform: scale(1.01); }
+
+.omf a:focus-visible,
+.omf-top:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+/* ── Responsive ───────────────────────── */
+@media (max-width: 1024px) {
+  .omf { padding-top: 64px; }
+  .omf-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 32px;
+  }
+  .omf-brand { grid-column: 1 / -1; max-width: 420px; }
+  .omf-split { grid-column: 1 / -1; }
+}
+
+@media (max-width: 680px) {
+  .omf { padding-top: 48px; }
+  .omf-grid { grid-template-columns: 1fr; gap: 32px; }
+  .omf-lead { font-size: 20px; }
+  .omf-social-icon { width: 44px; height: 44px; }
+  .omf-social-icon svg { width: 21px; height: 21px; }
+  .omf-bottom { flex-direction: column-reverse; align-items: flex-start; margin-top: 40px; }
+  .omf-mark { padding-bottom: 28px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .omf a,
+  .omf-group a,
+  .omf-social-icon,
+  .omf-top,
+  .omf-top svg,
+  .omf-mark img { transition: none; }
+}
+
+/* ═══ Rich black & white refresh (2026-12-18). To revert: delete everything below this line. ═══ */
+
+/* light grey ground (clearly apart from the white section above), neutral pixel dots */
+.omf {
+  border-top: 1px solid #e1e3e7;
+  background:
+    radial-gradient(circle at 1px 1px, rgba(0, 0, 0, .06) 1px, transparent 0) 0 0 / 20px 20px,
+    radial-gradient(60% 40% at 15% 0%, rgba(255, 255, 255, .9), transparent 70%),
+    linear-gradient(180deg, #f3f4f6 0%, #eceef1 100%);
+}
+.omf-glow { background: radial-gradient(closest-side, rgba(255, 255, 255, .95), rgba(255, 255, 255, .4) 55%, transparent); }
+
+/* kicker + headings: black pixel markers */
+.omf-kicker { color: #1c1d22; }
+.omf-kicker::before { height: 3px; border-radius: 1px; background: linear-gradient(90deg, #000000, #9aa0aa); }
+.omf h2::before {
+  width: 6px;
+  height: 6px;
+  border-radius: 1px;
+  background: #111214;
+  box-shadow: 3px 3px 0 -1px #b9bdc4;
+}
+
+/* contact rows: glossy black icon tiles */
+.omf-contact svg {
+  border: 1px solid transparent;
+  background:
+    radial-gradient(90% 90% at 30% 20%, rgba(255, 255, 255, .2), transparent 60%) padding-box,
+    linear-gradient(135deg, #3b3d44, #000000) padding-box,
+    linear-gradient(135deg, rgba(255, 255, 255, .35), rgba(255, 255, 255, .05)) border-box;
+  color: #ffffff;
+  box-shadow: 0 4px 10px -4px rgba(0, 0, 0, .4);
+}
+.omf-contact a:hover { color: #000000; }
+
+/* social: light gradient circles, glossy black on hover */
+.omf-social-icon {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(180deg, #ffffff, #f1f2f4) padding-box,
+    linear-gradient(160deg, #dcdfe4, #f3f4f6 50%, #c9cdd4) border-box;
+  color: #1c1d22;
+  box-shadow: inset 0 1px 0 #ffffff, 0 4px 10px -4px rgba(0, 0, 0, .2);
+}
+.omf-social-icon:hover {
+  border-color: transparent;
+  background:
+    radial-gradient(90% 90% at 30% 20%, rgba(255, 255, 255, .18), transparent 60%) padding-box,
+    linear-gradient(135deg, #3b3d44, #000000) padding-box,
+    linear-gradient(135deg, rgba(255, 255, 255, .4), rgba(255, 255, 255, .1)) border-box;
+  color: #ffffff;
+}
+.omf-social-icon:focus-visible { outline-color: #0b0b0d; }
+
+/* links: darker on hover */
+.omf-group a,
+.omf-group span,
+.omf-text,
+.omf-copy { color: #5f636b; }
+.omf-group a:hover { color: #000000; }
+
+/* bottom bar + back to top */
+.omf-bottom { border-top-color: #d6d9de; }
+.omf-top {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(180deg, #ffffff, #f1f2f4) padding-box,
+    linear-gradient(160deg, #dcdfe4, #f3f4f6 50%, #c9cdd4) border-box;
+  box-shadow: inset 0 1px 0 #ffffff, 0 4px 10px -4px rgba(0, 0, 0, .2);
+  transition: color .2s, background .2s;
+}
+.omf-top:hover {
+  border-color: transparent;
+  background:
+    linear-gradient(135deg, #3b3d44, #000000) padding-box,
+    linear-gradient(135deg, rgba(255, 255, 255, .4), rgba(255, 255, 255, .1)) border-box;
+  color: #ffffff;
+}
+
+.omf a:focus-visible,
+.omf-top:focus-visible { outline-color: #0b0b0d; }
+
+
+/* social icons in their own brand colours; hover fills the circle with that colour */
+.omf-social-icon.is-instagram { --brand: #e4405f; --brand-fill: linear-gradient(45deg, #feda75, #fa7e1e 25%, #d62976 50%, #962fbf 75%, #4f5bd5); }
+.omf-social-icon.is-facebook  { --brand: #1877f2; }
+.omf-social-icon.is-linkedin  { --brand: #0a66c2; }
+.omf-social-icon.is-youtube   { --brand: #ff0000; }
+.omf-social-icon[class*="is-"] { color: var(--brand); }
+.omf-social-icon[class*="is-"]:hover {
+  background: var(--brand-fill, linear-gradient(var(--brand), var(--brand))) padding-box, var(--brand-fill, linear-gradient(var(--brand), var(--brand))) border-box;
+  color: #ffffff;
+}
+
+/* phones: larger type, glossy tiles, and every link list is a card that opens
+   and closes from its title (+ turns into −). Colours are the ones used above. */
+@media (max-width: 680px) {
+  .omf { padding-top: 52px; }
+  .omf-grid { gap: 10px; }
+
+  .omf-brand { max-width: none; margin-bottom: 26px; }
+  .omf-kicker::before { width: 26px; }
+  .omf-lead { margin-top: 14px; font-size: clamp(27px, 8vw, 32px); line-height: 1.15; letter-spacing: -.03em; }
+  .omf-text { max-width: 32ch; margin-top: 12px; font-size: 15px; }
+
+  .omf-contact { gap: 0; margin-top: 26px; border-block: 1px solid #d6d9de; }
+  .omf-contact li + li { border-top: 1px solid #d6d9de; }
+  .omf-contact a { display: flex; gap: 14px; padding: 13px 0; font-size: 16px; font-weight: 600; }
+  .omf-contact svg { box-sizing: border-box; width: 44px; height: 44px; padding: 12px; border-radius: 13px; box-shadow: 0 10px 18px -8px rgba(0, 0, 0, .5); }
+
+  .omf-social { gap: 14px; margin-top: 26px; }
+  .omf-social-icon { width: 52px; height: 52px; box-shadow: inset 0 1px 0 #ffffff, 0 10px 18px -8px rgba(0, 0, 0, .25); }
+  .omf-social-icon svg { width: 25px; height: 25px; }
+
+  .omf-split { grid-template-columns: 1fr; gap: 10px; }
+  .omf-col .omf-group + .omf-group { margin-top: 10px; }
+  .omf-split .omf-group + .omf-group { margin-top: 0; }
+  .omf-group {
+    border: 1px solid transparent;
+    border-radius: 16px;
+    /* background:
+      linear-gradient(180deg, #ffffff, #f7f8fa) padding-box,
+      linear-gradient(160deg, #dcdfe4, #f3f4f6 50%, #c9cdd4) border-box;
+    box-shadow: inset 0 1px 0 #ffffff, 0 4px 12px -8px rgba(0, 0, 0, .25); */
+    transition: box-shadow .3s ease;
+    background: #fff;
+  }
+  /* .omf-group.is-open { box-shadow: inset 0 1px 0 #ffffff, 0 20px 32px -20px rgba(0, 0, 0, .4); } */
+
+  .omf h2 { display: block; margin: 0; }
+  .omf h2::before { content: none; }
+  .omf-toggle {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 50px;
+    padding: 0 12px 0 18px;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    color: var(--ink);
+    font: inherit;
+    font-size: 17px;
+    letter-spacing: -.01em;
+    text-align: left;
+    cursor: pointer;
+  }
+  .omf-toggle::before { /* the pixel marker of the desktop titles */
+    content: '';
+    width: 7px;
+    height: 7px;
+    border-radius: 1px;
+    background: #111214;
+    box-shadow: 4px 4px 0 -1px #b9bdc4;
+  }
+  .omf-toggle:focus-visible { outline: 2px solid #0b0b0d; outline-offset: 2px; }
+  .omf-toggle svg {
+    box-sizing: border-box;
+    width: 30px;
+    height: 30px;
+    margin-left: auto;
+    padding: 6px;
+    border-radius: 50%;
+    /* background: linear-gradient(145deg, #eef0f3 0%, #dadde2 100%); */
+    transition: color .25s ease;
+  }
+  .omf-group.is-open .omf-toggle svg {
+    background: linear-gradient(135deg, #3b3d44, #000000);
+    color: #ffffff;
+    /* box-shadow: 0 8px 14px -6px rgba(0, 0, 0, .5); */
+  }
+  /* the upright bar of the plus folds away */
+  .omf-toggle svg path:last-child { transform-origin: center; transition: transform .25s ease; }
+  .omf-group.is-open .omf-toggle svg path:last-child { transform: scaleY(0); }
+
+  .omf-links { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s ease; }
+  .omf-group.is-open .omf-links { grid-template-rows: 1fr; }
+  .omf-links ul { gap: 0; min-height: 0; margin: 0 18px; overflow: hidden; }
+  .omf-links li { border-top: 1px solid #e6e8ec; }
+  .omf-links li:last-child { padding-bottom: 6px; }
+  .omf-links a { display: block; padding: 12px 0; font-size: 15px; }
+
+  .omf-bottom { margin-top: 26px; padding: 0 0 18px; border-top: 0; }
+  /* room under the logo, so the back-to-top button does not sit on it */
+  .omf-mark { padding: 22px 0 84px; border-top: 1px solid #d6d9de; }
+}
+@media (max-width: 680px) and (prefers-reduced-motion: reduce) {
+  .omf-group, .omf-links, .omf-toggle svg, .omf-toggle svg path:last-child { transition: none; }
+}
+
+/* ═══ Original social logos, copyright as the last line (2026-12-24). To revert the look: delete everything below this line. ═══ */
+
+/* round icons filled with each network's colours, white logo inside */
+.omf-social { gap: 12px; }
+.omf-social-icon.is-instagram { --fill: linear-gradient(135deg, #5b5bf0 6%, #a63be0 30%, #e8306f 58%, #fb7a2c 80%, #fecb3e 98%); }
+.omf-social-icon.is-facebook  { --fill: linear-gradient(180deg, #1ea5fb, #0a63e8); }
+.omf-social-icon.is-linkedin  { --fill: linear-gradient(180deg, #1c86d8, #0a5fb8); }
+.omf-social-icon.is-youtube   { --fill: #ff0000; }
+.omf-social-icon[class*="is-"],
+.omf-social-icon[class*="is-"]:hover { width: 35px; height: 35px; border: 0; border-radius: 50%; background: var(--fill); color: #ffffff; box-shadow: none; }
+.omf-social-icon svg { width: 16px; height: 16px; }
+.omf-social-icon:hover { transform: translateY(-3px); }
+
+/* line → big logo → line → copyright in the middle */
+.omf-mark { margin-top: 56px; padding: 44px 0 40px; border-top: 1px solid #d6d9de; }
+.omf-bottom { justify-content: center; margin-top: 0; padding: 22px 0 24px; border-top: 1px solid #d6d9de; }
+.omf-copy { font-size: 14px; line-height: 1.5; text-align: center; }
+
+@media (max-width: 680px) {
+  .omf-social { gap: 14px; }
+  .omf-social-icon[class*="is-"],
+  .omf-social-icon[class*="is-"]:hover { width: 50px; height: 50px; }
+  .omf-social-icon svg { width: 25px; height: 25px; }
+  .omf-mark { margin-top: 30px; padding: 28px 0 26px; }
+  /* last line, left of the back-to-top button; the gap above keeps the chat buttons off the text */
+  .omf-bottom { flex-direction: row; justify-content: flex-start; margin-top: 0; padding: 76px 64px 28px 0; border-top: 0; }
+  .omf-copy { font-size: 13px; text-align: left; }
+}
+
+/* desktop: the big logo rises from below its line into place when it scrolls into view */
+.omf-mark-clip { display: block; }
+@media (min-width: 1025px) and (prefers-reduced-motion: no-preference) {
+  .omf-mark { padding-bottom: 0; }
+  .omf-mark-clip { overflow: hidden; padding-bottom: 40px; }
+  .omf-mark-clip img { transform: translateY(calc(100% + 40px)); transition: none; }
+  .omf-mark-clip.is-shown img,
+  .omf-mark:hover .omf-mark-clip.is-shown img { transform: none; transition: transform 1.2s cubic-bezier(.16, 1, .3, 1); }
+}

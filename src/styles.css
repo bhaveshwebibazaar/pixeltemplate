@@ -1,0 +1,1856 @@
+/* ═══════════════════════════════════════════════════════════
+   PIXEL TEMPLATE — MASTER STYLESHEET
+   Typography: Poppins throughout.
+
+   DESKTOP ≥ 961px          TABLET ≤ 960px       MOBILE ≤ 680px
+   ─────────────────────────────────────────────────────────────
+   H1   60–65px / 700       45px / 700           30px / 700
+   H2   30px / 700          30px / 700           25px / 700
+   H3   23px / 700          23px / 700           20px / 700
+   H4   20px / 600          20px / 600           18px / 600
+   Lead 18px / 400          18px                 16px
+   Body 16px / 400          16px                 15px
+   Nav  16px / 400          Button 15px / 600    Eyebrow 22px italic / 500
+   ═══════════════════════════════════════════════════════════ */
+
+/* ─────────────────────────────────────────
+   1. DESIGN TOKENS
+───────────────────────────────────────── */
+:root {
+  /* Fonts — one family, matching the reference site */
+  --font-head: 'Poppins', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+
+  /* Colour palette (reference text: #1f1f1f headings, #6a6e83 body) */
+  --ink:      #191a20;
+  --ink-soft: #151315;
+  --muted:    #6a6e83;
+  --subtle:   #8b8fa3;
+  --line:     #e5e7eb;
+  --surface:  #f8f8f6;
+  --surface-2:#f2f2ef;
+  --accent:   #d8ff70;
+  --green:    #7fb83a;
+  --green-dk: #6a9e2e;
+  --primary:      #898989; /* text, icons, borders (was red) */
+  --primary-dk:   #0646b5;
+  --primary-soft: #e1eefa;
+  --primary-ring: #8db8e6;
+  --primary-fill:       #000e26; /* solid fills that were red → navy (dark mode) */
+  --primary-fill-hover: #03183d;
+  --banner-grad: linear-gradient(135deg, #0b3a7a 0%, #03183d 50%, #000e26 100%); /* was red banners */
+  --hl-grad:     linear-gradient(90deg, #059669 0%, #0559b8 100%);               /* highlighted words */
+
+  /* Buttons — glossy black glass + metal rim */
+  --btn-bg:           #000e26;
+  --btn-bg-hover:     #03183d;
+  /* Button — option D: black pill, soft top-to-bottom gradient, thin light
+     outline, and a white circle with an arrow on the right. */
+  --btn-fill:
+    radial-gradient(90% 140% at 0% 0%, rgba(255, 255, 255, .14) 0%, transparent 60%) padding-box,
+    linear-gradient(120deg, #3b3d44 0%, #1c1d22 40%, #0b0b0d 70%, #000000 100%) padding-box;
+  --btn-fill-hover:
+    radial-gradient(90% 140% at 0% 0%, rgba(255, 255, 255, .2) 0%, transparent 65%) padding-box,
+    linear-gradient(120deg, #4a4c54 0%, #25262c 40%, #111214 70%, #030304 100%) padding-box;
+  --btn-border:       linear-gradient(120deg, rgba(255, 255, 255, .38) 0%, rgba(255, 255, 255, .1) 45%, rgba(255, 255, 255, .22) 100%);
+  --btn-border-hover: linear-gradient(120deg, rgba(255, 255, 255, .5) 0%, rgba(255, 255, 255, .16) 45%, rgba(255, 255, 255, .32) 100%);
+  --btn-bevel:        inset 0 1px 0 rgba(255, 255, 255, .08), 0 6px 16px rgba(0, 0, 0, .18);
+  --btn-bevel-hover:  inset 0 1px 0 rgba(255, 255, 255, .12), 0 10px 22px rgba(0, 0, 0, .26);
+  --btn-glow:         0 6px 16px rgba(0, 0, 0, .18);
+  --btn-glow-hover:   0 10px 22px rgba(0, 0, 0, .26);
+  --btn-circle:       32px;
+  --btn-circle-bg:    linear-gradient(145deg, #ffffff 0%, #e4e6ea 100%);
+  --btn-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17L17 7M8 7h9v9'/%3E%3C/svg%3E");
+  /* No pattern inside buttons (option D is plain). */
+  --btn-grid:       linear-gradient(transparent, transparent) padding-box;
+  --btn-grid-hover: linear-gradient(transparent, transparent) padding-box;
+
+  /* Typography scale — desktop values; resized in the responsive blocks */
+  --t-h1:   clamp(60px, 4.52vw, 65px);
+  --t-h2:   30px;
+  --t-h3:   23px;
+  --t-h4:   20px;
+  --t-lead: 18px;
+  --t-body: 16px;
+  --t-sm:   15px;
+  --t-xs:   13px;
+  --t-nav:  16px;
+  --t-btn:  15px;
+  --t-eye:  22px;
+  --t-ann:  14px;
+  --t-stat: clamp(52px, 10vw, 80px);
+
+  /* Line heights (reference: 70/65, 35/30, 28/23, 24/16, 25/18) */
+  --lh-h1:   1.08;
+  --lh-h2:   1.17;
+  --lh-h3:   1.22;
+  --lh-h4:   1.4;
+  --lh-lead: 1.39;
+  --lh-body: 1.5;
+  --lh-head: 1.08;
+  --lh-sub:  1.17;
+
+  /* Letter spacing — Poppins on the reference uses 0 */
+  --ls-head: 0;
+  --ls-eye:  0;
+
+  /* Spacing scale */
+  --sp-xs:  8px;
+  --sp-sm: 16px;
+  --sp-md: 24px;
+  --sp-lg: 40px;
+  --sp-xl: 64px;
+  --sp-2xl:100px;
+
+  /* Radius */
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-pill: 40px;
+}
+
+/* ─────────────────────────────────────────
+   2. RESET & BASE
+───────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+html   { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font-body);
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
+  color: var(--ink);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+a      { color: inherit; text-decoration: none; }
+img    { display: block; max-width: 100%; }
+button, input, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+
+/* ─────────────────────────────────────────
+   3. TYPOGRAPHY UTILITIES
+   Single source of truth for every element
+───────────────────────────────────────── */
+
+/* Headings — one scale for every page */
+h1, h2, h3, h4, h5, h6,
+.type-h1, .type-h2, .type-h3, .type-h4 {
+  font-family: var(--font-head);
+  letter-spacing: var(--ls-head);
+  color: var(--ink);
+  margin: 0;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+h1, .type-h1 { font-size: var(--t-h1); font-weight: 700; line-height: var(--lh-h1); }
+h2, .type-h2 { font-size: var(--t-h2); font-weight: 700; line-height: var(--lh-h2); }
+h3, .type-h3 { font-size: var(--t-h3); font-weight: 700; line-height: var(--lh-h3); }
+h4, .type-h4,
+h5, h6       { font-size: var(--t-h4); font-weight: 600; line-height: var(--lh-h4); }
+
+/* Body, lead, and captions */
+.type-lead { font-size: var(--t-lead); line-height: var(--lh-lead); font-weight: 400; }
+.type-body { font-size: var(--t-body); line-height: var(--lh-body); font-weight: 400; }
+.type-small,
+.type-caption {
+  font-family: var(--font-body);
+  font-size: var(--t-xs);
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+/* Eyebrow — italic kicker, same role as “#1 Shopify Theme Provider” */
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: var(--t-eye);
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1.36;
+  letter-spacing: var(--ls-eye);
+  text-transform: none;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+/* Section heading block — used by <SectionHeading> */
+.section-heading          { max-width: 760px; }
+.section-heading .sh-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding: 8px 18px;
+  border-radius: var(--r-pill);
+  background: linear-gradient(135deg, #5c5c5c, #000000, #5c5c5c);
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: var(--t-sm);
+  font-weight: 500;
+  line-height: 1.4;
+}
+.section-heading .sh-pill svg { flex: 0 0 auto; color: #fff; }
+.section-heading h1,
+.section-heading h2       {
+  margin: 0 0 12px;
+  font-size: clamp(28px, 3.4vw, 44px);
+  line-height: 1.15;
+  letter-spacing: -.01em;
+}
+.section-heading p {
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
+  color: var(--muted);
+  max-width: 620px;
+  margin: 0;
+}
+
+/* Alignment modifiers */
+.align-center               { text-align: center; margin-inline: auto; }
+.align-center p             { margin-inline: auto; }
+.align-center .section-heading { margin-inline: auto; }
+
+/* ─────────────────────────────────────────
+   4. LAYOUT
+───────────────────────────────────────── */
+.container {
+  width: min(1240px, calc(100% - 56px));
+  margin-inline: auto;
+}
+
+/* Generic section padding */
+.section     { padding: var(--sp-2xl) 0; }
+.section-sm  { padding: 70px 0; }
+
+/* Section top-line: heading left + link right */
+.section-topline {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--sp-md);
+  margin-bottom: var(--sp-lg);
+}
+
+/* ─────────────────────────────────────────
+   5. BUTTONS
+───────────────────────────────────────── */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 26px;
+  border-radius: var(--r-pill);
+  font-family: var(--font-body);
+  font-size: var(--t-btn);
+  font-weight: 600;
+  line-height: 1.34;
+  letter-spacing: 0;
+  border: 0;
+  cursor: pointer;
+  transition: opacity .18s, transform .15s;
+  white-space: nowrap;
+}
+.button:hover           { opacity: .86; transform: translateY(-1px); }
+.button-dark            { background: var(--ink); color: #fff; }
+.button-primary         { background: var(--primary-fill); color: #fff; }
+.button-primary:hover   { background: var(--primary-fill-hover); opacity: 1; }
+.button-outline         { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); }
+
+.text-link {
+  font-size: var(--t-sm);
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--ink);
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 3px;
+  transition: opacity .18s;
+}
+.text-link:hover { opacity: .6; }
+
+/* ─────────────────────────────────────────
+   6. ANNOUNCEMENT BAR
+───────────────────────────────────────── */
+.announcement-bar {
+  position: relative;
+  z-index: 110;
+  color: #fff;
+  text-align: center;
+}
+.announcement-bar__clip {
+  display: grid;
+  grid-template-rows: 1fr;
+  transition: grid-template-rows .3s ease;
+}
+.announcement-bar.is-collapsed .announcement-bar__clip {
+  grid-template-rows: 0fr;
+}
+.announcement-bar__content {
+  min-height: 0;
+  overflow: hidden;
+}
+.announcement-bar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 6px 56px;
+  background: #191a20;
+}
+.announcement-bar p {
+  margin: 0;
+  font-size: var(--t-ann);
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+.announcement-toggle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 44px;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  line-height: 1;
+}
+.announcement-toggle::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 100%;
+  min-height: 44px;
+}
+.announcement-toggle:hover {
+  background: rgba(255, 255, 255, .14);
+}
+.announcement-toggle:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -4px;
+}
+.announcement-bar.is-collapsed .announcement-toggle {
+  height: 44px;
+  background: #000e26;
+  border-bottom-left-radius: 8px;
+}
+.announcement-bar.is-collapsed .announcement-toggle:hover {
+  background: #03183d;
+}
+/* Below this width the header's menu sits in the top-right corner.
+   Keep a one-control-tall row so the chevron does not cover it. */
+@media (prefers-reduced-motion: reduce) {
+  .announcement-bar__clip {
+    transition: none;
+  }
+}
+.ann-btn {
+  display: inline-block;
+  padding: 2px 16px;
+  border: 1.5px solid rgba(255,255,255,.85);
+  border-radius: var(--r-pill);
+  font-size: var(--t-ann);
+  font-weight: 500;
+  letter-spacing: 0;
+  color: #fff;
+  background: transparent;
+  cursor: pointer;
+  line-height: 1.6;
+  transition: background .2s, color .2s;
+  white-space: nowrap;
+}
+.ann-btn:hover { background: #fff; color: #0559b8; }
+
+/* ─────────────────────────────────────────
+   7. HEADER & NAVIGATION
+───────────────────────────────────────── */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255,255,255,.97);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--line);
+}
+.header-inner {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo / brand */
+.brand, .footer-brand {
+  font-family: var(--font-head);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: var(--ink);
+  line-height: 1;
+}
+.brand span, .footer-brand span { color: var(--green); }
+.brand { display: inline-flex; align-items: center; }
+.brand img { display: block; width: 210px; height: auto; }
+@media (max-width: 680px) { .brand img { width: 160px; } }
+
+/* Nav */
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.nav-item { position: relative; }
+.nav-item > a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--t-nav);
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--ink-soft);
+  letter-spacing: 0;
+  transition: color .15s;
+  cursor: pointer;
+}
+.nav-item > a:hover{ color: var(--primary) }
+
+/* Dropdown */
+.nav-dropdown {
+  display: none;
+  position: absolute;
+  top: calc(100% + 10px);
+  left: -16px;
+  padding: 16px;
+  min-width: 180px;
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: 0 12px 36px rgba(0,0,0,.08);
+  border-radius: var(--r-md);
+}
+.nav-item:hover .nav-dropdown { display: grid; gap: 12px; }
+.nav-dropdown a {
+  font-size: var(--t-sm);
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+.nav-dropdown a:hover { color: var(--ink); }
+
+/* Header CTA button */
+.header-cta {
+  background: var(--btn-grid), var(--btn-fill), var(--btn-border) border-box;
+  box-shadow: var(--btn-bevel);
+  border: 2px solid transparent;
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: var(--r-pill);
+  font-size: var(--t-btn);
+  font-weight: 600;
+  line-height: 1.34;
+  letter-spacing: 0;
+  transition: background .18s;
+}
+.header-cta:hover { background: var(--btn-grid-hover), var(--btn-fill-hover), var(--btn-border-hover) border-box; box-shadow: var(--btn-bevel-hover); }
+.header-cta span  { margin-left: 8px; }
+
+.menu-toggle { display: none; }
+
+/* 8. HERO SECTION — styles live in src/sections/Hero.css */
+
+/* 9. LOGO SLIDER — styles live in src/sections/LogoSlider.css */
+
+/* ─────────────────────────────────────────
+   10. GROWTH & STATISTICS  (all: gs-*)
+───────────────────────────────────────── */
+.gs-section {
+  background: #fff;
+  padding: 88px 0 80px;
+  border-bottom: 1px solid var(--line);
+}
+.gs-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 52px;
+}
+.gs-heading-block {
+  text-align: center;
+  max-width: 760px;
+}
+.gs-heading {
+  margin: 0 0 16px;
+}
+.gs-desc {
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
+  font-weight: 400;
+  color: var(--muted);
+  margin: 0;
+}
+.gs-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 680px;
+}
+.gs-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  padding: 0 52px;
+  flex: 1;
+}
+.gs-stat--partner { align-items: center; justify-content: center; }
+.gs-divider { width: 1px; height: 60px; background: var(--line); flex-shrink: 0; }
+.gs-number {
+  font-family: var(--font-head);
+  font-size: var(--t-stat);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+.gs-label {
+  font-size: var(--t-body);
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--ink-soft);
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+.gs-partner-badge { display: flex; align-items: center; gap: 12px; }
+.gs-badge-icon {
+  width: 46px; height: 46px;
+  background: var(--ink);
+  border-radius: 7px;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.gs-shopify-icon { width: 30px; height: 30px; }
+.gs-badge-text { display: flex; flex-direction: column; gap: 1px; }
+.gs-badge-text span {
+  font-family: var(--font-head);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  color: var(--ink);
+  line-height: 1.35;
+}
+
+/* ─────────────────────────────────────────
+   11. THEME SHOWCASE / GRID
+───────────────────────────────────────── */
+.theme-section  { background: var(--surface); }
+.theme-grid     { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+.theme-card     { min-width: 0; }
+.theme-preview {
+  height: 320px;
+  border-radius: var(--r-md);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e7e9e1;
+  padding: 24px;
+}
+.theme-preview > span {
+  position: absolute;
+  top: 14px; left: 14px;
+  background: #fff;
+  padding: 5px 12px;
+  border-radius: var(--r-pill);
+  font-size: var(--t-xs);
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.4;
+  color: var(--ink);
+}
+.preview-window {
+  width: 82%; height: 83%;
+  background: #faf9f4;
+  box-shadow: 0 10px 32px rgba(0,0,0,.08);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  border-radius: 3px;
+}
+.preview-window small {
+  font-size: 8px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.preview-window b {
+  font-family: var(--font-head);
+  font-size: clamp(18px, 2.5vw, 30px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -.03em;
+  color: var(--ink);
+}
+.preview-window i {
+  font-style: normal;
+  font-size: 7.5px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.preview-2 { background: #e8dfd8; }
+.preview-2 .preview-window { background: #f3e9df; }
+.preview-3 { background: #dce5e0; }
+.preview-3 .preview-window { background: #f4f6f1; }
+
+.theme-card-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 2px 4px;
+}
+.theme-card-info h3 {
+  margin: 0 0 4px;
+}
+.theme-card-info p {
+  margin: 0;
+  font-size: var(--t-sm);
+  line-height: 1.5;
+  color: var(--muted);
+  letter-spacing: 0;
+}
+
+/* ─────────────────────────────────────────
+   12. SERVICES
+───────────────────────────────────────── */
+.services-section  { background: var(--surface-2); }
+.services-layout   {
+  display: grid;
+  grid-template-columns: .95fr 1.05fr;
+  gap: 80px;
+  align-items: start;
+}
+.services-layout h2 {
+  margin: 8px 0 0;
+}
+.service-list { border-top: 1px solid #d4d4ce; margin-top: 10px; }
+.service-row {
+  display: grid;
+  grid-template-columns: 36px 1fr 20px;
+  align-items: center;
+  gap: 14px;
+  padding: 22px 0;
+  border-bottom: 1px solid #d4d4ce;
+  transition: opacity .2s;
+}
+.service-row:hover { opacity: .7; }
+.service-row span  {
+  font-size: var(--t-xs);
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--subtle);
+}
+.service-row h3 {
+  margin: 0;
+}
+
+/* ═══ Services black & white refresh (2026-12-18). To revert: delete from here to the matching "end" line. ═══ */
+.services-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(160deg, #f6f7f8 0%, #eef0f2 55%, #e6e8eb 100%);
+}
+/* pixel dot grid, strongest behind the heading */
+.services-section::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: radial-gradient(circle at 1px 1px, rgba(0, 0, 0, .09) 1px, transparent 0) 0 0 / 18px 18px;
+  -webkit-mask-image: radial-gradient(ellipse 45% 75% at 22% 40%, #000 0%, transparent 75%);
+  mask-image: radial-gradient(ellipse 45% 75% at 22% 40%, #000 0%, transparent 75%);
+  pointer-events: none;
+}
+.service-list { list-style: none; padding: 0; border-top-color: #d3d6db; }
+/* straight dividers live on the list item, so the row's rounded hover never bends them */
+.service-list > li { border-bottom: 1px solid #d3d6db; padding: 4px 0; }
+.service-row {
+  position: relative;
+  isolation: isolate;
+  grid-template-columns: 44px 1fr 36px;
+  padding: 14px 14px;
+  border-bottom: 0;
+  border-radius: 14px;
+  color: var(--ink);
+  text-decoration: none;
+  transition: color .3s ease;
+}
+.service-row:focus-visible { outline: 2px solid #0b0b0d; outline-offset: 2px; }
+/* black gradient that sweeps in from the left on hover */
+.service-row::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  background:
+    radial-gradient(90% 160% at 0% 0%, rgba(255, 255, 255, .12), transparent 60%),
+    linear-gradient(120deg, #3b3d44 0%, #1c1d22 40%, #0b0b0d 70%, #000000 100%);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .1);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform .45s cubic-bezier(.22, .8, .24, 1);
+}
+.service-row:hover,
+.service-row:focus-visible { opacity: 1; color: #ffffff; }
+.service-row:hover::before,
+.service-row:focus-visible::before { transform: scaleX(1); }
+.service-row h3 { transition: color .3s ease, transform .35s ease; }
+.service-row:hover h3,
+.service-row:focus-visible h3 { color: #ffffff; transform: translateX(4px); }
+
+/* number: small pixel-style tile */
+.service-row span {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background:
+    linear-gradient(180deg, #ffffff, #eceef1) padding-box,
+    linear-gradient(160deg, #d3d6db, #f3f4f6 50%, #c4c8ce) border-box;
+  color: #1c1d22;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .06);
+  transition: background .3s ease, color .3s ease;
+}
+.service-row:hover span,
+.service-row:focus-visible span {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, .06)) padding-box,
+    linear-gradient(160deg, rgba(255, 255, 255, .4), rgba(255, 255, 255, .1)) border-box;
+  color: #ffffff;
+}
+
+/* arrow inside a circle that turns on hover */
+.service-row > svg {
+  box-sizing: border-box;
+  width: 36px;
+  height: 36px;
+  padding: 9px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #ffffff, #e4e6ea);
+  color: #0b0b0d;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .1), inset 0 1px 0 #ffffff;
+  transition: transform .4s cubic-bezier(.22, .8, .24, 1);
+}
+.service-row:hover > svg,
+.service-row:focus-visible > svg { transform: rotate(45deg); }
+@media (prefers-reduced-motion: reduce) {
+  .service-row::before, .service-row h3, .service-row > svg { transition: none; }
+}
+/* ═══ end Services black & white refresh ═══ */
+
+/* ─────────────────────────────────────────
+   14. TESTIMONIALS
+───────────────────────────────────────── */
+.testimonials-section  { background: var(--surface); }
+.testimonial-grid      {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+  margin-top: var(--sp-lg);
+}
+.testimonial-card {
+  margin: 0;
+  padding: 30px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+}
+.stars {
+  letter-spacing: 2px;
+  color: var(--green);
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+.testimonial-card > p {
+  font-family: var(--font-body);
+  font-size: var(--t-lead);
+  font-weight: 400;
+  line-height: var(--lh-lead);
+  letter-spacing: 0;
+  color: var(--ink);
+  margin: 0;
+}
+.testimonial-card footer {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-top: 24px;
+}
+.testimonial-card footer strong {
+  font-size: var(--t-sm);
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+.testimonial-card footer span {
+  font-size: var(--t-xs);
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* ─────────────────────────────────────────
+   16. FOOTER
+───────────────────────────────────────── */
+.site-footer {
+  background: #0f0f0f;
+  color: #fff;
+  padding: 68px 0 22px;
+}
+.site-footer .footer-brand { color: #fff; }
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.2fr;
+  gap: 36px;
+  padding-bottom: 56px;
+}
+.footer-about p {
+  max-width: 300px;
+  color: #b7b7c2;
+  font-size: var(--t-sm);
+  line-height: var(--lh-body);
+  margin: 14px 0 0;
+}
+.footer-grid h4 {
+  font-size: var(--t-body);
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.4;
+  color: #fff;
+  margin: 0;
+}
+.footer-grid > div:not(:first-child) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+.footer-grid > div > a:not(.footer-brand) {
+  font-size: var(--t-sm);
+  font-weight: 400;
+  line-height: 1.5;
+  color: #c5c5d0;
+  transition: color .15s;
+}
+.footer-grid > div > a:hover { color: #fff; }
+.footer-grid p {
+  font-size: var(--t-sm);
+  color: #b7b7c2;
+  line-height: var(--lh-body);
+  margin: 0;
+  max-width: 240px;
+}
+.footer-bottom {
+  border-top: 1px solid #222;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--t-xs);
+  line-height: 1.5;
+  color: #8d8d98;
+}
+
+/* ─────────────────────────────────────────
+   17. INNER PAGES
+───────────────────────────────────────── */
+.page-banner { padding: 96px 0 76px; background: var(--surface); }
+.page-banner h1 {
+  margin: 16px 0 0;
+  max-width: 16em;
+}
+.page-banner p {
+  font-size: var(--t-lead);
+  color: var(--muted);
+  line-height: var(--lh-lead);
+  max-width: 36em;
+  margin: 16px 0 0;
+}
+
+.narrow-copy        { max-width: 740px; }
+.narrow-copy h2     { margin: 0 0 16px; }
+.narrow-copy p      { color: var(--muted); font-size: var(--t-body); line-height: var(--lh-body); }
+
+.detail-panel       { display: grid; grid-template-columns: 1.1fr .9fr; gap: 64px; align-items: center; }
+.detail-panel h2    { margin: 8px 0 16px; }
+.detail-panel .theme-preview { height: 440px; }
+.detail-panel p     { color: var(--muted); font-size: var(--t-body); line-height: var(--lh-body); margin-bottom: 24px; }
+
+.contact-layout     { display: grid; grid-template-columns: .8fr 1.2fr; gap: 80px; }
+.contact-layout h2  { margin: 8px 0 16px; }
+.contact-layout a   { font-weight: 600; }
+.contact-layout p   { color: var(--muted); font-size: var(--t-body); line-height: var(--lh-body); }
+.contact-form       { display: grid; gap: 18px; }
+.contact-form label { display: grid; gap: 7px; font-size: var(--t-sm); font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--ink-soft); }
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-sm);
+  font-size: var(--t-body);
+  line-height: 1.5;
+  outline: none;
+  resize: vertical;
+  transition: border-color .15s;
+}
+.contact-form input:focus,
+.contact-form textarea:focus { border-color: #999; }
+.contact-form .button { justify-self: start; }
+
+.form-success, .empty-state { padding: 32px; background: var(--surface); border-radius: var(--r-md); line-height: var(--lh-body); font-size: var(--t-body); }
+.empty-state h2 { margin-bottom: 12px; }
+.empty-state  { max-width: 680px; }
+.not-found    { padding: 120px 32px; text-align: center; }
+.not-found h1 { margin: 12px 0 28px; }
+
+/* ─────────────────────────────────────────
+   18. RESPONSIVE TYPE — TABLET  (≤ 960px)
+   Matches the reference H1 step (45px / 50px).
+───────────────────────────────────────── */
+@media (max-width: 960px) {
+  :root {
+    --t-h1: 45px;
+    --lh-h1: 1.11;
+    --t-stat: clamp(48px, 9vw, 72px);
+  }
+}
+
+/* ─────────────────────────────────────────
+   19. RESPONSIVE — TABLET LAYOUT  (≤ 1024px)
+───────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .services-layout   { gap: 48px; }
+}
+
+/* ─────────────────────────────────────────
+   20. RESPONSIVE — SMALL TABLET  (≤ 900px)
+───────────────────────────────────────── */
+@media (max-width: 900px) {
+  .container         { width: min(100% - 40px, 1240px); }
+  .main-nav          { gap: 20px; }
+  .footer-grid       { grid-template-columns: 1.4fr 1fr 1fr; }
+  .footer-grid > div:last-child { grid-column: 2 / 4; }
+  .theme-preview     { height: 260px; }
+  .detail-panel      { gap: 32px; }
+  .gs-stat           { padding: 0 32px; }
+}
+
+/* ─────────────────────────────────────────
+   21. RESPONSIVE — MOBILE  (≤ 680px)
+   Reference mobile: H1 30px, H2 25px, H3 20px.
+   Body stays at 15px so copy remains readable.
+───────────────────────────────────────── */
+@media (max-width: 680px) {
+  :root {
+    --t-h1: 30px;
+    --t-h2: 25px;
+    --t-h3: 20px;
+    --t-h4: 18px;
+    --t-lead: 16px;
+    --t-body: 15px;
+    --t-sm: 14px;
+    --t-eye: 18px;
+    --t-ann: 12px;
+    --t-stat: 48px;
+    --lh-h1: 1.17;
+    --lh-h2: 1.2;
+    --lh-h3: 1.25;
+    --sp-2xl: 68px;
+  }
+  .container         { width: calc(100% - 32px); }
+  .header-inner      { height: 60px; }
+  .header-cta        { display: none; }
+  .menu-toggle {
+    display: block;
+    border: 0;
+    background: none;
+    padding: 8px;
+    cursor: pointer;
+    color: var(--ink);
+  }
+  .nav-dropdown      { display: none !important; }
+
+
+
+  /* Growth stats */
+  .gs-section        { padding: 52px 0 44px; }
+  .gs-stats          { flex-direction: column; align-items: flex-start; gap: 28px; max-width: 100%; }
+  .gs-stat           { padding: 0; flex: none; align-items: flex-start; }
+  .gs-stat--partner  { align-items: flex-start; }
+  .gs-label          { white-space: normal; }
+  .gs-divider        { display: none; }
+
+  /* Sections */
+  .section           { padding: 64px 0; }
+  .section-topline   { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .theme-grid        { grid-template-columns: 1fr; }
+  .theme-preview     { height: 300px; }
+  .services-layout,
+  .detail-panel,
+  .contact-layout    { grid-template-columns: 1fr; gap: 32px; }
+  .testimonial-grid  { grid-template-columns: 1fr; }
+  .footer-grid       { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .footer-about      { grid-column: 1 / 3; }
+  .footer-grid > div:last-child { grid-column: auto; }
+  .footer-bottom     { flex-direction: column; gap: 10px; text-align: center; }
+  .page-banner       { padding: 68px 0 52px; }
+  .detail-panel .theme-preview { height: 300px; }
+  .not-found         { padding: 90px 24px; }
+}
+
+/* ─────────────────────────────────────────
+   21. ACCESSIBILITY
+───────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+}
+
+/* ─────────────────────────────────────────
+   22. STORE SETUP & DESIGN  (.ssd-* / .iis-*)
+   Infinite preview marquee. Spacing uses margin,
+   not gap, so four identical copies divide the
+   track into exact quarters (see -25% keyframe).
+───────────────────────────────────────── */
+.ssd-section {
+  --iis-gap: 20px;
+  /* about five cards across the viewport */
+  --ssd-card-w: clamp(240px, calc((100vw - 4 * var(--iis-gap)) / 5.2), 400px);
+  position: relative;
+  isolation: isolate;
+  background: #fff;
+  overflow: hidden;
+  max-width: 100%;
+  padding: 76px 0 52px;
+}
+.ssd-glow {
+  position: absolute;
+  z-index: 0;
+  left: 50%;
+  top: 6px;
+  width: min(640px, 88vw);
+  height: 250px;
+  transform: translateX(-50%);
+  background: radial-gradient(ellipse at center,
+    rgba(236, 224, 168, 0.42) 0%,
+    rgba(236, 224, 168, 0.16) 46%,
+    rgba(255, 255, 255, 0) 72%);
+  pointer-events: none;
+}
+.ssd-copy {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.ssd-section .section-heading {
+  max-width: 860px;
+}
+.ssd-section .section-heading h2 {
+  text-wrap: wrap;
+  margin-bottom: 14px;
+}
+.ssd-section .section-heading p {
+  max-width: 980px;
+  line-height: 1.65;
+}
+.ssd-section .button.ssd-cta {
+  margin-top: 28px;
+}
+.ssd-section .button.ssd-cta:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.ssd-slider {
+  position: relative;
+  z-index: 1;
+  margin-top: 52px;
+}
+
+.iis {
+  overflow: hidden;
+  width: 100%;
+  max-width: 100%;
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.iis.is-dragging { cursor: grabbing; }
+.iis.is-dragging .iis-link { pointer-events: none; }
+.iis-track {
+  display: flex;
+  align-items: flex-start;
+  width: max-content;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  will-change: transform;
+}
+.ssd-section .iis-track {
+  margin-left: calc(var(--ssd-card-w) * -0.42);
+  margin-bottom: 10px;
+}
+.iis-item {
+  flex: 0 0 auto;
+  margin: 0 var(--iis-gap, 20px) 0 0;
+}
+.ssd-card {
+  width: var(--ssd-card-w, 240px);
+  aspect-ratio: 2000 / 2496; /* full theme homepage screenshot */
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow:
+    0 10px 28px rgba(24, 32, 48, 0.08),
+    0 1px 2px rgba(24, 32, 48, 0.05);
+}
+.ssd-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Clickable cards: each screenshot opens its theme preset page */
+.iis-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.ssd-card { transition: transform .25s ease, box-shadow .25s ease; }
+.ssd-card:has(.iis-link:hover),
+.ssd-card:has(.iis-link:focus-visible) {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(24, 32, 48, 0.14), 0 1px 2px rgba(24, 32, 48, 0.05);
+}
+.iis-link:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: -3px;
+  border-radius: inherit;
+}
+@media (max-width: 900px) {
+  .ssd-break { display: none; }
+}
+
+@media (max-width: 1024px) {
+  .ssd-section {
+    --iis-gap: 16px;
+    --ssd-card-w: clamp(220px, calc((100vw - 3 * var(--iis-gap)) / 3.4), 320px);
+    padding: 60px 0 40px;
+  }
+  .ssd-slider { margin-top: 40px; }
+  .ssd-card { border-radius: 10px; }
+}
+
+@media (max-width: 680px) {
+  .ssd-section {
+    --iis-gap: 12px;
+    --ssd-card-w: calc((100vw - 2 * var(--iis-gap)) / 2.2); /* two rows, see StoreSetup.jsx */
+    padding: 48px 0 28px;
+  }
+  .ssd-glow { height: 180px; top: 0; }
+  .ssd-section .section-heading p { line-height: 1.6; }
+  .ssd-section .button.ssd-cta {
+    margin-top: 22px;
+    padding: 10px 22px;
+    font-size: 14px;
+  }
+  .ssd-slider { margin-top: 28px; }
+  .ssd-slider + .ssd-slider { margin-top: 2px; } /* the track adds 10px */
+  .ssd-card { border-radius: 8px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ssd-section .iis-track {
+    margin-left: 0;
+  }
+}
+
+/* ═══ Store Setup black & white refresh (2026-12-18). To revert: delete from here to the matching "end" line. ═══ */
+.ssd-section {
+  background: linear-gradient(180deg, #ffffff 0%, #ffffff 40%, #f3f4f6 100%);
+}
+/* pixel dot grid behind the copy, fading out toward the edges */
+.ssd-section::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 0 0 auto;
+  height: 520px;
+  background: radial-gradient(circle at 1px 1px, rgba(0, 0, 0, .09) 1px, transparent 0) 0 0 / 18px 18px;
+  -webkit-mask-image: radial-gradient(ellipse 55% 70% at 50% 35%, #000 0%, transparent 75%);
+  mask-image: radial-gradient(ellipse 55% 70% at 50% 35%, #000 0%, transparent 75%);
+  pointer-events: none;
+}
+/* neutral glow instead of the yellow one */
+.ssd-glow {
+  background: radial-gradient(ellipse at center,
+    rgba(0, 0, 0, .05) 0%,
+    rgba(0, 0, 0, .02) 46%,
+    rgba(255, 255, 255, 0) 72%);
+}
+/* "premium": black-to-grey gradient text with a pixel underline */
+.ssd-section .msn-hl {
+  display: inline-block;
+  text-decoration: none;
+  background: linear-gradient(90deg, #000000 0%, #3b3d44 45%, #8a8f98 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.ssd-section .msn-hl::after {
+  content: "";
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  bottom: 2px;
+  height: 4px;
+  background: repeating-linear-gradient(90deg, #111214 0 4px, transparent 4px 7px);
+  -webkit-mask-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .35) 100%);
+  mask-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .35) 100%);
+}
+/* soft fade on both edges of the marquee */
+.ssd-slider {
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
+}
+/* cards: thin neutral frame, minor shadow */
+.ssd-card {
+  border: 1px solid rgba(0, 0, 0, .08);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .05);
+}
+.ssd-card:has(.iis-link:hover),
+.ssd-card:has(.iis-link:focus-visible) {
+  border-color: rgba(0, 0, 0, .3);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, .08);
+}
+/* ═══ end Store Setup black & white refresh ═══ */
+
+/* ─────────────────────────────────────────
+   SHINING "NEW" BADGE (shared)
+   Red gradient pill, a light streak that keeps sweeping across it,
+   a pulsing glow and a twinkling sparkle icon.
+───────────────────────────────────────── */
+.new-badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  overflow: hidden;
+  padding: 5px 12px 5px 10px;
+  border-radius: var(--r-pill);
+  background: var(--banner-grad);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: .1em;
+  text-transform: uppercase;  
+  animation: new-badge-glow 2.4s ease-out infinite;
+}
+
+.new-badge svg {
+  flex: 0 0 auto;
+  animation: new-badge-twinkle 2.4s ease-in-out infinite;
+}
+
+.new-badge::after {
+  content: '';
+  position: absolute;
+  top: -20%;
+  bottom: -20%;
+  left: 0;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .75), transparent);
+  transform: translateX(-160%) skewX(-20deg);
+  animation: new-badge-shine 2.4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes new-badge-shine {
+  0% { transform: translateX(-160%) skewX(-20deg); }
+  55%, 100% { transform: translateX(320%) skewX(-20deg); }
+}
+
+@keyframes new-badge-glow {
+  0% { box-shadow: 0 0 0 0 rgba(5, 89, 184, .45), 0 6px 16px rgba(5, 89, 184, .35); }
+  70%, 100% { box-shadow: 0 0 0 9px rgba(5, 89, 184, 0), 0 6px 16px rgba(5, 89, 184, .35); }
+}
+
+@keyframes new-badge-twinkle {
+  0%, 100% { transform: scale(1) rotate(0); opacity: 1; }
+  50% { transform: scale(1.25) rotate(15deg); opacity: .85; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .new-badge, .new-badge svg, .new-badge::after { animation: none; }
+}
+
+/* Text for screen readers only (e.g. "opens in a new tab") */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.page-loading { min-height: 70vh; }
+
+/* ── Buttons: dark navy bg + gradient border (all buttons) ──
+   Prefixed with `html` so these beat the lazy-loaded page CSS (same specificity, injected later). */
+html .button-primary,
+html .button-dark,
+html .button-outline,
+html .hero-btn-primary,
+html .hero-btn-ghost,
+html .afp-btn,
+html .afp-btn-light,
+html .afp-btn-ghost,
+html .bmp-btn,
+html .bmp-btn.is-light,
+html .bmp-calc-result .bmp-btn.is-light,
+html .cst-btn,
+html .cst-btn-light,
+html .cst-btn-ghost,
+html .fph-btn,
+html .tsd-btn,
+html .tsd-btn.is-light,
+html .ssw-btn,
+html .scs-btn,
+html .scs-btn-light,
+html .scs-btn-ghost,
+html .cpg-btn,
+html .tsc-btn-solid,
+html .tsc-btn-ghost,
+html .tfa-all,
+html .nws-btn,
+html .ann-btn {
+  color: #ffffff;
+  border: 1px solid transparent;
+  border-radius: var(--r-pill);
+  background:
+    var(--btn-grid),
+    var(--btn-fill),
+    var(--btn-border) border-box;
+  /* box-shadow: var(--btn-glow); */
+  box-shadow: var(--btn-bevel);
+  opacity: 1;
+  transition: background .25s ease, box-shadow .25s ease, transform .2s ease;
+}
+html .button-primary:hover,
+html .button-dark:hover,
+html .button-outline:hover,
+html .hero-btn-primary:hover,
+html .hero-btn-ghost:hover,
+html .afp-btn:hover,
+html .afp-btn-light:hover,
+html .afp-btn-ghost:hover,
+html .bmp-btn:hover,
+html .bmp-btn.is-light:hover,
+html .bmp-calc-result .bmp-btn.is-light:hover,
+html .cst-btn:hover,
+html .cst-btn-light:hover,
+html .cst-btn-ghost:hover,
+html .fph-btn:hover,
+html .tsd-btn:hover,
+html .tsd-btn.is-light:hover,
+html .ssw-btn:hover,
+html .scs-btn:hover,
+html .scs-btn-light:hover,
+html .scs-btn-ghost:hover,
+html .cpg-btn:hover,
+html .tsc-btn-solid:hover,
+html .tsc-btn-ghost:hover,
+html .tfa-all:hover,
+html .nws-btn:hover,
+html .ann-btn:hover {
+  color: #ffffff;
+  background:
+    var(--btn-grid-hover),
+    var(--btn-fill-hover),
+    var(--btn-border-hover) border-box;
+  box-shadow: var(--btn-bevel-hover);
+  opacity: 1;
+  transform: translateY(-1px);
+}
+html .ann-btn { box-shadow: none; }
+
+/* ── Option D: arrow circle on the right ──
+   An arrow icon already at the end of a button becomes the white circle;
+   buttons without one get the circle from ::after. */
+html .button-primary,
+html .button-dark,
+html .button-outline,
+html .hero-btn-primary,
+html .hero-btn-ghost,
+html .afp-btn,
+html .afp-btn-light,
+html .afp-btn-ghost,
+html .bmp-btn,
+html .bmp-btn.is-light,
+html .bmp-calc-result .bmp-btn.is-light,
+html .cst-btn,
+html .cst-btn-light,
+html .cst-btn-ghost,
+html .fph-btn,
+html .tsd-btn,
+html .tsd-btn.is-light,
+html .ssw-btn,
+html .scs-btn,
+html .scs-btn-light,
+html .scs-btn-ghost,
+html .cpg-btn,
+html .tsc-btn-solid,
+html .tsc-btn-ghost,
+html .tfa-all,
+html .nws-btn,
+html .header-cta {
+  display: inline-flex;
+  justify-content: center;
+  gap: 12px;
+  padding-right: 6px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  min-height: 46px;
+  align-items: center;
+}
+html .button-primary > svg:last-child,
+html .button-dark > svg:last-child,
+html .button-outline > svg:last-child,
+html .hero-btn-primary > svg:last-child,
+html .hero-btn-ghost > svg:last-child,
+html .afp-btn > svg:last-child,
+html .afp-btn-light > svg:last-child,
+html .afp-btn-ghost > svg:last-child,
+html .bmp-btn > svg:last-child,
+html .bmp-btn.is-light > svg:last-child,
+html .bmp-calc-result .bmp-btn.is-light > svg:last-child,
+html .cst-btn > svg:last-child,
+html .cst-btn-light > svg:last-child,
+html .cst-btn-ghost > svg:last-child,
+html .fph-btn > svg:last-child,
+html .tsd-btn > svg:last-child,
+html .tsd-btn.is-light > svg:last-child,
+html .ssw-btn > svg:last-child,
+html .scs-btn > svg:last-child,
+html .scs-btn-light > svg:last-child,
+html .scs-btn-ghost > svg:last-child,
+html .cpg-btn > svg:last-child,
+html .tsc-btn-solid > svg:last-child,
+html .tsc-btn-ghost > svg:last-child,
+html .tfa-all > svg:last-child,
+html .nws-btn > svg:last-child,
+html .header-cta > svg:last-child {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  width: var(--btn-circle);
+  height: var(--btn-circle);
+  padding: 8px;
+  border-radius: 50%;
+  background: var(--btn-circle-bg);
+  color: #0b0b0d;
+  stroke: currentColor;
+  transition: transform .25s ease;
+}
+html .button-primary:not(:has(> svg:last-child))::after,
+html .button-dark:not(:has(> svg:last-child))::after,
+html .button-outline:not(:has(> svg:last-child))::after,
+html .hero-btn-primary:not(:has(> svg:last-child))::after,
+html .hero-btn-ghost:not(:has(> svg:last-child))::after,
+html .afp-btn:not(:has(> svg:last-child))::after,
+html .afp-btn-light:not(:has(> svg:last-child))::after,
+html .afp-btn-ghost:not(:has(> svg:last-child))::after,
+html .bmp-btn:not(:has(> svg:last-child))::after,
+html .bmp-btn.is-light:not(:has(> svg:last-child))::after,
+html .bmp-calc-result .bmp-btn.is-light:not(:has(> svg:last-child))::after,
+html .cst-btn:not(:has(> svg:last-child))::after,
+html .cst-btn-light:not(:has(> svg:last-child))::after,
+html .cst-btn-ghost:not(:has(> svg:last-child))::after,
+html .fph-btn:not(:has(> svg:last-child))::after,
+html .tsd-btn:not(:has(> svg:last-child))::after,
+html .tsd-btn.is-light:not(:has(> svg:last-child))::after,
+html .ssw-btn:not(:has(> svg:last-child))::after,
+html .scs-btn:not(:has(> svg:last-child))::after,
+html .scs-btn-light:not(:has(> svg:last-child))::after,
+html .scs-btn-ghost:not(:has(> svg:last-child))::after,
+html .cpg-btn:not(:has(> svg:last-child))::after,
+html .tsc-btn-solid:not(:has(> svg:last-child))::after,
+html .tsc-btn-ghost:not(:has(> svg:last-child))::after,
+html .tfa-all:not(:has(> svg:last-child))::after,
+html .nws-btn:not(:has(> svg:last-child))::after,
+html .header-cta:not(:has(> svg:last-child))::after {
+  content: '';
+  flex: 0 0 auto;
+  width: var(--btn-circle);
+  height: var(--btn-circle);
+  border-radius: 50%;
+  background: var(--btn-arrow) center / 16px 16px no-repeat, var(--btn-circle-bg);
+  transition: transform .25s ease;
+}
+
+/* "Live Demo" has its play icon before the text: keep that icon plain and
+   add the arrow circle after the label like the other buttons. */
+html .tsc-btn-ghost > svg:last-child {
+  width: 18px; height: 18px; padding: 0; border-radius: 0; background: none; color: currentColor;
+}
+html .tsc-btn-ghost::after {
+  content: '';
+  flex: 0 0 auto;
+  width: var(--btn-circle);
+  height: var(--btn-circle);
+  border-radius: 50%;
+  background: var(--btn-arrow) center / 16px 16px no-repeat, var(--btn-circle-bg);
+  transition: transform .25s ease;
+}
+/* The header's "↗" text is replaced by the arrow circle */
+html .header-cta > span { display: none; }
+
+/* Hover: the arrow circle nudges up-right */
+html .button-primary:hover > svg:last-child,
+html .button-dark:hover > svg:last-child,
+html .button-outline:hover > svg:last-child,
+html .hero-btn-primary:hover > svg:last-child,
+html .hero-btn-ghost:hover > svg:last-child,
+html .afp-btn:hover > svg:last-child,
+html .afp-btn-light:hover > svg:last-child,
+html .afp-btn-ghost:hover > svg:last-child,
+html .bmp-btn:hover > svg:last-child,
+html .bmp-btn.is-light:hover > svg:last-child,
+html .bmp-calc-result .bmp-btn.is-light:hover > svg:last-child,
+html .cst-btn:hover > svg:last-child,
+html .cst-btn-light:hover > svg:last-child,
+html .cst-btn-ghost:hover > svg:last-child,
+html .fph-btn:hover > svg:last-child,
+html .tsd-btn:hover > svg:last-child,
+html .tsd-btn.is-light:hover > svg:last-child,
+html .ssw-btn:hover > svg:last-child,
+html .scs-btn:hover > svg:last-child,
+html .scs-btn-light:hover > svg:last-child,
+html .scs-btn-ghost:hover > svg:last-child,
+html .cpg-btn:hover > svg:last-child,
+html .tsc-btn-solid:hover > svg:last-child,
+html .tsc-btn-ghost:hover > svg:last-child,
+html .tfa-all:hover > svg:last-child,
+html .nws-btn:hover > svg:last-child,
+html .header-cta:hover > svg:last-child,
+html .button-primary:hover::after,
+html .button-dark:hover::after,
+html .button-outline:hover::after,
+html .hero-btn-primary:hover::after,
+html .hero-btn-ghost:hover::after,
+html .afp-btn:hover::after,
+html .afp-btn-light:hover::after,
+html .afp-btn-ghost:hover::after,
+html .bmp-btn:hover::after,
+html .bmp-btn.is-light:hover::after,
+html .bmp-calc-result .bmp-btn.is-light:hover::after,
+html .cst-btn:hover::after,
+html .cst-btn-light:hover::after,
+html .cst-btn-ghost:hover::after,
+html .fph-btn:hover::after,
+html .tsd-btn:hover::after,
+html .tsd-btn.is-light:hover::after,
+html .ssw-btn:hover::after,
+html .scs-btn:hover::after,
+html .scs-btn-light:hover::after,
+html .scs-btn-ghost:hover::after,
+html .cpg-btn:hover::after,
+html .tsc-btn-solid:hover::after,
+html .tsc-btn-ghost:hover::after,
+html .tfa-all:hover::after,
+html .nws-btn:hover::after,
+html .header-cta:hover::after {
+  transform: translate(2px, -2px);
+}
+html .tsc-btn-ghost:hover > svg:last-child { transform: none; }
+
+/* ── Secondary buttons: light version of option D ──
+   Soft white-to-grey gradient, silver gradient outline, dark text, and a
+   light grey circle with a dark arrow. */
+:root {
+  --btn2-fill:
+    radial-gradient(90% 140% at 0% 0%, #ffffff 0%, transparent 60%) padding-box,
+    linear-gradient(120deg, #ffffff 0%, #f4f5f7 45%, #e7e9ed 100%) padding-box;
+  --btn2-fill-hover:
+    radial-gradient(90% 140% at 0% 0%, #ffffff 0%, transparent 65%) padding-box,
+    linear-gradient(120deg, #ffffff 0%, #eef0f3 45%, #dde0e5 100%) padding-box;
+  --btn2-border:       linear-gradient(120deg, #c9cdd4 0%, #eceef1 45%, #b9bec7 100%);
+  --btn2-border-hover: linear-gradient(120deg, #9aa0aa 0%, #d9dce1 45%, #8e949e 100%);
+  --btn2-circle-bg:    linear-gradient(145deg, #eef0f3 0%, #dadde2 100%);
+}
+html .button-outline,
+html .hero-btn-ghost,
+html .afp-btn-ghost,
+html .cst-btn-ghost,
+html .scs-btn-ghost,
+html .tsc-btn-ghost {
+  color: #1c1d22;
+  background: var(--btn2-fill), var(--btn2-border) border-box;
+  box-shadow: inset 0 1px 0 #ffffff, 0 6px 16px rgba(15, 17, 22, .08);
+}
+html .button-outline:hover,
+html .hero-btn-ghost:hover,
+html .afp-btn-ghost:hover,
+html .cst-btn-ghost:hover,
+html .scs-btn-ghost:hover,
+html .tsc-btn-ghost:hover {
+  color: #0b0b0d;
+  background: var(--btn2-fill-hover), var(--btn2-border-hover) border-box;
+  box-shadow: inset 0 1px 0 #ffffff, 0 10px 22px rgba(15, 17, 22, .14);
+}
+html .button-outline > svg:last-child,
+html .hero-btn-ghost > svg:last-child,
+html .afp-btn-ghost > svg:last-child,
+html .cst-btn-ghost > svg:last-child,
+html .scs-btn-ghost > svg:last-child {
+  background: var(--btn2-circle-bg);
+  color: #1c1d22;
+}
+html .button-outline:not(:has(> svg:last-child))::after,
+html .hero-btn-ghost:not(:has(> svg:last-child))::after,
+html .afp-btn-ghost:not(:has(> svg:last-child))::after,
+html .cst-btn-ghost:not(:has(> svg:last-child))::after,
+html .scs-btn-ghost:not(:has(> svg:last-child))::after,
+html .tsc-btn-ghost::after {
+  background: var(--btn-arrow) center / 16px 16px no-repeat, var(--btn2-circle-bg);
+}
+html .tsc-btn-ghost > svg:last-child { color: #1c1d22; }
+
+/* ═══ Section backgrounds (2026-12-18): white and one grey take turns so every section edge is clear.
+   No section fades into the next. To revert: delete this block. ═══ */
+:root { --sec-white: #ffffff; --sec-grey: #f3f4f6; }
+html .tsc {
+  background:
+    radial-gradient(circle at 1px 1px, rgba(0, 0, 0, .05) 1px, transparent 0) 0 0 / 18px 18px,
+    var(--sec-white);
+}
+html .tfa                { background: var(--sec-grey); }
+html .ssd-section        { background: var(--sec-white); }
+html .services-section   { background: var(--sec-grey); }
+html .msn                { background: var(--sec-white); }
+html .rw                 { background: var(--sec-grey); }
+html .sf                 { background: var(--sec-white); }
+html .ssw {
+  /* soft light blue-grey so the white-framed store cards stand out */
+  background:
+    radial-gradient(55% 40% at 50% 0%, rgba(255, 255, 255, .9), transparent 70%),
+    radial-gradient(circle at 1px 1px, rgba(0, 0, 0, .05) 1px, transparent 0) 0 0 / 18px 18px,
+    linear-gradient(180deg, #eef1f5 0%, #e6eaf0 100%);
+}
+html .vts                { background: var(--sec-white); }
+html .cts                { background: var(--sec-grey); }
+html .ccb                { background: var(--sec-white); }
+/* Inner pages: heroes end on solid grey (no fade into the white section below) */
+html .page-banner        { background: var(--sec-grey); }
+html .page-banner + .services-section { background: var(--sec-white); }
+html .afp-hero, html .blg-hero, html .cst-hero, html .cpg-hero,
+html .fph-hero, html .nws-hero, html .scs-hero {
+  background:
+    radial-gradient(rgba(0, 0, 0, .06) 1px, transparent 1.4px) 0 0 / 22px 22px,
+    var(--sec-grey);
+}
+html .bmp-hero           { background-color: var(--sec-grey); }
+html .bmp-calc-sec       { background: var(--sec-grey); }
+html .bmp-claim-sec      { background: var(--sec-grey); }
+html .fph-section.is-tint { background: var(--sec-grey); }
+html .tsd-process-sec    { background: var(--sec-grey); }
+/* ═══ end Section backgrounds ═══ */
+
+/* ═══ Announcement bar: white outline button (2026-12-18). To revert: delete this block. ═══ */
+html .ann-btn {
+  border: 1px solid rgba(255, 255, 255, .85);
+  background: transparent;
+  color: #ffffff;
+  box-shadow: none;
+}
+html .ann-btn::after { content: none; }
+html .ann-btn:hover,
+html .ann-btn:focus-visible {
+  border-color: #ffffff;
+  background: #ffffff;
+  color: #0b0b0d;
+  box-shadow: none;
+}
+
+/* ═══ See details: twinkling sparkle + light sweep (2026-12-18). To revert: delete this block
+   and the <Sparkles className="ann-spark"> in AnnouncementBar.jsx. ═══ */
+html .ann-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  overflow: hidden;
+}
+html .ann-btn .ann-spark {
+  flex: 0 0 auto;
+  color: currentColor;
+  animation: ann-twinkle 2.4s ease-in-out infinite;
+}
+html .ann-btn .ann-spark path:not(:first-child) {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: ann-twinkle-sm 2.4s ease-in-out infinite;
+}
+html .ann-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 30%, rgba(255, 255, 255, .35) 50%, transparent 70%);
+  transform: translateX(-120%);
+  animation: ann-sheen 3.6s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes ann-twinkle {
+  0%, 100% { transform: scale(1) rotate(0deg); opacity: 1; }
+  25% { transform: scale(.7) rotate(-15deg); opacity: .65; }
+  50% { transform: scale(1.15) rotate(10deg); opacity: 1; filter: drop-shadow(0 0 3px rgba(255, 255, 255, .9)); }
+  75% { transform: scale(.9) rotate(0deg); opacity: .85; }
+}
+@keyframes ann-twinkle-sm {
+  0%, 40%, 100% { opacity: 1; transform: scale(1); }
+  20% { opacity: 0; transform: scale(.3); }
+  60% { opacity: .3; transform: scale(.6); }
+}
+@keyframes ann-sheen {
+  0%, 55% { transform: translateX(-120%); }
+  85%, 100% { transform: translateX(120%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html .ann-btn .ann-spark,
+  html .ann-btn .ann-spark path,
+  html .ann-btn::before { animation: none; }
+}
+
+/* Highlighted words in a heading: grey gradient text with a pixel underline.
+   Usage: <span className="px-hl">sell more</span> */
+.px-hl {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+  background: linear-gradient(100deg, #3b3d44 0%, #7a7f88 50%, #a9aeb6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+/* words with g, p or y: the underline sits below their tails */
+.px-hl.is-low { padding-bottom: .16em; }
+.px-hl::after,
+.px-hl.is-split > span::after {
+  content: "";
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  bottom: .02em;
+  height: .09em;
+  min-height: 3px;
+  background: repeating-linear-gradient(90deg, #111214 0 .09em, transparent .09em .15em);
+  -webkit-mask-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .3) 100%);
+  mask-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .3) 100%);
+}
+
+@media (min-width: 601px) {
+  .px-hl.is-split > span::after { content: none; }
+  .px-hl.is-split > br { display: none; }
+}
+
+/* long phrase: on phones each inner <span> is a line with its own gradient and underline.
+   Usage: <span className="px-hl is-split"><span>built with</span> <br /><span>our themes</span></span> */
+@media (max-width: 600px) {
+  .px-hl.is-split { display: inline; padding: 0; white-space: normal; background: none; -webkit-text-fill-color: currentColor; }
+  .px-hl.is-split::after { content: none; }
+  .px-hl.is-split > span {
+    position: relative;
+    display: inline-block;
+    background: linear-gradient(100deg, #3b3d44 0%, #7a7f88 50%, #a9aeb6 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .px-hl.is-split.is-low > span { padding-bottom: .16em; }
+}
+
+/* room between the pixel underline and the intro text */
+.services-layout .section-heading p { margin-top: 16px; }
+
+/* ═══ Announcement bar on small screens: one line, text loops, button and close stay on the right ═══ */
+.ann-copy { display: none; }
+@media (max-width: 860px) {
+  .announcement-bar__inner { flex-wrap: nowrap; gap: 10px; min-height: 44px; padding: 6px 44px 6px 12px; }
+  .ann-text {
+    display: flex;
+    flex: 1 1 0;
+    min-width: 0;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 14px), transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 14px), transparent);
+  }
+  .ann-text p { flex: none; box-sizing: border-box; min-width: 100%; padding-right: 40px; white-space: nowrap; animation: ann-scroll 16s linear infinite; }
+  .ann-copy { display: block; }
+  .ann-text:hover p, .ann-text:active p { animation-play-state: paused; }
+  html .ann-btn { flex: none; padding: 2px 12px; }
+}
+/* closed, while the header's menu button sits top right: a small tab hangs over the header,
+   between the logo and the menu button, and opens the bar again */
+@media (max-width: 1180px) {
+  .announcement-bar.is-collapsed .announcement-toggle {
+    right: 96px;
+    height: 26px;
+    border-radius: 0 0 10px 10px;
+    background: #191a20;
+    animation: ann-tab .3s ease .15s backwards;
+  }
+  .announcement-bar.is-collapsed .announcement-toggle:hover { background: #3b3d44; }
+}
+@media (max-width: 480px) {
+  .announcement-bar.is-collapsed .announcement-toggle { right: 66px; }
+}
+@keyframes ann-tab { from { transform: translateY(-100%); } }
+@media (prefers-reduced-motion: reduce) {
+  .announcement-bar.is-collapsed .announcement-toggle { animation: none; }
+}
+@keyframes ann-scroll { to { transform: translateX(-100%); } }
+@media (max-width: 860px) and (prefers-reduced-motion: reduce) {
+  .ann-text { display: block; -webkit-mask-image: none; mask-image: none; }
+  .ann-text p { padding: 0; white-space: normal; animation: none; }
+  .ann-copy { display: none; }
+}

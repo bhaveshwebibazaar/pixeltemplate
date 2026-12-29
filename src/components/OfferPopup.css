@@ -1,0 +1,77 @@
+/* Free Perks offer popup (.ofp-*). A native <dialog>, so it is above everything, the chat widget included. */
+.ofp {
+  width: min(500px, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 32px); margin: auto; padding: 0; border: 0; border-radius: 26px; overflow: hidden;
+  /* background:
+    radial-gradient(rgba(255, 255, 255, .14) 1px, transparent 1.4px) 0 0 / 18px 18px,
+    var(--banner-grad); */
+    background: radial-gradient(90% 140% at 0% 0%, rgba(255, 255, 255, .14), transparent 60%) padding-box,    linear-gradient(120deg, #000000 0%, #1c1d22 40%, #0b0b0d 70%, #000000 100%) padding-box,    linear-gradient(120deg, rgba(255, 255, 255, .38), rgba(255, 255, 255, .1) 45%, rgba(255, 255, 255, .22)) border-box;
+  color: #ffffff; box-shadow: 0 40px 90px -20px rgba(0, 14, 38, .7); outline: none;
+}
+.ofp[open] { display: flex; animation: ofp-in .35s cubic-bezier(.22, .8, .24, 1); }
+.ofp::backdrop { background: rgba(0, 8, 22, .6); backdrop-filter: blur(3px); }
+@keyframes ofp-in { from { opacity: 0; transform: translateY(18px) scale(.97); } }
+/* page behind stays still */
+html:has(.ofp[open]) { overflow: hidden; scrollbar-gutter: stable; }
+
+.ofp-body { position: relative; flex: 1; min-width: 0; padding: 34px 32px 28px; overflow-y: auto; text-align: center; }
+/* pixel blocks in the two top corners */
+.ofp-body::before {
+  content: ''; position: absolute; top: 0; left: 0; width: 22px; height: 22px; background: rgba(255, 255, 255, .1); pointer-events: none;
+  box-shadow: 22px 0 0 rgba(255, 255, 255, .05), 0 22px 0 rgba(255, 255, 255, .06), 22px 44px 0 rgba(255, 255, 255, .04), 0 88px 0 rgba(255, 255, 255, .05), 66px 0 0 rgba(255, 255, 255, .04);
+}
+/* pixel cluster in the bottom-right corner (brand motif) */
+.ofp::after {
+  content: ''; position: absolute; right: 24px; bottom: 24px; width: 8px; height: 8px; border-radius: 1px; pointer-events: none;
+  /* dots: drawn and animated in src/pixelBlink.css */
+  --p1: -12px 0; --p2: 0 -12px; --p3: -24px 0; --p4: 0 -24px; --p5: -12px -12px;
+  --c0: #ffffff; --c1: #b9bdc4; --c2: #b9bdc4; --c3: #6b6f78; --c4: #6b6f78; --c5: #4a4c54;
+  --blink: rgba(255, 255, 255, .06);
+}
+.ofp-logo { width: 168px; height: auto; margin: 0 auto; filter: brightness(0) invert(1); }
+.ofp h2 { margin: 20px 0 24px; color: #ffffff; font-size: clamp(28px, 7.4vw, 38px); line-height: 1.16; letter-spacing: -.03em; }
+.ofp h2 span { position: relative; display: table; margin: 0 auto; padding-bottom: .16em; }
+.ofp h2 span::after {
+  content: ''; position: absolute; left: 2px; right: 2px; bottom: .02em; height: 4px;
+  background: repeating-linear-gradient(90deg, #ffffff 0 4px, transparent 4px 7px);
+  -webkit-mask-image: linear-gradient(90deg, #000, rgba(0, 0, 0, .25)); mask-image: linear-gradient(90deg, #000, rgba(0, 0, 0, .25));
+}
+
+.ofp-card { padding: 18px 20px 6px; border-radius: 18px; background: #ffffff; color: var(--ink); text-align: left; box-shadow: 0 0 0 6px rgba(255, 255, 255, .12); }
+.ofp-card-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; padding-bottom: 14px; font-size: 14px; font-weight: 600; }
+.ofp-tag { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 6px; background: #000e26; color: #ffffff; font-size: 12.5px; }
+.ofp-card ul { margin: 0; padding: 0; list-style: none; }
+.ofp-card li { display: flex; align-items: center; gap: 14px; padding: 13px 0; border-top: 1px solid #e5e7eb; }
+.ofp-ico { flex: 0 0 auto; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 10px; background: radial-gradient(90% 140% at 0% 0%, rgba(255, 255, 255, .14), transparent 60%) padding-box,    linear-gradient(120deg, #3b3d44 0%, #1c1d22 40%, #0b0b0d 70%, #000000 100%) padding-box,    linear-gradient(120deg, rgba(255, 255, 255, .38), rgba(255, 255, 255, .1) 45%, rgba(255, 255, 255, .22)) border-box; color: #ffffff; }
+.ofp-card li > span:last-child { display: grid; gap: 1px; min-width: 0; }
+.ofp-card li strong { font-size: 16px; line-height: 1.35; }
+.ofp-card li strong + span { color: var(--muted); font-size: 13.5px; line-height: 1.45; }
+
+.ofp-actions { display: grid; justify-items: center; gap: 12px; margin-top: 26px; }
+.ofp-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 0 28px; border-radius: var(--r-pill);
+  background: #ffffff; color: #000e26; font-weight: 600; box-shadow: 0 12px 26px -8px rgba(0, 0, 0, .5); transition: transform .2s, background-color .2s;
+}
+.ofp-btn:hover { background: #e8edf5; transform: translateY(-2px); }
+.ofp-btn svg { transition: transform .2s; }
+.ofp-btn:hover svg { transform: translateX(3px); }
+.ofp-link { padding: 6px; color: #ffffff; font-size: 14px; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; }
+.ofp-close {
+  position: absolute; top: 14px; right: 14px; display: grid; place-items: center; width: 42px; height: 42px; padding: 0; border: 1px solid rgba(255, 255, 255, .3); border-radius: 50%;
+  background: #fff; color: #000; cursor: pointer; transition: background-color .2s, color .2s;
+}
+.ofp-close:hover { background: #ffffff; color: #000e26; opacity: 0.8; }
+.ofp-btn:focus-visible, .ofp-link:focus-visible, .ofp-close:focus-visible { outline: 3px solid #ffffff; outline-offset: 3px; }
+
+@media (max-width: 480px) {
+  .ofp { border-radius: 22px; }
+  .ofp-body { padding: 28px 18px 20px; }
+  .ofp-logo { width: 144px; }
+  .ofp h2 { margin: 16px 0 20px; }
+  .ofp-card { padding: 16px 16px 4px; }
+  .ofp-actions { margin-top: 22px; }
+  .ofp-btn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ofp[open] { animation: none; }
+  .ofp-btn, .ofp-btn svg, .ofp-close { transition: none; }
+}

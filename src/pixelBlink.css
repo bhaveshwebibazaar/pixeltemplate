@@ -1,0 +1,86 @@
+/**
+ * Blinking pixel clusters (brand motif): the small 6-dot corner decoration.
+ * One dot blinks after another, continuously.
+ *
+ * A cluster is one pseudo-element (dot 0) plus five box-shadows (dots 1-5).
+ * Its size and place are set in the section's own CSS, together with:
+ *   --p1 … --p5   dot offsets from dot 0
+ *   --c0 … --c5   dot colours at rest
+ *   --blink       colour a dot turns to when it blinks
+ */
+.ccb-panel::after,
+.cts-card::after,
+.tsc-card::after,
+.tfa-card::after,
+.vts-top::after,
+.cpg-promise::after,
+.apf-pass::after,
+.ofp::after,
+.fph-card::after,
+.tsd-pages li::after,
+.afp-aud li::after,
+.nws-hero > .container::after,
+.blg-featured::after,
+.cst-case.is-flip::after,
+.sh-dots {
+  background: var(--c0);
+  box-shadow: var(--p1) 0 0 var(--c1), var(--p2) 0 0 var(--c2), var(--p3) 0 0 var(--c3), var(--p4) 0 0 var(--c4), var(--p5) 0 0 var(--c5);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ccb-panel::after,
+  .cts-card::after,
+  .tsc-card::after,
+  .tfa-card::after,
+  .vts-top::after,
+  .cpg-promise::after,
+  .apf-pass::after,
+  .ofp::after,
+  .fph-card::after,
+  .tsd-pages li::after,
+  .afp-aud li::after,
+  .nws-hero > .container::after,
+  .blg-featured::after,
+  .cst-case.is-flip::after,
+  .sh-dots { animation: pixel-blink 2.4s linear infinite; }
+}
+
+/* under a section heading's text (<SectionHeading dots />), same shape as Video Testimonials */
+.sh-dots {
+  display: block;
+  width: 7px;
+  height: 7px;
+  margin: 30px 0 0 11px;
+  border-radius: 1px;
+  --p1: 11px 0; --p2: -11px 0; --p3: 22px 0; --p4: -11px -11px; --p5: 0 -11px;
+  --c0: #111214; --c1: #b9bdc4; --c2: #6b6f78; --c3: #d3d6db; --c4: #b9bdc4; --c5: #d3d6db;
+  --blink: rgba(17, 18, 20, .04);
+}
+
+/* order: 3 → 1 → 0 → 2 → 4 → 5, a loop around the cluster */
+@keyframes pixel-blink {
+  0%, 100% {
+    background: var(--c0);
+    box-shadow: var(--p1) 0 0 var(--c1), var(--p2) 0 0 var(--c2), var(--p3) 0 0 var(--blink), var(--p4) 0 0 var(--c4), var(--p5) 0 0 var(--c5);
+  }
+  16.67% {
+    background: var(--c0);
+    box-shadow: var(--p1) 0 0 var(--blink), var(--p2) 0 0 var(--c2), var(--p3) 0 0 var(--c3), var(--p4) 0 0 var(--c4), var(--p5) 0 0 var(--c5);
+  }
+  33.33% {
+    background: var(--blink);
+    box-shadow: var(--p1) 0 0 var(--c1), var(--p2) 0 0 var(--c2), var(--p3) 0 0 var(--c3), var(--p4) 0 0 var(--c4), var(--p5) 0 0 var(--c5);
+  }
+  50% {
+    background: var(--c0);
+    box-shadow: var(--p1) 0 0 var(--c1), var(--p2) 0 0 var(--blink), var(--p3) 0 0 var(--c3), var(--p4) 0 0 var(--c4), var(--p5) 0 0 var(--c5);
+  }
+  66.67% {
+    background: var(--c0);
+    box-shadow: var(--p1) 0 0 var(--c1), var(--p2) 0 0 var(--c2), var(--p3) 0 0 var(--c3), var(--p4) 0 0 var(--blink), var(--p5) 0 0 var(--c5);
+  }
+  83.33% {
+    background: var(--c0);
+    box-shadow: var(--p1) 0 0 var(--c1), var(--p2) 0 0 var(--c2), var(--p3) 0 0 var(--c3), var(--p4) 0 0 var(--c4), var(--p5) 0 0 var(--blink);
+  }
+}

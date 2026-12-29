@@ -1,0 +1,128 @@
+{
+  "hero": {
+    "title": "Pixel Template Shopify themes built to",
+    "titleAccent": "sell more",
+    "text": "Designed to help merchants boost conversions, our Shopify themes combine unmatched flexibility and cutting-edge technology—seamlessly adapting to any industry for optimal performance and growth.",
+    "rating": "98%+"
+  },
+  "whyUs": {
+    "eyebrow": "Our themes",
+    "title": "A theme for every ambition.",
+    "text": "Flexible, feature-rich Shopify themes designed to help your brand move forward.",
+    "items": [
+      {
+        "tag": "Mobile-first",
+        "title": "Responsive Design",
+        "text": "Ensures flawless performance across all devices for users."
+      },
+      {
+        "tag": "Speed",
+        "title": "High Performance",
+        "text": "Fast-loading and scalable websites for optimal user experience."
+      },
+      {
+        "tag": "Tailored",
+        "title": "Custom Solutions",
+        "text": "Tailored Shopify stores aligned with your business needs."
+      },
+      {
+        "tag": "Conversion",
+        "title": "CRO Practices",
+        "text": "Strategies proven to increase conversions and boost sales."
+      },
+      {
+        "tag": "Experts",
+        "title": "Trusted Expertise",
+        "text": "Shopify experts delivering solutions backed by proven experience."
+      },
+      {
+        "tag": "Support",
+        "title": "Ongoing Support",
+        "text": "Continuous maintenance and updates to keep your frontend fresh."
+      }
+    ]
+  },
+  "storeSetup": {
+    "eyebrow": "Store Setup & Design",
+    "title": "Upgrade Your Store with Our",
+    "titleAccent": "premium",
+    "titleEnd": "Shopify Theme Design",
+    "text": "We will convert your store into a modern masterpiece. Our certified experts wholeheartedly embrace your setup and design requirements while retaining and amplifying your USP. Our Shopify Setup & Design Service will create an exceptional store that increases conversions and maximizes your growth."
+  },
+  "services": {
+    "eyebrow": "What we do",
+    "title": "More than just a beautiful",
+    "titleAccent": "storefront.",
+    "text": "From the first idea to launch and beyond, we help create better ecommerce experiences.",
+    "items": [
+      {
+        "label": "Shopify theme development",
+        "to": "/themes"
+      },
+      {
+        "label": "Store customization",
+        "to": "/services"
+      },
+      {
+        "label": "Ecommerce design & UX",
+        "to": "/theme-setup-design"
+      },
+      {
+        "label": "Technical support",
+        "to": "/contact"
+      }
+    ]
+  },
+  "mission": {
+    "eyebrow": "Our Mission",
+    "title": "Helping Shopify Stores Grow,",
+    "titleAccent": "One Pixel at a Time.",
+    "text": "We craft fast, conversion-focused Shopify themes so merchants of every size can launch a beautiful store and grow with confidence.",
+    "stats": [
+      {
+        "value": "auto",
+        "label": "Ready-made Presets",
+        "note": "Launch-ready layouts across niches",
+        "icon": "Layers"
+      },
+      {
+        "value": 2000,
+        "suffix": "+",
+        "label": "Happy Customers",
+        "note": "Merchants selling with our themes",
+        "icon": "Users"
+      },
+      {
+        "value": 99,
+        "suffix": "%",
+        "label": "Positive Ratings",
+        "note": "From merchants on the Shopify Theme Store",
+        "icon": "ThumbsUp"
+      },
+      {
+        "value": 1000,
+        "suffix": "+",
+        "label": "5-Star Ratings",
+        "note": "Rated five stars by store owners",
+        "icon": "Star"
+      }
+    ]
+  },
+  "portfolio": {
+    "eyebrow": "Portfolio",
+    "title": "Discover Our Themes",
+    "text": "Explore the latest Shopify themes we've designed and built, each ready to launch your store."
+  },
+  "showcase": {
+    "eyebrow": "Showcase",
+    "title": "Real brands,",
+    "titleAccent": "selling every day",
+    "titleEnd": "on our themes",
+    "text": "From hi-fi audio in Croatia to bathroom fittings in Peru, merchants worldwide run their stores on Pixel Template themes."
+  },
+  "contactSection": {
+    "eyebrow": "Contact us",
+    "title": "Please feel free to reach out to us.",
+    "text": "Our Shopify experts will provide you with effective solutions and unmatched customer service. Pick the way that suits you best."
+  }
+}

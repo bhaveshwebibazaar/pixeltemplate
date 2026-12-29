@@ -1,0 +1,104 @@
+[
+  {
+    "slug": "fratelli-peru",
+    "name": "Fratelli Perú",
+    "url": "https://fratelliperu.com/",
+    "img": "/images/showcase/fratelliperu-com.webp",
+    "industry": "Home & bathroom",
+    "market": "Peru",
+    "language": "Spanish",
+    "theme": "viola",
+    "intro": "Fratelli sells taps, sanitaryware, sinks and shower columns, and offers certified installation for homes across Peru.",
+    "highlights": [
+      "Full-width hero slider for delivery and service promotions",
+      "Trust strip that explains delivery and the online store",
+      "Visual category tiles for taps, sanitaryware, sinks and shower columns",
+      "Promo banners for featured products and installation"
+    ]
+  },
+  {
+    "slug": "nove-boje-zvuka",
+    "name": "Nove Boje Zvuka",
+    "url": "https://bojezvuka.hr/",
+    "img": "/images/showcase/bojezvuka-hr.webp",
+    "industry": "Hi-fi audio",
+    "market": "Croatia",
+    "language": "Croatian",
+    "theme": "viola",
+    "intro": "A hi-fi specialist selling speakers, headphones and receivers from brands like Yamaha, Sennheiser, DALI and Musical Fidelity.",
+    "highlights": [
+      "Dark, product-first hero for a flagship speaker",
+      "Moving ticker strip right under the hero",
+      "Featured picks with large brand imagery",
+      "Seasonal campaign block for Cyber Week"
+    ]
+  },
+  {
+    "slug": "evolve-automotive",
+    "name": "Evolve Automotive",
+    "url": "https://www.evolveautomotive.co.uk/",
+    "img": "/images/showcase/evolveautomotive-co-uk.webp",
+    "industry": "Automotive parts",
+    "market": "United Kingdom",
+    "language": "English",
+    "theme": "viola",
+    "intro": "Performance parts and upgrades for European sports cars, from springs to complete suspension kits.",
+    "highlights": [
+      "Dark hero with a bold campaign message",
+      "Search bar placed directly below the hero",
+      "Shop-by-category row with part icons",
+      "Featured products grid with prices"
+    ]
+  },
+  {
+    "slug": "xl-mens-club",
+    "name": "XL Men's Club",
+    "url": "https://www.xlmensclub.com/",
+    "img": "/images/showcase/xlmensclub-com.webp",
+    "industry": "Big & tall sportswear",
+    "market": "United States",
+    "language": "English",
+    "theme": "viola",
+    "intro": "A destination for big and tall sportswear from Champion and Russell: hoodies, shorts, sweatpants and tees.",
+    "highlights": [
+      "Athletic hero with brand logos front and centre",
+      "Category tiles for hoodies, shorts and sweatpants",
+      "Dark product row for tees and shorts",
+      "Clear navigation by category"
+    ]
+  },
+  {
+    "slug": "surprise-parade",
+    "name": "Surprise Parade",
+    "url": "https://www.surpriseparade.com/",
+    "img": "/images/showcase/surpriseparade-com.webp",
+    "industry": "Gifts & gadgets",
+    "market": "United States",
+    "language": "English",
+    "theme": "viola",
+    "intro": "Unique gifts, cool gadgets and playful surprises for him, her and kids.",
+    "highlights": [
+      "Seasonal hero for The Gifting Event and Black Friday",
+      "Product grid with prices, colour swatches and sale badges",
+      "Curated collections such as Unique Gifts and Cool Gadgets",
+      "Announcement bar for current offers"
+    ]
+  },
+  {
+    "slug": "perismoda-hair",
+    "name": "PerisModa Hair",
+    "url": "https://www.perismoda.com/",
+    "img": "/images/showcase/perismoda-com.webp",
+    "industry": "Hair & wigs",
+    "market": "Worldwide",
+    "language": "English",
+    "theme": "viola",
+    "intro": "Human hair wigs and extensions sold direct from the factory, with a dedicated wholesale offer.",
+    "highlights": [
+      "Sale hero with a clear discount message",
+      "Moving offer ticker for wholesale and shipping",
+      "Best Seller grid with ratings and prices",
+      "Menu with a dedicated wholesale section"
+    ]
+  }
+]

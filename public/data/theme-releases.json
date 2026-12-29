@@ -1,0 +1,1744 @@
+[
+ {
+  "theme": "viola",
+  "version": "3.0.1",
+  "date": "2026-12-21",
+  "sections": [
+   {
+    "title": "Newly Introduced Functionality",
+    "items": [
+     "Added two new settings under Product Card Review when the review option is set to Default: Show demo rating when product has no reviews and Demo rating. These settings allow dummy reviews and ratings to be displayed when a product has no reviews.",
+     "Added two new settings to the Collection List section: \"Enable carousel on desktop\" and \"Enable swipe on mobile\"."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed a UX issue that caused lag while typing in input fields in the cart drawer.",
+     "Updated the second menu styling in the header to match the main menu for a consistent UI.",
+     "Added a smooth hover effect to collection banner images in the header mega menu.",
+     "Fixed inconsistent font weights across all product cards.",
+     "Improved the Quick View UI by removing unnecessary spacing when the sticky layout is enabled.",
+     "Adjusted the video section's object-fit property to prevent videos from appearing too small and removed unnecessary background colors.",
+     "Fixed a UI issue where the loader was not visible on hover while adding products to the cart.",
+     "Fixed an issue on mobile devices where closing the PhotoSwipe modal on the product page would unexpectedly open the cart drawer.",
+     "Added border-radius styling to the Email Signup and Recently Viewed sections for better UI consistency.",
+     "Fixed an issue where videos in the first position of product cards were not opening.",
+     "Fixed SVG rendering and stroke issues when using custom icons in the Text with Icons section.",
+     "Updated the newsletter popup overlay to match the existing overlay popup design.",
+     "Added missing translations and updated translations across all supported languages.",
+     "Fixed minor UI/UX bugs and made several overall theme improvements."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "flute",
+  "version": "1.0.8",
+  "date": "2026-12-03",
+  "sections": [
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Resolved an issue causing a 404 error during theme installation."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "poco",
+  "version": "1.0.7",
+  "date": "2026-12-02",
+  "sections": [
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Resolved an issue causing a 404 error during theme installation."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "lyra",
+  "version": "1.1.0",
+  "date": "2026-12-02",
+  "sections": [
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Resolved an issue causing a 404 error during theme installation."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "koto",
+  "version": "2.1.0",
+  "date": "2026-12-02",
+  "sections": [
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Resolved an issue causing a 404 error during theme installation."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "cello",
+  "version": "3.1.0",
+  "date": "2026-12-02",
+  "sections": [
+   {
+    "title": "Fixes and Other Improvements",
+    "items": [
+     "Resolved an issue causing a 404 error during theme installation."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "tenor",
+  "version": "1.0.0",
+  "date": "2026-11-23",
+  "sections": []
+ },
+ {
+  "theme": "piano",
+  "version": "2.0.8",
+  "date": "2026-10-13",
+  "sections": [
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed product card image cropping issues on tablet devices.",
+     "Fixed search modal scrolling issues on mobile devices.",
+     "Improved product page text alignment on screens above 991px.",
+     "Fixed blurry Lookbook images.",
+     "Fixed search modal closing issues when clicking outside the content area.",
+     "Fixed logo height cropping issues.",
+     "Fixed header submenu hover interaction issues.",
+     "Fixed Add to Cart functionality for the second and third Lookbook products.",
+     "Improved testimonial content alignment.",
+     "Removed unnecessary spacing on the right side of the mobile menu.",
+     "Fixed slideshow height issues on mobile devices.",
+     "Fixed Back to Top icon visibility on hover.",
+     "Improved responsive behavior across desktop, tablet, and mobile devices.",
+     "Enhanced UI consistency and user interactions."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "poco",
+  "version": "1.0.6",
+  "date": "2026-10-07",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added left and right alignment for banners in the banner with product section.",
+     "Added interactive hover animation for the 'Icon with text' section.",
+     "Added missing border radius styling consistency across Collection page elements."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Standardized and balanced payment icon heights for consistent footer styling.",
+     "Converted standard image tags to native Shopify Liquid image tags for enhanced loading.",
+     "Updated theme translations, meta validations, and ARIA labels for hidden sections.",
+     "Fixed issue where 3D and video product media disappeared/hid when hovering over images.",
+     "Fixed product video playback issue within product cards.",
+     "Updated PhotoSwipe gallery code to properly play product videos.",
+     "Fixed disabled button visibility issue on mobile view.",
+     "Fixed Search modal not closing when clicking on the outside blank overlay.",
+     "Fixed unwanted blue color styling on the close icon in the pickup location modal.",
+     "Fixed coupon/discount code copy button functionality inside the cart drawer.",
+     "Fixed slider cut-off and unwanted white spacing issues on 991px screen resolution.",
+     "Fixed footer accordion/dropdown not collapsing/closing on tablet view."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "lyra",
+  "version": "1.0.9",
+  "date": "2026-10-05",
+  "sections": [
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed an issue where videos were not playing inside the PhotoSwipe modal on the Product page.",
+     "Fixed a major Product page variant issue where the color value was displayed instead of the selected variant image.",
+     "Fixed a Search UI issue where clicking on an empty search-link area caused the modal to close unexpectedly.",
+     "Improved the Cart drawer UI by resizing and standardizing icon sizes.",
+     "Fixed the Gallery section button click/catching issue.",
+     "Fixed an issue where the Next pagination button was not properly disabled in the Quickview modal.",
+     "Fixed an issue where the main image shifted to the left when opening the Quickview modal.",
+     "Fixed a Collection page issue where the product grid layout changed unexpectedly after applying filters.",
+     "Added smooth open/close transitions to the Size Chart and other popup modals on the Product page for an improved UX.",
+     "Fixed an incorrect final calculated price point in the Product Bundle section subtotal.",
+     "Fixed a major Footer issue where the Back to Top button was not remaining sticky in its correct position.",
+     "Fixed a major mobile UI issue in the Text with Icons section where excessive empty spacing appeared at the bottom and disappeared while scrolling.",
+     "Fixed several other minor bugs and UI issues across the site."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "viola",
+  "version": "3.0.0",
+  "date": "2026-09-30",
+  "sections": [
+   {
+    "title": "Newly Introduced Functionality",
+    "items": [
+     "Added new \"Show Rating\" and \"Rating Color\" settings to the Testimonial Showcase section. The star rating can now be adjusted using the \"Star Rating\" range setting in the block."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed an issue where videos were not displaying in the PhotoSwipe modal within the Product Information section on the product page.",
+     "Fixed the Product Card video preview issue. When a product has a video, the preview image is now replaced with a properly working autoplay video.",
+     "Fixed the Newsletter Popup close-timing issue.",
+     "Fixed an issue where the scrollbar disappeared when opening or closing modals or drawers, causing the page layout to shrink.",
+     "Fixed a Quick View issue where the Store Information modal UI appeared behind the parent modal.",
+     "Fixed a major Header issue where the cart quantity update caused the header to jump from the middle of the page to the top.",
+     "Added the missing hover effect to the Remove All and Cancel buttons in the Quick Order List section.",
+     "Fixed a major issue where the default search functionality was not working correctly on the Search page.",
+     "Added an SVG icon to the Image Gallery section button and aligned its UI with the rest of the theme.",
+     "Fixed an alignment issue with the filter button on the Collection page.",
+     "Fixed an issue in the Image Gallery section where adding a small image resulted in unwanted blank spacing.",
+     "Fixed various minor bugs and made several UI and performance improvements across the theme."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "koto",
+  "version": "2.0.9",
+  "date": "2026-09-30",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Smooth opening and closing transition effects for modals.",
+     "Spacing gap between product badges and card borders."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Aligned card content vertically to the center in drawer layouts.",
+     "Updated SVG icons with consistent stroke weight.",
+     "Fixed modal scrolling to the top on mobile devices.",
+     "Fixed product search suggestions not displaying properly on the search page.",
+     "Fixed inconsistent top and bottom spacing in the Collections section.",
+     "Fixed item spacing in the collection page list view.",
+     "Standardized payment icon heights in the Quick View modal."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "veena",
+  "version": "3.0.0",
+  "date": "2026-09-28",
+  "sections": [
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed the Featured Product lightbox design and improved the progress bar for smooth effect.",
+     "Fixed the Before/After image visibility issue in the Compare Image section and corrected the white media display.",
+     "Updated the Product Card to play videos instead of displaying them as static images.",
+     "Fixed video display and playback issues in the PhotoSwipe gallery.",
+     "Fixed the Collapsible Content accordion issue when the Open Row setting is enabled.",
+     "Fixed the Newsletter Popup issue on mobile when the popup is disabled.",
+     "Fixed the mobile Search Page issue where focusing on the search input caused the page to scroll to the top.",
+     "Fixed the Header Category Menu click issue when a banner is displayed."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "cello",
+  "version": "3.0.9",
+  "date": "2026-09-28",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new LinkedIn option to the global social media settings.",
+     "Added a new Recently Viewed Products feature to the header.",
+     "Added a new WhatsApp Button block to the Product Information section on the product page. Clicking the button redirects customers directly to WhatsApp.",
+     "Added mobile content alignment options to the Image Banner section, allowing content to be positioned as needed on mobile devices."
+    ]
+   },
+   {
+    "title": "Fixes and Other Improvements",
+    "items": [
+     "Added tooltips to color swatches in product cards and improved the overall UX.",
+     "Fixed an issue where the default search did not close when clicking on an empty area.",
+     "Fixed a UI issue with inconsistent transitions between the title and product count in the Collection List section.",
+     "Fixed a major issue where the PhotoSwipe modal appeared too large in Quick View and improved its overall UI.",
+     "Fixed an issue where Quick View thumbnails were getting cut off.",
+     "Added animation effects to all slides in the Slideshow section.",
+     "Fixed a mobile issue where clicking the search field caused the page to scroll unexpectedly.",
+     "Improved the Size Chart UI on the product page and centered the modal properly.",
+     "Fixed a major issue where the Quick View modal opened behind the footer.",
+     "Improved overlay consistency by applying consistent opacity settings across all overlays.",
+     "Improved the Complementary Products button design for a more consistent and polished appearance.",
+     "Fixed minor bugs and improved the overall site stability.",
+     "Improved the Lighthouse performance score by optimizing site performance and loading efficiency."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "flute",
+  "version": "1.0.7",
+  "date": "2026-09-03",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new Preset: Vista (Jewelry and accessories).",
+     "Added Timeline section with detailed content support, including Enable Side Timeline and Image Width settings.",
+     "Added Shoppable Image section.",
+     "Added Feature Highlight section.",
+     "Added Tab Products section.",
+     "Added Text Transform setting in Typography.",
+     "Added Icon Position setting in Section Component.",
+     "Added Enable Card Image Slider, Action Button Style, Show Border on Image Hover, Variant Style, and Show Variant/Action Button by Default settings in Product Card.",
+     "Added Show Content As, Custom Text Field, and Enable Country/Region Selector settings in Announcement Bar.",
+     "Added Search Type and Enable Desktop Logo Separator settings in Header.",
+     "Added Counter Format and Counter Position settings in Slideshow.",
+     "Added Heading Alignment, Products Layout, Show Partial Next Product, Enable Model View, Model View Text Field, View All Button Style settings, and Banner Block support in Featured Collection.",
+     "Added Icon & Text Layout and Custom Text Field settings in Icon with Feature.",
+     "Added Medium option for Desktop Info Width, Remove Column Gap, and Content Vertical Alignment settings in Map.",
+     "Added Heading Alignment setting in Blog.",
+     "Added Section Layout, Heading Position, Disable Active Row Background, and Collapse Icon settings in Expandable Content.",
+     "Added Enable Marquee Position Top setting in Footer.",
+     "Added Variant Style setting for the Variant Picker block, Variant Modal template, and Quick View template on the Product Page."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Header: Fixed Mega Menu remaining open when opening the drawer menu, fixed the same issue in the Header Drawer layout, and corrected slider navigation where the Next arrow remained active after the last slide.",
+     "Featured Collection: Fixed variant images not displaying for Color Swatches when the Color option was not the first variant option, and fixed the quantity selector not working correctly.",
+     "Multi Panel View: Fixed image Adapt ratio not displaying correctly.",
+     "Contact Form: Fixed images not displaying on mobile devices and image cropping on desktop.",
+     "Product Page: Fixed disabled slider arrows being displayed incorrectly.",
+     "Collection Page: Fixed mobile collection scrolling issue after changing collection alignment.",
+     "General: Fixed various spacing and typography-related issues across the theme."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "piano",
+  "version": "2.0.7",
+  "date": "2026-07-31",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new \"Active Color Scheme\" setting to the Lookbook section when the Product Preview Position is set to Outside, allowing you to customize the active card's background and text colors.",
+     "Added a new \"Enable Filter Sticky\" setting to the Product Grid section on the Collection page.",
+     "Added new Search Results features to the Search Results section on the Search page.",
+     "Added a new \"Enable Mobile Content\" option to the Video section, allowing content to be shown or hidden on mobile devices.",
+     "Added a new \"Mobile Alignment\" setting to the Image Banner section.",
+     "Added a new \"Size Chart\" popup modal feature to the Variant Picker block in the Product Information section on the Product page."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed a duplicate blog entry issue in the header search caused by duplicate code.",
+     "Removed unnecessary left and right spacing in the small header menu and improved the UI.",
+     "Fixed the issue where blog images appeared compressed in the blog page sidebar.",
+     "Fixed a bug where the mobile menu was cut off on real devices.",
+     "Resolved the issue where the default active List/Grid toggle was not working on the desktop Collection page.",
+     "Fixed the border radius issue in the Image with Text section.",
+     "Fixed the Quick View popup issue where it worked only the first time and closed unexpectedly on subsequent openings.",
+     "Fixed the blinking issue in the Navigation Banner section when switching menus.",
+     "Fixed the issue where the bottom product card content was getting cut off in the Lookbook section.",
+     "Fixed the search modal trigger issue on tablet and mobile devices, and improved its close behavior.",
+     "Resolved the unnecessary empty height issue in the Video section when both the video and video URL were empty.",
+     "Fixed a major issue where pagination appeared in the Logo List section even when there were no additional slides (Desktop Grid: 3).",
+     "Applied the Text and Icons color setting to the secondary menu when the header is transparent.",
+     "Fixed the issue where child menus were not displayed when the desktop logo position was set to Menu Bottom Logo Left.",
+     "Fixed design and functionality issues for blank and placeholder images in the Featured Blog section.",
+     "Enabled the Show Image Hover Overlay Effect global setting for the header and collection list.",
+     "Fixed the collection count alignment in search results.",
+     "Fixed the image border radius issue when the Slideshow content position is set to Next to Image on desktop.",
+     "Fixed the content clipping issue when the Slideshow Mobile Layout is set to Below Slide.",
+     "Resolved a major issue where blank spacing occasionally appeared in the Featured Collection slider.",
+     "Improved the design of the product card variant dropdown.",
+     "Fixed height-related issues in the Video section when using the Full Screen Height option, along with other minor UI and setting improvements.",
+     "Improved the UI and fixed layout issues when the Testimonial section displays two columns on mobile devices.",
+     "Fixed the issue where empty heading HTML was rendered even when the heading field was blank across all sections.",
+     "Fixed the Zoom in Scroll animation not working in the Image Banner section.",
+     "Fixed the color override issue when multiple Image Comparison sections were used on the same page.",
+     "Added a PhotoSwipe lightbox modal to the Featured Product section when the image zoom option is set to Lightbox, matching the Product page experience.",
+     "Fixed the issue where the selected List/Grid view changed after applying filters on the Collection page.",
+     "Fixed the rotated Next/Previous SVG icons on the Blog page.",
+     "Fixed various minor UI/UX and feature-related bugs across the theme.",
+     "Improved overall Lighthouse performance scores."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "lyra",
+  "version": "1.0.8",
+  "date": "2026-07-30",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new \"Number of Columns on Mobile\" setting in the Collection Tab section."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Improved overall theme performance.",
+     "Fixed an issue where the Newsletter Popup continued to appear after a successful email subscription.",
+     "Resolved a mobile layout issue in the Slideshow section when content was displayed beside the image.",
+     "Fixed the Testimonial with Image slider to correctly display and allow dragging through all testimonial blocks, including the third and subsequent items.",
+     "Resolved an issue where videos were not displayed when Autoplay was enabled in the Image with Text section.",
+     "Added Quick View support to the Collection Tabs section.",
+     "Fixed an issue where the product grid layout reset after applying collection filters, ensuring the selected grid view is retained.",
+     "Resolved various border radius and spacing inconsistencies across multiple sections.",
+     "Fixed an issue on the Collection Page where 3D product media was not functioning correctly in the product modal."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "poco",
+  "version": "1.0.5",
+  "date": "2026-07-29",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new Carousel Style option in the Related Products section on the product page. Available styles include None, Dots, and Arrows.",
+     "Added Enable Autoplay option for the Related Products carousel. When enabled, a new Autoplay Interval setting becomes available.",
+     "Added a new Card Color Scheme setting under Global Settings → Search Behavior → Articles.",
+     "Added a new Calendar icon option for the Date Icon in the Blog Posts section.",
+     "Added a new View All Button Position setting in the Offer Products section with Top and Bottom placement options.",
+     "Added Enable Sticky Filter option to the Product Grid section on the Collection page.",
+     "Added Enable Sticky Filter option to the Search Results section on the Search page."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Added hover color support to the Columns with Icons section for better UI consistency.",
+     "Refined the Cart Drawer button styling and made minor UI improvements.",
+     "Added the missing hover effect in the Header Localization modal.",
+     "Resolved the image cropping issue in the Featured Product section on real mobile devices.",
+     "Fixed the dropdown open/close animation in the Header right sidebar.",
+     "Resolved the page shrink issue when opening any modal or drawer across the theme.",
+     "Resolved the slider clipping issue in the Collection List section on the Collection page.",
+     "Fixed the animation delay when opening and closing the Header Localization modal.",
+     "Resolved the issue where the default search modal closed immediately after clicking.",
+     "Fixed the Blog style settings (Card, Standard, and Featured Image Height) not working under Global Settings.",
+     "Fixed the description overlap issue in the Columns with Icons section.",
+     "Fixed design and functionality issues in the Moving Images section when Enable Large Grid was enabled on mobile devices.",
+     "Resolved the issue where descriptions were not displayed in the Product with Banner section despite being added.",
+     "Improved the button and controller design for 3D product viewing.",
+     "Fixed the UI breaking issue when changing tab styles in the Tabbed Products section and optimized section loading performance.",
+     "Fixed the color scheme issue for Counter pagination in the Slideshow section.",
+     "Fixed border radius and button overlap issues in the Video section.",
+     "Improved the design for blog posts without featured images.",
+     "Fixed the issue where selected 3D products were not displayed in the Lookbook section.",
+     "Resolved the issue where product quantity could not be changed from the popup in the Product Gallery section.",
+     "Fixed the issue where selected products were not displayed correctly in the Offer Products section.",
+     "Fixed the global compare price color issue in the Testimonials section and resolved the content center alignment issue.",
+     "Fixed the missing payment icons in the Footer when the Information Bar was enabled on mobile devices.",
+     "Resolved the color scheme issue in the Variant Picker block on the Product page.",
+     "Fixed the toggle z-index issue on the Search page that caused overlapping elements.",
+     "Resolved the Show Content Background feature not working on mobile devices on the Password page.",
+     "Fixed an intermittent console error that occurred while using search.",
+     "Fixed various minor design and feature-related bugs throughout the theme.",
+     "Improved the overall Lighthouse Performance and Accessibility scores."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "koto",
+  "version": "2.0.8",
+  "date": "2026-07-28",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a default block and placeholder to the Tab Collection section.",
+     "Added a visible scrollbar for the Logo List section on mobile devices.",
+     "Added add to cart button show as icon in mobile."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed the popup not appearing after subscription.",
+     "Fixed an issue where the menu reopened unexpectedly while closing.",
+     "Improved spacing in the empty cart drawer.",
+     "Enhanced the progress bar with smoother animation.",
+     "Fixed page scrolling not being restored after closing the language/currency selector.",
+     "Improved the marquee to pause correctly on mouse hover.",
+     "Added hover effects to selected links, collection tabs, and the close button.",
+     "Improved the design of collection icons in the inline layout.",
+     "Fixed content spacing when changing pagination spacing.",
+     "Fixed product card variant alignment.",
+     "Fixed the scrollbar direction and improved scrollbar spacing on mobile devices for a better user experience.",
+     "Fixed 3D product images not displaying correctly in the Collage Banner and Comparison sections.",
+     "Fixed recently viewed products not displaying correctly.",
+     "Fixed the lightbox opening when clicking on videos or 3D product media.",
+     "Fixed filters remaining visible when no products match the selected filters.",
+     "Fixed the brief display of hidden content during page load.",
+     "Added smoother opening and closing animations for the Quick View modal.",
+     "Fixed the default search dropdown closing when clicking on empty space inside the dropdown.",
+     "Improved the persistence of the selected grid view after applying filters."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "viola",
+  "version": "2.0.9",
+  "date": "2026-07-21",
+  "sections": [
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Moved all Size Chart settings from the Quantity Block to the Variant Picker Block as per customer requirements.",
+     "Reordered the Slideshow Overlay settings by placing them below the image settings for better organization.",
+     "Fixed the Info Text display issue in the List Product layout.",
+     "Resolved an issue where the Newsletter Popup continued to appear even after a successful email subscription.",
+     "Fixed blank spacing in the Header Gallery when the second image was not available.",
+     "Hidden the price for Unavailable Variants across all product cards.",
+     "Improved the Collapse component with smoother expand/collapse animations.",
+     "Fixed various border radius and spacing inconsistencies across the theme.",
+     "Resolved the extra page scrolling issue in the Quick View modal.",
+     "Fixed the Countdown section background color issue on real devices and ensured images display correctly.",
+     "Updated the Full Width Header so that the Mega Menu also displays in full width."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "veena",
+  "version": "2.0.9",
+  "date": "2026-07-21",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a Copy Coupon Code feature, allowing customers to copy discount codes with a single click for a smoother shopping experience.",
+     "Added a Product Description and Payment Information block to the Featured Product section"
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Improved the smoothness of the sticky header while scrolling.",
+     "Improved button alignment and spacing across the theme for a cleaner appearance.",
+     "Standardized product price font sizes to maintain visual consistency.",
+     "Improved scrollbar spacing on mobile devices for a better user experience.",
+     "Fixed the fly-cart animation for products that do not have a featured image.",
+     "Added smoother opening and closing animations to the Quick View modal and filter drawer.",
+     "Added a background color when no image is assigned in the Collage section.",
+     "Resolved the issue where the search overlay remained visible after opening the cart drawer.",
+     "Improved the top and bottom spacing of the countdown timer in the cart drawer.",
+     "Fixed the placeholder display issue for products in the Lookbook section.",
+     "Optimized the size of icons and buttons on mobile devices for improved usability.",
+     "Applied general performance optimizations and minor UI refinements for a smoother user experience."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "flute",
+  "version": "1.0.6",
+  "date": "2026-07-21",
+  "sections": [
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed account page icon display issue.",
+     "Improved product option modal behavior and close interaction.",
+     "Removed unnecessary spacing from predictive search.",
+     "Fixed tab border and switching alignment issues.",
+     "Improved image showcase borders and typography across mobile and desktop.",
+     "Reduced unnecessary footer spacing.",
+     "Improved footer marquee loop animation blink issue.",
+     "Fixed product variant image blur on desktop devices.",
+     "Fixed mobile menu close interaction and prevented unwanted body flickering.",
+     "Improved newsletter popup close button visibility and styling.",
+     "Fixed newsletter popup appearing across unintended pages after subscribe.",
+     "Improved hover animation for icons.",
+     "Fixed marquee pause-on-hover functionality in cart drawer.",
+     "Improved product page collapse icons with smooth rotate animation.",
+     "Fixed product page background display issues on tablet devices.",
+     "Improved product description image sticky behavior."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "cello",
+  "version": "3.0.8",
+  "date": "2026-07-13",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a Size Chart option to the Variant Picker block in the Product Information section."
+    ]
+   },
+   {
+    "title": "Fixes and Other Improvements",
+    "items": [
+     "Improved menu container spacing and dropdown layouts for a more consistent navigation experience.",
+     "Optimized the mobile menu layout for items without images, ensuring better alignment and spacing.",
+     "Fixed the Sold Out badge color issue on menu cards and Added smooth transition effects to both menu icons.",
+     "Improved slider pagination visibility on smaller screen heights by keeping pagination within the visible viewport.",
+     "Enhanced the overall menu design with improved spacing, alignment, and icon visibility for items without images.",
+     "Fixed color scheme issues by improving arrow visibility in the outline style and resolving hover color inconsistencies in the solid style.",
+     "Improved responsive layouts across mobile and desktop, including spacing, typography, border radius, alignment, and full-width behavior for a more consistent UI.",
+     "Enhanced product media functionality by fixing image, video, 3D model, slider, stacked view, and variant switching issues across different layouts and devices.",
+     "Improved section customization by fixing full-width, color scheme, radius, spacing, and feature toggle behavior for consistent settings across all supported sections.",
+     "Refined product card and product page UI, including badge styling, label alignment, dropdown states, hover effects, and variant presentation.",
+     "Fixed various design and interaction issues, including filter drawer animations, touch interactions, hover states, and visual inconsistencies across components.",
+     "Standardized section controls and layouts by improving setting placement, responsive behavior, and overall design consistency throughout the theme."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "lyra",
+  "version": "1.0.7",
+  "date": "2026-07-10",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a Dynamic \"New\" Badge option in Theme Settings.",
+     "Added support for the Shopify Customer Account Menu.",
+     "Added full bleed option in collection list section.",
+     "Added custom font size with range in featured product title block.",
+     "Added a new Product Bundle with Discount section."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Improved Cart button spacing and alignment.",
+     "Fixed the Featured Product section:",
+     "Resolved the issue where the thumbnail carousel was not displaying on smaller media types when the product had 5 images.",
+     "Removed the unused Quantity block, as the quantity selector is already integrated with the Buy button.",
+     "Updated the Color Swatch documentation link.",
+     "Added a sold-out overlay (cross line) for black color variants when out of stock.",
+     "Fixed the Quick View image navigation on the Collection page, where navigation controls were not disabled after reaching the last product image.",
+     "Improved overall theme performance.",
+     "Fixed various spacing inconsistencies and minor UI/UX bugs across the theme.",
+     "Fixed sticky add to cart bar hide when footer visible on screen."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "poco",
+  "version": "1.0.4",
+  "date": "2026-07-06",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added discount information to the Cart Drawer.",
+     "Introduced a Dynamic \"New\" Badge that is automatically removed after the configured number of days.",
+     "Added an Extra Large heading size option for the Slideshow section.",
+     "Added a Cart Discount block on the Cart page.",
+     "Added Background Color and Text Color customization options for the discount offer block in the Slider with Banner section.",
+     "Added a Customer Menu option under Global Settings → Customer Account."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed client ticket issues and added image links to the Slideshow and Banner sections.",
+     "Resolved design issues when the variant option is disabled in infinite scroll.",
+     "Fixed page scrolling issue after closing the Footer Currency dropdown.",
+     "Updated Collection List titles from bold to a lighter font weight for improved readability.",
+     "Fixed movement issue in the Search movable content.",
+     "Resolved image blur issue in the Product Detail section.",
+     "Fixed image blur issue in the Moving Image section.",
+     "Improved overall store performance.",
+     "Fixed category-wise product search issue in the Filter Search functionality.",
+     "Fixed unintended text copying when clicking buttons in the Cart Drawer.",
+     "Reduced the Testimonial author image size for better visual balance.",
+     "Renamed the Woodmart preset to Elmora."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "koto",
+  "version": "2.0.7",
+  "date": "2026-07-03",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new \"Enable Banner\" setting for the default search offer banner under Global Settings > Search.",
+     "Added Offer detail in the Mega Menu collection with info Block.",
+     "Added an option to display an image with tab name in mega menu with tabs collections Block.",
+     "Added promotional badge in product information section.",
+     "Added Dynamic new badge in product cards."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed the issue where the header was shrinking when opening the search.",
+     "Fixed the UI issue where upsell product prices were center-aligned in the cart drawer.",
+     "Added a smooth rotation animation to the menu icon when opening the header menu and improved the overall UX.",
+     "Fixed the inconsistent mobile grid layout in the Related Products section and made the spacing consistent across all sections.",
+     "Fixed the left-side image zoom issue on hover and improved the smooth text animation in the Image Compare section.",
+     "Improved badge spacing on product cards for a cleaner and more consistent UI.",
+     "Fixed the featured product mobile slider arrow disable issue and improved link hover transitions.",
+     "Resolved various alignment and spacing issues across the theme for a more consistent layout.",
+     "Fixed the Recent blog image sizing issue on blog post page.",
+     "Applied general performance optimizations and minor UI refinements for a smoother user experience."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "viola",
+  "version": "2.0.8",
+  "date": "2026-06-23",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new \"Badge Type\" setting under Global Settings → Badges with the following options: Static – Displays a badge based on the assigned tag, Dynamic – Displays a badge for a specified number of days.",
+     "Added a new \"Collections with Banners\" block in the header.",
+     "Added a completely new \"Testimonial Showcase\" section."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed an issue where the header mega menu appeared smaller on 1199px screen widths and aligned the design within the container.",
+     "Resolved a UI issue in the Text with Icons section where separators were touching on tablet devices.",
+     "Fixed an issue in the footer localization dropdown where an extra border radius was being applied.",
+     "Fixed footer localization link color issues that affected readability.",
+     "Resolved inconsistent spacing in the Text with Icons section and standardized padding to match other sections.",
+     "Fixed a major mobile issue on the product page where thumbnail images could not be swiped through completely.",
+     "Improved the product page popup modal by properly centering it on the screen.",
+     "Fixed a design issue where tables inside product page popup modals were displayed at half width.",
+     "Added smooth animations to progress bars on product pages and product cards for a better user experience.",
+     "Added smooth transition effects to the free delivery progress bar in the cart drawer.",
+     "Improved the mobile experience of the Text with Icons section by implementing a partially visible slider layout.",
+     "Standardized spacing between slideshow content elements for a more consistent UI.",
+     "Fixed missing hover and cursor states on the delete icon in the Quick Order List section on the product page.",
+     "Unified overlay colors across popup modals and other site overlays for better visual consistency.",
+     "Added an overlay when opening the modal in the Pickup Availability block on the product page and improved the overall UI.",
+     "Updated the Recently Viewed section to match the design style of other horizontal cards.",
+     "Fixed a UX issue where the pointer cursor appeared on non-clickable scrolling bar elements.",
+     "Added smooth open and close animations to the header mega menu.",
+     "Fixed an issue where the Quick View modal opened instantly without animation and added smooth transition effects.",
+     "Resolved a major UI issue in the Image Gallery section where the grid layout broke on desktop when the slider was disabled and only two images were displayed.",
+     "Added transition effects to slideshow content when slides change.",
+     "Added a zoom effect on banner click interactions to improve user experience.",
+     "Improved the card design in the Countdown with Products section.",
+     "Fixed various minor bugs across the site.",
+     "Improved overall Lighthouse performance scores."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "flute",
+  "version": "1.0.5",
+  "date": "2026-06-19",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new section: Video with media.",
+     "Added 'Section heading highlight color', 'Section heading highlight font' and 'Disable highlight border' feature in the section components under theme settings.",
+     "Added 'Price color' and 'Recently added badge' related features in the card components under theme settings.",
+     "Added a 'Title Font Type' feature for collection cards and blog cards within the Card components section of Theme Settings.",
+     "Added an 'Enable to remove columns gap' feature in the card components under theme settings.",
+     "Added an 'Enable text middle for desktop' and 'Highlight text color' feature to slideshow blocks for improved content positioning.",
+     "Added text highlight animation and 'Highlight animation color' feature to the heading block in the rich text section.",
+     "Added video support and related customization options to Banner collection section blocks.",
+     "Added a 'Layout' feature Banner collection section.",
+     "Added text highlight animation, 'Highlight Animation Color' and 'Enable Bigger Countdown' option to the Content details block in the Image with text section.",
+     "Added a 'Heading' and 'Description' feature in the Image with text section.",
+     "Added video support and related customization options to Banner collection section blocks.",
+     "Added a 'scrollbar' related features in the Image with info section.",
+     "Added a 'Gift product' block to the Product information section in the product page.",
+     "Added a 'Show bottom border' feature in the header.",
+     "Added a 'Secondary menu' block in the header.",
+     "Added a 'Desktop column limit' feature to the Collection menu block in the gallery section.",
+     "Added an 'Enable inline pagination' feature in the Timeline section.",
+     "Added a 'Font Type' feature in the Sliding bar section.",
+     "Added a 'scrollbar' related features in the Image with info section.",
+     "Added an 'Enable product' and Marquee text related features to the Banner showcase section.",
+     "Added a 'Product' select feature to the block in the Banner collection section.",
+     "Added an 'Enable text over image', 'Enable arrow beside the title' and 'Enable product counter' features in the Collection list section.",
+     "Added a 'Font Type' feature in the Testimonial section.",
+     "Added a 'Display type' and 'Column display limit' feature in the Related products section.",
+     "Added a 'Shipping details' block to the Subtotal in the cart page."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Resolved some design and spacing related bugs across the entire theme.",
+     "Fixed the Sticky Add to Cart section not appearing on product templates other than the default product page template.",
+     "Corrected localization modal scrolling behavior.",
+     "Removed unnecessary top margin from the Banner showcase sectionImproved the blog page layout by optimizing the container width..",
+     "Made the footer logo clickable.",
+     "Improved the blog page layout by optimizing the container width.",
+     "Improved overall theme accessibility and Lighthouse performance scores."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "piano",
+  "version": "2.0.6",
+  "date": "2026-06-16",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a Global New Product Badge with configurable visibility options for 7, 14, and 30 days.",
+     "Added an Add-to-Cart animation effect with dedicated settings for the Featured Product section, Product Page, and Quick View.",
+     "Added new settings for the Collapsible Content section to hide toggle icons and customize image width.",
+     "Added an option to display the All Blog button at the bottom of the Blog section.",
+     "Added icon support and Quick View functionality to Complementary Products, along with design enhancements.",
+     "Added a SKU visibility setting in Theme Settings.",
+     "Added an Enable Loading Screen Background setting."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Improved overall theme performance and optimized frontend interactions.",
+     "Updated button icon sizes and refined hover effects.",
+     "Improved the search dropdown animation for a smoother user experience.",
+     "Added smooth open and close animations for accordions, cart notes, upsell sections, and the currency dropdown.",
+     "Enhanced the Lookbook design with centered titles, active states, highlighted hotspot indicators, and various UI improvements.",
+     "Added hover image effects to the Collapsible Content section.",
+     "Added a dedicated mobile image setting for the Navigation Banner.",
+     "Fixed blurry slideshow images on mobile devices.",
+     "Improved the placement and overall design of the Lookbook Quick View.",
+     "Added a scrollbar visibility setting for the Offer Banner.",
+     "Updated testimonial ratings to ensure all stars are displayed correctly.",
+     "Fixed slider and Collection List overlay settings.",
+     "Reduced the height of the Announcement Bar for a cleaner appearance.",
+     "Fixed the product media counter display issue on mobile devices.",
+     "Fixed blog card spacing issues on the search page for real devices.",
+     "Added an underline hover effect for footer links.",
+     "Fixed the default mobile grid filter issue on collection pages.",
+     "Fixed the page scroll issue after closing the footer localization dropdown.",
+     "Resolved console errors that occurred during multiple search attempts.",
+     "Fixed the search popup layout issue on Safari browsers.",
+     "Fixed the Back to Top button color issue on Safari browsers.",
+     "Fixed accordion border-radius styling issues.",
+     "Fixed Mega Menu container alignment with the header.",
+     "Resolved various spacing-related UI issues across the theme.",
+     "Fixed the price filter issue in Safari and Firefox browsers.",
+     "Optimized Home Page performance for improved Lighthouse scores."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "cello",
+  "version": "3.0.7",
+  "date": "2026-06-10",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new Badge Type option in the Badge settings under Global Settings.",
+     "Added a new New Badge Show Days option in the Badge settings under Global Settings.",
+     "Added a new Enable New Badge option in the Badge settings under Global Settings.",
+     "Added support for an additional image with all related features in the Mega Menu Submenu/Gallery Block.",
+     "Added a new Compare Product settings block under Global Settings.",
+     "Added a new option to Enable Compare in the Header settings.",
+     "Added a new Large Spacing option for the Image with Text section.",
+     "Added support for Icon Images in the Text with Icons section.",
+     "Added a new Enable Border option for the Image with Text and Rich Text sections.",
+     "Added a new Color Variant Position option for Product Cards under Global Settings.",
+     "Added a new Enable Custom Badge option for Product Cards under Global Settings.",
+     "Added support for Custom Background Color and Custom Text Color for badges under Global Settings.",
+     "Added a new Review Position setting in the Testimonials section.",
+     "Added a new option to Disable Badge Shadow under Global Settings."
+    ]
+   },
+   {
+    "title": "Fixes and Other Improvements",
+    "items": [
+     "Improved responsive spacing consistency throughout the theme.",
+     "Fixed button click functionality in applicable sections.",
+     "Fixed mobile banner visibility issues.",
+     "Fixed user icon transition and localization icon issues.",
+     "Improved overall tag display and spacing consistency.",
+     "Fixed close icon alignment and top spacing in the Quick View popup.",
+     "Removed unnecessary bottom margins from affected sections.",
+     "Fixed icon list alignment and view inconsistencies.",
+     "Corrected localization modal scrolling behavior.",
+     "Reduced unnecessary left spacing in mobile view.",
+     "Resolved mobile loader display issues in the Add to Cart button.",
+     "Corrected image sizing and spacing in live search results.",
+     "Improved header menu alignment and overall navigation structure.",
+     "Fixed header menu open state and icon styling issues.",
+     "Fixed blank space appearing on the right side of blog images.",
+     "Improved blog image rendering with proper 100% width support.",
+     "Updated the View All hover state with bold SVG styling.",
+     "Added smooth hover animations for SVG icons."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "veena",
+  "version": "2.0.8",
+  "date": "2026-05-28",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new Global Settings feature: \"Enable fly-to-cart animation\" in the cart drawer, with a celebratory confetti effect when the cart qualifies for free shipping to enhance user engagement.",
+     "Added a new Global Settings option: \"Enable drawer opening\" after the fly-to-cart animation, which lets you control whether the cart drawer opens automatically once the fly-to-cart animation completes.",
+     "Added a new \"Mobile content alignment\" feature in the Collage section. This helps improve banner responsiveness and content alignment on mobile devices.",
+     "Added a new \"Menu badge\" block in the Header section.",
+     "Added a new feature in the Subscribe Form Popup: \"Enable condition agree checkbox\". Users can now submit the form only after agreeing to the condition checkbox.",
+     "Added a new \"Condition text\" setting in the Subscribe Form Popup. This text will be displayed alongside the condition agree checkbox.",
+     "Added new badge types in Global Settings → Badges: \"Static\" and \"Dynamic\".",
+     "Added a new setting in Global Settings → Badges: \"New badge show days\". When the badge type is set to Dynamic, the \"New\" badge will be displayed for the specified number of days.",
+     "Added a new \"Mobile content alignment\" feature in the Media Promotion block of the Product Grid section on the Collection page.",
+     "Added a new \"Design type\" setting in the Variant Picker block under Product Information on the Product page, offering Classic (default variant design) and Animated (adds active variant animation for enhanced UX)."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Removed extra spacing in the default product search and improved overall design alignment.",
+     "Fixed the issue where the Photoswipe modal was not working after changing variants in the Quick View modal.",
+     "Resolved the UI overlap issue on the header quantity item icon.",
+     "Made the image sticky in the Collapsible Content section on responsive devices and improved UX.",
+     "Fixed the extra left-side spacing issue for images in the Quick View modal caused by inconsistent surrounding spacing.",
+     "Fixed the issue where the icon became bold on hover in the \"View Product Details\" button of the Featured Product section.",
+     "Fixed the incorrect image count issue in the Photoswipe modal within the Quick View modal.",
+     "Resolved the design break issue for metafield-based variant color swatches in the Featured Product section and improved UI alignment.",
+     "Added a hover effect to the share button on the Product page.",
+     "Removed extra top spacing and improved alignment in the Product with Offer Banner section.",
+     "Fixed the issue in the Slideshow section where text was hidden when only a single block was added.",
+     "Fixed the UX delay issue where the active border update was delayed after changing variants on the Product Card and Product Page.",
+     "Resolved a major issue where page scrolling stopped working after opening and closing the localization popup in the Footer.",
+     "Added inactive borders to product thumbnails on the Product page to improve UI clarity.",
+     "Fixed the newsletter popup error message alignment by displaying validation messages properly below the field.",
+     "Fixed the issue where the close icon was not visible in the newsletter popup on Safari mobile devices.",
+     "Fixed the issue where the Featured Product section was constrained inside the screen container and improved the UI.",
+     "Fixed the alignment issue in the description area of the Collection Banner section.",
+     "Added and translated missing language keys in all JSON files inside the locales folder.",
+     "Improved Lighthouse performance score."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "lyra",
+  "version": "1.0.6",
+  "date": "2026-05-13",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new menu style in the Header with a single banner block option.",
+     "Added a new \"Enable Full Screen Height\" feature in the Video with Text section.",
+     "Added a new Information block in the Image with Text section.",
+     "Added Heading and Description support for the Information block.",
+     "Added a brand-new Information section.",
+     "Added Image, Title, and Description support in the Feature Item block.",
+     "Added a new modern Effective Image Banner section.",
+     "Added complete Banner Info customization features with interactive effects in the Effective Banner section.",
+     "Added an active hover effect in the Timeline section.",
+     "Added a new Video Gallery section.",
+     "Added Video, Product, and Link type support in the Video Gallery section."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Improved Lighthouse Performance score by up to 5%.",
+     "Fixed missing scroll parallax effect animation in the Map section.",
+     "Corrected inconsistent hover colors in the Footer section.",
+     "Improved Collection Page filter container background handling for better layout consistency.",
+     "Updated Feature Page color theme settings for improved light mode appearance.",
+     "Fixed unwanted background visibility behind Header menu images.",
+     "Added smooth hover flip animation to Featured Products section.",
+     "Resolved mobile image width issue to ensure proper full-width responsiveness.",
+     "Fixed mobile marquee visibility issue where content disappeared after first scroll.",
+     "Corrected inconsistent product card gaps on devices with 767px resolution.",
+     "Fixed missing menu container issue in the Bonsai section.",
+     "Resolved mobile description text visibility issue in the Scroll Banner section.",
+     "Improved overall UI consistency across multiple sections.",
+     "Cleaned and optimized old conflicting code.",
+     "Enhanced responsive behavior for mobile devices.",
+     "Applied minor design refinements for better user experience."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "poco",
+  "version": "1.0.3",
+  "date": "2026-04-22",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Introduced a new Infinite Scroll pagination option in the Collection page product grid section.",
+     "Added new pagination options to the Search Results section on the search page, allowing users to choose between:'Pagination, Load More, Infinite Scroll' ."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed an issue where filters were not caching properly in Safari and Firefox browsers.",
+     "Resolved a bug where clicking on predictive search results sometimes failed to redirect to the product page.",
+     "Fixed a UI issue in the scrolling bar section where the \"Image with Text\" block displayed oversized images in Safari.",
+     "Fixed a bug where product variants were shown as unavailable (crossed out) even when they were available.",
+     "Improved header UX: the store selector now properly opens and closes within a drawer instead of closing abruptly.",
+     "Fixed an issue in the cart drawer where coupon codes were not copying on click.",
+     "Resolved a bug in the Featured Product section where selecting a collection caused the main product price to disappear or not update.",
+     "Standardized icon sizes in the mobile header for better UI consistency.",
+     "Aligned flag and text properly in the header localization dropdown.",
+     "Fixed double border issue in the video section button when a link was applied, and added animated link styling.",
+     "Resolved sticky image cut-off issue in the Image with Info section.",
+     "Added missing borders to the quantity selector on Product and Featured Product sections.",
+     "Fixed a Safari-specific UI issue where coupon code colors appeared incorrectly in the cart drawer."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "viola",
+  "version": "2.0.7",
+  "date": "2026-04-21",
+  "sections": [
+   {
+    "title": "Newly Introduced Functionality",
+    "items": [
+     "Added note text support in the contact form section settings.",
+     "Removed or commented unnecessary CSS from the contact form module to fix layout inconsistencies.",
+     "Fixed review image size by setting it to a static 80px and added two additional classes for better styling control.",
+     "Removed extra CSS affecting review images to ensure proper display."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Updated product badge text to use proper capitalization.",
+     "Fixed missing icons in sold-out products.",
+     "Resolved quick view visibility issue on desktop (was not appearing correctly at 991px breakpoint).",
+     "Adjusted product card layout to improve consistency across devices.",
+     "Fixed issue where default search did not scroll properly and forced full-height display.",
+     "Improved overall search behavior and layout responsiveness.",
+     "Fixed minor UI issue where the cart icon was slightly cut off due to 1px padding on the last slide.",
+     "Adjusted spacing to ensure proper alignment on mobile devices.",
+     "Fixed product description comparison where the title appeared 2px larger than expected.",
+     "Fixed button alignment in list view (moved correctly to the right side).",
+     "Fixed cart drawer navigation issue where the right side was not disabling correctly and shifting left.",
+     "Reduced success message font size for better UI consistency."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "cello",
+  "version": "3.0.6",
+  "date": "2026-04-21",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a 'Mega menu with tab' blocks in the header.",
+     "Added image position feature to the 'Mega menu single banner' in the header.",
+     "Added a 'Show image' feature for all images in the Mega Menu Submenu/gallery block in the header.",
+     "Added 'Thumbnail left carousel' and 'Thumbnail right carousel' options to the desktop layout feature in the product page."
+    ]
+   },
+   {
+    "title": "Fixes and Other Improvements",
+    "items": [
+     "Improved the header mega menu single banner block design.",
+     "Extended menu badge support to child and grandchild menu labels in the header.",
+     "Resolved price filtering issue on collection page for Safari and Firefox browsers.",
+     "Resolved size chart popup opening issue in Quick View modal.",
+     "Resolved missing complementary product image issue in desktop layout with 'Thumbnail carousel' in product page.",
+     "Fixed overlapping issue of collection titles in the search modal.",
+     "Resolved text overlap issue in the currency selector.",
+     "Enhanced the quick view modal with responsive spacing adjustments.",
+     "Fixed border-radius issue on quantity button hover in the 'Quick order list' section on the product page.",
+     "Resolved inconsistent price sizing in product cards across various areas.",
+     "Fixed lightbox image zoom not working when media is positioned on the right side in the product page.",
+     "Resolved visibility issue of slider navigation and counter in the mobile 2-column layout on the product page.",
+     "Resolved active tab issue in the 'Product tab' section on the product page.",
+     "Improved overall theme consistency by fixing spacing, alignment and UI/UX related issues."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "veena",
+  "version": "2.0.7",
+  "date": "2026-04-17",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new feature to control header icon size in the header.",
+     "Added a new option for desktop logo positioning, allowing the logo to be centered with the menu aligned to the left.",
+     "Added a new feature to control content position in the collection list section.",
+     "Added a new option to enable or disable media visibility \"Enable media\" in the collage section.",
+     "Added a new option to enable or disable media visibility \"Enable media\" in the image banner section.",
+     "Added a new \"Three-quarter width\" option for image width in the multicolumn section.",
+     "Added a new feature to control heading size in the multicolumn section.",
+     "Added a custom font feature for the collage, image banner, and multicolumn sections.",
+     "Added a new feature to control timer tile size in the image banner section.",
+     "Added a new pills section.",
+     "Added a new feature to enable swipe functionality on mobile in the image banner section.",
+     "Added a new feature to control the position of slider arrows in the image banner section.",
+     "Added a new swatches source feature in the featured product section."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Removed unnecessary blank div elements to improve performance.",
+     "Improved the color swatch UI by removing extra borders.",
+     "Improved the blog sidebar design by fixing UI inconsistencies.",
+     "Made the side image sticky in the collapsible content section.",
+     "Fixed the button wrapping issue in the newsletter popup.",
+     "Reduced webpage blinking when opening the search dropdown.",
+     "Applied consistent UI/UX improvements across the theme for a better user experience.",
+     "Fixed the content cutoff issue in the image banner section.",
+     "Improved overall theme performance by approximately 7%."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "koto",
+  "version": "2.0.6",
+  "date": "2026-04-17",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new \"Image Size\" setting in the Collections Icon section.",
+     "Added a new \"Remove Image Radius\" setting in the Collections Icon section.",
+     "Introduced \"Enable Section Bottom Shadow\" in the Collections Icon section to enhance UI appearance.",
+     "Added a \"Banner Video\" feature in the Collage Banner section blocks, allowing autoplay video display alongside banners.",
+     "Added \"Show Quick View on Hover\" in Global Product Card settings for a cleaner UI experience.",
+     "Introduced \"Product Promo Text\" in Global Product Card settings with a scrolling bar for promotional text using metafields.",
+     "Added \"Products on First Block\" in the Collage Banner section, allowing up to 2 products with hover tooltips to improve UI/UX.",
+     "Added \"Enable Product\" option in the Testimonial section to toggle product visibility.",
+     "Introduced \"Layout\" option in the Testimonial section with Wide and Container styles.",
+     "Added \"Extra Small\" heading size option in the Single Banner section.",
+     "Added a new \"Timer\" block in the Single Banner section to display offer countdowns.",
+     "Introduced a brand-new Image Comparison section for before/after image comparison.",
+     "Added a new \"Menu Badge\" block in the Header to highlight menu items.",
+     "Introduced a new \"Tab Collection\" section to display products from multiple categories in tabs.",
+     "Added \"Mobile Content Position\" setting in Collage Banner blocks for better text alignment on mobile devices.",
+     "Updated Content Position in the Gallery with Text Overlay section, allowing placement anywhere instead of just left/center/right.",
+     "Added new icons with text blocks in the Featured Product section for Charger, Battery, Protection, Compact Design, and Multi-Device support.",
+     "Added new icons in the Collections Icon section: Laptop, Mobile, Headphones, Speakers, Camera, Accessories, Game, and Pen Drive."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed image zoom width stretching issue in Quick View.",
+     "Made images sticky in the Collapsible Content with Image section for improved UX.",
+     "Standardized card heights in the Text with Icons section.",
+     "Added missing animation to blog category tags in the sidebar on scroll.",
+     "Fixed border radius issue in the Logo List section to match image proportions.",
+     "Fixed video sizing issue in the Video section when hosted video width was small; now properly covers for better UX.",
+     "Fixed blank banner spacing issue in the Category Products section.",
+     "Added underline effect on menu hover in the Header for improved UX.",
+     "Fixed autoplay issue in the Video section.",
+     "Corrected spelling mistake in span tag for active menu in the Header and improved HTML structure.",
+     "Resolved minor spacing, animation, and overall UI issues across the site.",
+     "Enhanced the website's Lighthouse performance score."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "flute",
+  "version": "1.0.4",
+  "date": "2026-03-26",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new feature to control the slide pagination position on mobile devices in the Slideshow section.",
+     "Added a new caption feature in the Banner Showcase section.",
+     "Added support for caption icons in the Banner Showcase section.",
+     "Added a new option to control product positioning in the Testimonials section.",
+     "Added new global settings to customize the product card title font style."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Improved product card spacing for better UI/UX.",
+     "Reduced the product card price font size for a cleaner and more balanced appearance.",
+     "Removed extra spacing from the Collection List section when no heading is present.",
+     "Fixed the border radius issue in the Collection List section.",
+     "Improved spacing for product thumbnail navigation arrows on the product page (mobile devices).",
+     "Enhanced the footer newsletter input UI/UX."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "piano",
+  "version": "2.0.5",
+  "date": "2026-03-17",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new section: Navigation banner",
+     "Added a 'Show image' feature for all images in the Mega Menu Submenu/Gallery block in the header.",
+     "Added a 'Make section full width' feature to the Image with text section.",
+     "Added a 'Content Spacing' feature to the Image with text section.",
+     "Added a 'heading size' customization feature to the row block in the multistore section.",
+     "Added an 'Open collapsible row' feature to the collapsible tab block in the Featured product section."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Added effects to both the image and content in the Slideshow section.",
+     "Added animation to button icons throughout the entire theme.",
+     "Resolved some minor spacing related bugs across the entire theme.",
+     "Fixed the issue where the URL was not updating correctly for color swatch variants in combined products.",
+     "Fixed the issue where the 'Text transform' feature in the product card was not working properly.",
+     "Placed the pagination at the center on mobile devices in the slideshow.",
+     "Adjusted the Logo List section to display correctly within the page width.",
+     "Fixed the padding feature in the Text with icons section so the spacing displays properly.",
+     "Fixed the color issue of the hamburger icon on mobile devices in the transparent header.",
+     "Fixed the issue where the cross sign was not appearing on sold-out color swatch variants.",
+     "Resolved the issue with incorrect mobile positioning of images in the Lookbook section."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "lyra",
+  "version": "1.0.5",
+  "date": "2026-03-17",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new \"Enable card heading text bold\" option in Global Settings -> Product Cards.",
+     "Added a new \"Image\" feature in the Testimonial with Product section to display an image in the background.",
+     "Added a new \"Image Overlay Opacity\" setting in the Testimonial with Product section to control the overlay opacity on the image.",
+     "Added a \"Show Quote Icon\" option in the Testimonial with Product section. Enabling it will display a quote icon.",
+     "Added a \"Show Blur Effect\" option in Testimonial with Product cards. Enabling it will apply a blur glass effect to the card.",
+     "Added a new \"Show Vendor\" setting in Testimonial with Product, allowing you to enable or disable the vendor display.",
+     "Added a \"Full Screen Height\" option to Slide Height in the Slideshow section, allowing the slider to fit the full screen."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed a design break issue in the Header when the Mega Menu was disabled.",
+     "Fixed an issue in Product Cards where images were not changing correctly on the product page in combined listings when variants were disabled and color swatches were enabled.",
+     "Fixed an alignment issue in the Product Contact Popup Modal.",
+     "Removed extra bottom spacing in the Gift Popup on the product page.",
+     "Added clickable phone and email links in the Contact Form, allowing users to directly call or send an email.",
+     "Fixed a UI issue where extra scrolling appeared in collections inside the search bar.",
+     "Fixed an issue where mobile spacing was calculated differently in some sections.",
+     "Fixed a UI issue in the Gallery section where videos appeared smaller; videos now properly cover the container.",
+     "Removed border radius in the Video with Text section when the container is set to Full Screen.",
+     "Added border radius support in the Multi Location section.",
+     "Resolved an issue where the header menu sometimes remained open on hover.",
+     "Improved the site's Accessibility and Lighthouse scores."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "viola",
+  "version": "2.0.6",
+  "date": "2026-03-13",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new feature to display review images in the Multi Info with Image section.",
+     "Added a new feature to show Quantity on product cards in the global settings.",
+     "Added a new Quick Add feature for product cards in the global settings.",
+     "Added a new option to make the Logo Bar section full width.",
+     "Added new fields including radio buttons, select options, and checkboxes in the Contact Form section.",
+     "Added a new option to set a background color for the Contact Form section.",
+     "Added a new feature to control the side panel position in the Contact Form section.",
+     "Added a new option to select the side panel type (Map or Contact Details) in the Contact Form section.",
+     "Added several additional required settings and improvements for the Contact Form section details."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Improved the Image Gallery block in the header.",
+     "Updated the font family hierarchy for mega menu headings.",
+     "Adjusted spacing in the default search component.",
+     "Fixed an issue where the Quick View popup was not scrollable on mobile devices.",
+     "Fixed a button border cutting issue in the Image with Text section.",
+     "Adjusted and optimized the icon size in the header for mobile devices.",
+     "Added border radius styling for the country and language localization selector in the footer."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "poco",
+  "version": "1.0.2",
+  "date": "2026-03-10",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Important: Added new preset: Woodmart (Furniture).",
+     "Added a full-width layout option for the header.",
+     "Added a video option in the slideshow with banner, allowing videos to be used in each block.",
+     "Added an \"Enable Banner\" option in the slideshow with banner section.",
+     "Added layout options in the collection list section.",
+     "Added a text design type option in the collection list section.",
+     "Added a \"Shine\" option for the separator between text in the scrolling bar section.",
+     "Added a text design type option in the featured collection section.",
+     "Added an \"Enable Newsletter Signup\" option in the footer.",
+     "Added a new section called \"Image with Product Info\" on the product page for displaying product information."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed the product banner cropping issue in the product with banner section.",
+     "Fixed the Add to Cart (ATC) button cart icon alignment issue.",
+     "Fixed the cart drawer offer code copy issue that occurred in some browsers.",
+     "Fixed font weight related issues across the entire theme.",
+     "Improved the UI/UX throughout the theme.",
+     "Improved Lighthouse accessibility performance for the theme."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "cello",
+  "version": "3.0.5",
+  "date": "2026-03-05",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a collection image position option in the Collection List section.",
+     "Added an enable border option for the Icon with Text block on the product detail page (PDP)."
+    ]
+   },
+   {
+    "title": "Fixes and Other Improvements",
+    "items": [
+     "Fixed the single banner color issue in the header mega menu when the transparent header is enabled.",
+     "Fixed the double icon display issue in the collapsible controller on the PDP when the CollapsibleContent section is added.",
+     "Added a link hover color effect across the entire theme.",
+     "Improved the transition animation on the Quick View popup Add to Cart button.",
+     "Fixed the border cut issue on the PDP when viewed on mobile devices.",
+     "Improved product image clarity on the cart page.",
+     "Fixed the text color visibility issue when focusing on the search input in the default search dropdown.",
+     "Fixed the View Product Details icon hover color issue.",
+     "Fixed the lookbook dot overlap issue in the Lookbook section.",
+     "Fixed the product card cut issue in the Lookbook section on mobile devices.",
+     "Fixed the Collection List section visibility issue when content is placed on the image.",
+     "Fixed the Default Collections link not being clickable issue.",
+     "Improved the collection page UI when no products are available in a collection.",
+     "Fixed the slider arrow visibility issue in the Collection List section when the section title is not added."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "koto",
+  "version": "2.0.5",
+  "date": "2026-03-03",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added \"Enable truncated product title\" in product cards, as requested by the client.",
+     "Added \"None\" option under \"Show discount as\" in badge settings."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Improved the UI of the success message in the newsletter section.",
+     "Resolved the issue where bottom pagination was not disabling in vertical thumbnails onthe product page and quick view.",
+     "Fixed a UI issue where a 1px spacing appeared on button hover.",
+     "Updated icons in the Icon with Text section to use consistent stroke styles for a cleaner UI.",
+     "Optimized the Video section by modifying the JavaScript to make it load lighter and faster.",
+     "Added new sections and a \"Visible If\" option in global settings according to the latest Shopifyupdates, reducing client confusion while using settings.",
+     "Fixed an issue where the Size Chart modal remained open on the product page even when Quickviewwas disabled in global settings.",
+     "Fixed missing translations across all languages in the theme."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "veena",
+  "version": "2.0.6",
+  "date": "2026-03-02",
+  "sections": [
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed minor spacing and design related bugs across the entire theme.",
+     "Reduced the font size of subcategories in the collection page filter.",
+     "Fixed an issue where adding a YouTube video in the Video section was affecting Lighthouse performance."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "flute",
+  "version": "1.0.3",
+  "date": "2026-02-27",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added new presets: Glaze(Beauty).",
+     "Added a new section: Image banner.",
+     "Added a new section: Results showcase.",
+     "Added a new section: Image with info.",
+     "Added a new section: Image comparison.",
+     "Added the description feature in most sections and in some sections, we have also added the heading feature.",
+     "Added heading position feature in the Featured Collection section.",
+     "Added 'Select sub collections' feature in the Collection Banner section block.",
+     "Added 'hover image' feature inside the text block in the Sliding Bar section.",
+     "Added 'Separator between text', 'Enable hover image', and 'Enable secondary background'  features in the Sliding Bar section.",
+     "Added some design-related features for 'Countdown' and 'Discount coupon' in the Content  Details block of the Image with Text section.",
+     "Added 'Body background color' feature in the Colors under Theme settings.",
+     "Added 'Body background color' feature in the Colors under Theme settings.",
+     "Added 'Button style' feature in the Slider Button under Theme Settings.",
+     "Added 'Enable to increase color swatch size on desktop' and 'Swatch Variant Options' features for swatches in Card Components under Theme Settings."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Resolved the button shrink issue on input focus in the footer.",
+     "Made the 'Slide placement' functionality work on mobile as well in the Slideshow section.",
+     "Modified feature: In Theme Settings under Section Components, in \"Heading style: Highlight text\", words between double slashes (//) will be highlighted instead of single slash (/).",
+     "Adjusted spacing to better match the UI in responsive media for the Timeline section.",
+     "Fixed loader visibility issues on buttons across the entire theme.",
+     "Enhanced language support for better localization and translations.",
+     "Fixed an issue where badges were not updating on variant change in the Combined Product.",
+     "Fixed an issue where the main image loaded before the first available variant image on page refresh in the product card media.",
+     "Fixed an issue where adding a YouTube video in the Video section was affecting Lighthouse performance."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "poco",
+  "version": "1.0.1",
+  "date": "2026-02-10",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added an \"Enable Blur Effect\" option in Global Settings → Advanced → Carousels."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed an issue where the Quick View icon overlapped with the loader, improving Quick View load behavior.",
+     "Resolved a problem in the cart drawer where coupon codes could not be copied correctly.",
+     "Fixed the newsletter popup border being cut off, resulting in a cleaner UI.",
+     "Improved collection main banner visibility on mobile devices.",
+     "Fixed an issue where closing the newsletter popup caused the page to scroll to the top.",
+     "Resolved the double border issue in List View and Gallery View on the collection page.",
+     "Improved overall theme performance by approximately 7%.",
+     "Enhanced language support for better localization and translations."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "piano",
+  "version": "2.0.4",
+  "date": "2026-02-10",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added an 'Enable to hide content on mobile' feature in the Video section.",
+     "Modified the 'Desktop columns per row' functionality and increase range number in Multicolumn section.",
+     "Added 'Slider effect' feature in the Slideshow section."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Resolved some design and spacing related bugs across the entire theme.",
+     "Fixed border radius issue in video section.",
+     "Make the image sticky within the Collapsible Content section.",
+     "Resolved the gap issue in product cards inside the search modal.",
+     "Resolved swiper issue in the Blog posts section.",
+     "Fixed issue where the loader on the action button in product cards was not visible.",
+     "Fixed the issue where slideshow dots were overlapping with the header.",
+     "Added body overlay when the search modal opens on the search page.",
+     "Fixed the horizontal scroll issue in the zoom modal of the Featured Product section.",
+     "Improved overall theme performance."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "lyra",
+  "version": "1.0.4",
+  "date": "2026-02-04",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added margin top and bottom settings to the Image with Product Info section."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed an issue where variant images were not displaying correctly on variant pills when the variant image option was enabled on the product page.",
+     "Fixed a blinking issue that occurred when clicking on a collection in the Banner Collection section.",
+     "Fixed inconsistent section spacing on responsive devices across the entire theme.",
+     "Fixed a text overlap issue in the header on the Video with Text section.",
+     "Fixed a double scroll issue in the search dropdown.",
+     "Removed the cursor pointer from the scrolling bar to improve user experience.",
+     "Removed the variant selection dropdown from the sticky cart bar when the product has only the default variant.",
+     "Improved overall theme performance by approximately 10%.",
+     "Enhanced language support for better localization and translations."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "viola",
+  "version": "2.0.5",
+  "date": "2026-02-02",
+  "sections": [
+   {
+    "title": "Newly Introduced Functionality",
+    "items": [
+     "Added an option to enable or disable the review section within the Multi Info with Image section.",
+     "Added all slider-related settings to the Image Gallery section, consistent with slider",
+     "settings available in other sections."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Fixed console errors related to slider functionality.",
+     "Adjusted spacing in the Collection List section to align with the theme's responsive design.",
+     "Fixed an issue where the Quick View popup was scrolling along with the page scroll.",
+     "Fixed blog date alignment with the icon in the Header Mega Menu.",
+     "Resolved spacing-related issues in the Newsletter Popup.",
+     "Improved the badge UI in the mobile menu.",
+     "Adjusted spacing to better match the UI in responsive media for the Lookbook section.",
+     "Fixed loader visibility issues on buttons across the entire theme.",
+     "Enhanced language support for better localization and translations.",
+     "Improved overall theme performance by approximately 5%."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "veena",
+  "version": "2.0.5",
+  "date": "2026-01-27",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added 'Show scrolling bar on top', 'Show transparent background', 'Desktop font size' and 'Color scheme' feature for the scrolling bar in the Slideshow section.",
+     "Added a 'Enable top border' and 'Enable bottom border' feature in the Scrolling bar section.",
+     "Added a 'Icon image width' feature in the Text with icons section.",
+     "Added 'Reduce button font size' feature in the buttons under Theme settings.",
+     "Added 'Reduce product title font size on desktop' and 'Reduce product price font size on desktop' feature in the product cards under Theme settings.",
+     "Modified the 'Banner height' functionality and added an additional option to the Image banner section.",
+     "Modified the 'Mobile content position' functionality and added an additional option to the Image banner section.",
+     "Added a 'Number of columns' feature for mobile view in the Logo list section.",
+     "Added an 'Uppercase filter headings' feature for filters on the Collection and Search page.",
+     "Added a 'Show product pagination' feature inside the text block on the Product page.",
+     "Added a 'Swatches source' feature inside the Variant picker block on the Product page.",
+     "Added a 'Popup title', 'Image' and 'Image link' feature inside the Pop-up block on the Product page."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "make smooth hover effect in the header menu label.",
+     "Resolved some design and spacing related bugs across the entire theme.",
+     "Fixed border radius issue in Pop-up on the Product page.",
+     "Resolved the active variant border issue on the product card.",
+     "Some language translation issues have been fixed.",
+     "Apply smooth load effect to images and content in the 'slideshow' section.",
+     "Added smooth load effect to 'Image Banner' and 'Lookbook' section images.",
+     "Resolved a quick look issue where the bottom 'View Product Details' was getting cut off.",
+     "Made the 'Content Position' functionality work on mobile as well in the Slideshow section.",
+     "Made the 'Show submenu in dropdown format' functionality work for Categories Tiles menu as well in the Header section."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "cello",
+  "version": "3.0.4",
+  "date": "2026-01-21",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added a new Menu Position option for desktop, allowing feature for menu position moveable in header.",
+     "Introduced a new Account Text option in the header account settings.",
+     "Added a new Search Display Option for the header.",
+     "Introduced a Transparent Logo feature in the global settings.",
+     "Added a new Cart Text option under Cart Icon Settings in the global settings.",
+     "Added a new global setting to control Card Title Font Size on product cards.",
+     "Added a new global setting to control Card Price Font Size on product cards.",
+     "Introduced a new Quick Button Desktop Style option in the global product card settings.",
+     "Added a new Quick View Button Style option in the global product card settings.",
+     "Added a new Fit to Screen option under Slide Height in the slideshow section.",
+     "Introduced a new Grid Style option in the collection list section.",
+     "Added support for Video Upload in the image banner section.",
+     "Added a new Enable Side Space option in the image banner section.",
+     "Introduced a new Offer Section to showcase and reveal special offers on the website.",
+     "Added a new Enable Full Width Layout option for the product page."
+    ]
+   },
+   {
+    "title": "Fixes and Other Improvements",
+    "items": [
+     "Fixed a loader visibility issue in product cards.",
+     "Fixed text alignment issues in cart drawer upsell products.",
+     "Fixed marquee popup stopping when hovered.",
+     "Fixed transparent header color issues while scrolling.",
+     "Fixed header menu dropdown icon size inconsistencies.",
+     "Fixed spacing issues in collection card content.",
+     "Fixed quick view button positioning issues in product cards.",
+     "Fixed visibility and overlapping issues with the New badge in product cards.",
+     "Fixed an issue where video media was displayed twice in the quick view.",
+     "Fixed footer console errors related to localization.",
+     "Improved overall performance and accessibility."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "poco",
+  "version": "1.0.0",
+  "date": "2026-01-10",
+  "sections": []
+ },
+ {
+  "theme": "flute",
+  "version": "1.0.2",
+  "date": "2026-01-08",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added new presets: Pretiosa(Bags).",
+     "Added a new section: Timeline.",
+     "Added a new section: Gallery.",
+     "Added an \"Enable Letter Spacing\" setting for section titles in Theme Settings.",
+     "Added an \"Enable curtain slide in grid\" setting for slide content in slideshow section.",
+     "Added a \"Remove Border\" option for product card borders in Theme Settings and Related products section.",
+     "Added a \"Wide\" layout option to the Image with Text section.",
+     "Added an \"Image with Text\" block to the Sliding Bar section.",
+     "Added a \"Control Image Opacity\" feature to the Image block in the Image with Text section.",
+     "Added a \"Show Pickup Availability\" feature to the Buy Button block on the Product Page.",
+     "Added \"Image\" and \"Link\" features to the Pop-up block on the Product Page.",
+     "Added an \"Enable Add to Cart Button\" feature to the Product Menu block in the Header.",
+     "Added the \"Mobile Menu Width\" option under the Logo section in Theme Settings."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Corrected spacing and design bugs in the theme.",
+     "Fixed button hover color issue for Add-ons products in the Cart Drawer.",
+     "Resolved the issue where the default search was getting hidden in predictive search.",
+     "Resolved the issue in the \"social media list\" section by removing the dependency on",
+     "image links and fixing the marquee."
+    ]
+   }
+  ]
+ },
+ {
+  "theme": "koto",
+  "version": "2.0.4",
+  "date": "2026-01-06",
+  "sections": [
+   {
+    "title": "Added",
+    "items": [
+     "Added new presets: Carnival(Kids).",
+     "Added a new section: Banner with collection.",
+     "Added a new section: background shape.",
+     "Added \"Border color\" setting for Topbar in the header.",
+     "Added an \"All headings size\" option for \"Mega menu collection with info\" block in The header.",
+     "Added a \"Layout\" feature to the Collection list section.",
+     "Added an \"Image\" and \"Collection Buttons\" block to the Rich text section.",
+     "Added the \"Background image\", \"Enable top border\", \"Enable bottom border\" and \"Border color\"",
+     "feature to the Rich text section.",
+     "Added a \"Enable stylish button\" and \"Stylish button shadow color\" option under the Buttons",
+     "section in Theme Settings."
+    ]
+   },
+   {
+    "title": "Fixes and other improvements",
+    "items": [
+     "Corrected spacing and design bugs in the theme.",
+     "Fixed the border radius issue in the entire theme card.",
+     "Resolved the issue where predictive search was not closing properly.",
+     "Improved the theme performance."
+    ]
+   }
+  ]
+ }
+]

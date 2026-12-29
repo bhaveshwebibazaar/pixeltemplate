@@ -1,0 +1,141 @@
+{
+  "contact": {
+    "email": "help@webibazaar.com",
+    "phone": "+91 96874 97874",
+    "whatsappMessage": "Hi Pixel Template, I have a question about your Shopify themes.",
+    "address": [
+      "403, Amora Arcade, Near Mouni International School",
+      "Mota Varachha, Surat, Gujarat 394105, India"
+    ],
+    "mapSearch": "Amora Arcade, Mota Varachha, Surat, Gujarat 394105, India"
+  },
+  "announcement": {
+    "text": "🏷️ Explore 9 premium Pixel Template Shopify themes – Tenor, Poco, Flute & more",
+    "button": "See details",
+    "link": "https://themes.shopify.com/designers/webibazaar"
+  },
+  "popup": {
+    "enabled": true,
+    "delaySeconds": 4,
+    "title": "Buy a theme.",
+    "titleAccent": "Get 3 perks free.",
+    "label": "Included free",
+    "button": "Claim after purchase",
+    "themesLink": "Choose your theme first"
+  },
+  "footer": {
+    "title": "Pixel Template",
+    "lead": "Premium Shopify Themes",
+    "text": "Your Globally Trusted Partner for All-in-One eCommerce Solutions.",
+    "copyright": "© Copyright Pixel Template 2026. All Rights Reserved",
+    "social": [
+      {
+        "label": "Instagram",
+        "href": "#"
+      },
+      {
+        "label": "Facebook",
+        "href": "#"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "#"
+      },
+      {
+        "label": "YouTube",
+        "href": "https://www.youtube.com/@webibazaartemplates5966"
+      }
+    ],
+    "columns": [
+      {
+        "groups": [
+          {
+            "title": "Shopify Themes",
+            "links": [
+              {
+                "label": "Tenor Theme",
+                "to": "/themes/tenor"
+              },
+              {
+                "label": "Poco Theme",
+                "href": "https://themes.shopify.com/themes/poco/presets/poco"
+              },
+              {
+                "label": "All Themes",
+                "href": "https://themes.shopify.com/designers/webibazaar"
+              },
+              {
+                "label": "Document",
+                "href": "#"
+              }
+            ]
+          },
+          {
+            "title": "Theme Policy",
+            "links": [
+              {
+                "label": "Support Policy",
+                "to": "/support-policy"
+              },
+              {
+                "label": "Refund Policy",
+                "to": "/refund-policy"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "split": true,
+        "groups": [
+          {
+            "title": "Services",
+            "links": [
+              {
+                "label": "Customization service",
+                "to": "/services"
+              },
+              {
+                "label": "Store Design & Setup",
+                "to": "/theme-setup-design"
+              },
+              {
+                "label": "Free Perks Hub",
+                "to": "/free-perks"
+              },
+              {
+                "label": "Buy More Pay Less",
+                "to": "/buy-more-pay-less"
+              },
+              {
+                "label": "Store Migration",
+                "to": "/services"
+              }
+            ]
+          },
+          {
+            "title": "Resources",
+            "links": [
+              {
+                "label": "About us",
+                "to": "/about"
+              },
+              {
+                "label": "Our work",
+                "to": "/showcase"
+              },
+              {
+                "label": "Blog",
+                "to": "/blog"
+              },
+              {
+                "label": "Affiliate Program",
+                "to": "/affiliate"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

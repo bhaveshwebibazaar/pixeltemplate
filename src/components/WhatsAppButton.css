@@ -1,0 +1,32 @@
+/* Floating WhatsApp button. Sits above the Zoho chat button (its position is in BackToTop.css);
+   the gap leaves room for the seasonal figure Zoho puts on top of its button. */
+.wab {
+  position: fixed;
+  right: 28px;
+  bottom: 262px;
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #ffffff;
+  box-shadow: 0 12px 26px -12px rgba(0, 0, 0, .45);
+  transition: transform .25s, background .25s, opacity .25s, visibility .25s;
+}
+.wab svg { width: 31px; height: 31px; fill: currentColor; }
+.wab:hover { background: #1ebe5a; color: #ffffff; transform: translateY(-3px); }
+.wab:focus-visible { outline: 2px solid #0b0b0d; outline-offset: 3px; }
+
+/* live chat open: step aside for its window */
+body:has(#zsiq_float.zsiq-toggle) .wab { opacity: 0; visibility: hidden; }
+
+@media (max-width: 640px) {
+  .wab { right: 17px; bottom: 161px; width: 44px; height: 44px; }
+  .wab svg { width: 25px; height: 25px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wab { transition: none; }
+  .wab:hover { transform: none; }
+}

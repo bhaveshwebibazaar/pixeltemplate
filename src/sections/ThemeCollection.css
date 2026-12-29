@@ -1,0 +1,876 @@
+/* Premium Shopify Themes – tabbed showcase. Every selector is scoped to .tsc. */
+
+.tsc {
+  --tsc-accent: var(--primary);
+  --tsc-accent-dk: var(--primary-dk);
+  --tsc-accent-soft: var(--primary-soft);
+  --tsc-ring: var(--primary-ring);
+  --tsc-border: #e7e7ec;
+  --tsc-pan: 4.5s; /* time to scroll one long screenshot, then the next preset shows */
+  background: #fff;
+  padding: var(--sp-2xl) 0 88px;
+}
+
+.tsc .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ── Header ───────────────────────────── */
+.tsc-header { margin-bottom: 44px; }
+
+/* ── Layout ───────────────────────────── */
+.tsc-body {
+  display: grid;
+  grid-template-columns: minmax(230px, 290px) minmax(0, 1fr);
+  gap: 24px;
+  align-items: stretch; /* card and tab column share one height */
+}
+
+/* ── Tabs ─────────────────────────────── */
+/* The tab list sticks below the header while the theme card scrolls past,
+   and is released when the card's bottom reaches the list's bottom. */
+.tsc-tabs {
+  position: sticky;
+  top: 104px; /* 80px header + 24px breathing room */
+  align-self: start;
+  display: grid;
+  align-content: start;
+  gap: 6px;
+}
+
+.tsc-tab {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 10px 16px;
+  border: 1px solid var(--tsc-border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color .2s, border-color .2s, color .2s, box-shadow .2s;
+}
+
+.tsc-tab:focus-visible,
+.tsc-preset:focus-visible,
+.tsc-chip:focus-visible,
+.tsc-rev-all:focus-visible,
+.tsc-btn:focus-visible,
+.tsc-media:focus-visible {
+  outline: 3px solid var(--tsc-ring);
+  outline-offset: 2px;
+}
+
+.tsc-tab-icon {
+  flex: 0 0 auto;
+  color: var(--tsc-accent);
+}
+
+.tsc-tab-text {
+  display: grid;
+  min-width: 0;
+}
+
+.tsc-tab-text strong {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.tsc-tab-text span {
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tsc-tab-arrow {
+  margin-left: auto;
+  flex: 0 0 auto;
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: opacity .2s, transform .2s;
+}
+
+.tsc-tab[aria-selected='true'] {  
+  background: linear-gradient(135deg, #5c5c5c, #000000, #5c5c5c);
+  color: #fff;
+  /* box-shadow: 0 10px 24px rgba(5, 89, 184, .22); */
+}
+
+.tsc-tab[aria-selected='true'] .tsc-tab-icon,
+.tsc-tab[aria-selected='true'] .tsc-tab-text span { color: #fff; }
+
+.tsc-tab[aria-selected='true'] .tsc-tab-arrow {
+  opacity: 1;
+  transform: none;
+}
+
+/* ── Card / panel ─────────────────────── */
+.tsc-card {
+  min-width: 0;
+  padding: 32px;
+  border: 1px solid var(--tsc-border);
+  border-radius: 16px;
+  background: #f6f6f6;
+}
+
+.tsc-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 36px;
+  align-items: center;
+  animation: tsc-fade .35s ease both;
+}
+
+.tsc-panel[hidden] { display: none; }
+
+@keyframes tsc-fade {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+
+.tsc-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin: 0;
+  font-size: clamp(30px, 3vw, 40px);
+  line-height: 1.15;
+}
+
+.tsc-price {
+  padding: 4px 18px;
+  border-radius: var(--r-pill);
+  background: var(--hl-grad);
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3), 0 6px 16px rgba(5, 89, 184, .28);
+}
+.tsc-badge.new-badge{ padding: 6px 14px 6px 11px; font-size: 13px; }
+.tsc-desc{
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.5;
+}
+.tsc-features {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  margin: 20px 0 0;
+  padding: 0 0 24px;
+  border-bottom: 1px solid var(--tsc-border);
+}
+
+.tsc-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--ink);
+  font-size: var(--t-body);
+  line-height: 1.45;
+}
+
+.tsc-features svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: #059669;
+}
+
+.tsc-presets-label {
+  margin: 22px 0 12px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.tsc-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tsc-preset {
+  padding: 7px 20px;
+  border: 1px solid var(--tsc-border);
+  border-radius: var(--r-pill);
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background-color .2s, border-color .2s, color .2s;
+}
+
+.tsc-preset:hover { border-color: var(--tsc-accent); }
+
+.tsc-preset:is([aria-pressed='true'], .is-on) {
+  border-color: var(--tsc-accent);
+  background: linear-gradient(135deg, #5c5c5c, #000000, #5c5c5c);
+  color: #fff;
+}
+
+.tsc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.tsc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 26px;
+  border: 2px solid var(--tsc-accent);
+  border-radius: var(--r-pill);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-decoration: none;
+  transition: background-color .2s, color .2s, transform .15s;
+}
+
+.tsc-btn:hover { transform: translateY(-1px); }
+
+.tsc-btn-solid {
+  background: var(--tsc-accent);
+  color: #fff;
+}
+
+.tsc-btn-solid:hover {
+  background: var(--tsc-accent-dk);
+  border-color: var(--tsc-accent-dk);
+}
+
+.tsc-btn-ghost {
+  background: #fff;
+  color: var(--tsc-accent);
+}
+
+.tsc-btn-ghost:hover { background: var(--tsc-accent-soft); }
+
+/* ── Rating + docs chips ───────────────── */
+.tsc-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.tsc-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 1px solid var(--tsc-border);
+  border-radius: var(--r-pill);
+  background: #fff;
+  color: var(--ink);
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: border-color .2s, color .2s, background-color .2s;
+}
+
+.tsc-chip > svg:first-child { color: #f5b301; fill: currentColor; }
+.tsc-chip-dim { color: var(--muted); font-weight: 500; }
+.tsc-chip:hover { border-color: var(--tsc-ring); }
+
+.tsc-chip-docs > svg:first-child { color: var(--tsc-accent); fill: none; }
+.tsc-chip-docs:hover { background: var(--tsc-accent-soft); color: var(--tsc-accent-dk); }
+
+/* ── Reviews strip (spans the whole panel) ── */
+.tsc-reviews {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 168px minmax(0, 1fr);
+  grid-template-areas: 'score list' 'all list';
+  gap: 14px 22px;
+  padding: 20px;
+  border: 1px solid var(--tsc-border);
+  border-radius: 16px;
+  background:#fff;
+}
+
+.tsc-score { grid-area: score; }
+
+.tsc-score-num {
+  margin: 0;
+  color: var(--ink);
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -.02em;
+}
+
+.tsc-score-num span { color: var(--tsc-accent); font-size: 26px; }
+
+.tsc-score-label {
+  margin: 6px 0 14px;
+  color: var(--muted);
+  font-size: 13.5px;
+}
+
+.tsc-bars {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tsc-bars li {
+  display: grid;
+  grid-template-columns: 16px 1fr 28px;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.tsc-bars .is-pos svg { color: #1a9e52; }
+.tsc-bars .is-neg svg { color: var(--tsc-accent); }
+
+.tsc-bar {
+  height: 6px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: #efeff3;
+}
+
+.tsc-bar > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: #9a9aa6;
+}
+
+.tsc-bars .is-pos .tsc-bar > span { background: linear-gradient(90deg, #1a9e52, #34c172); }
+.tsc-bars .is-neg .tsc-bar > span { background: var(--tsc-accent); }
+.tsc-bar-val { text-align: right; font-variant-numeric: tabular-nums; }
+
+.tsc-rev-slider {
+  grid-area: list;
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  touch-action: pan-y;
+}
+
+/* the stage clips the sliding track; cards stretch to the tallest review */
+.tsc-rev-stage {
+  --tsc-rev-gap: 24px;
+  overflow: hidden;
+  border-radius: 14px;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.tsc-rev-stage.is-dragging { cursor: grabbing; }
+
+.tsc-rev-track {
+  display: flex;
+  gap: var(--tsc-rev-gap);
+  transition: transform .7s cubic-bezier(.22, .8, .24, 1);
+  will-change: transform;
+}
+
+.tsc-rev {
+  flex: 0 0 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 18px 20px;
+  border: 1px solid #dde8f3;
+  border-radius: 14px;
+  background: #fff;
+  opacity: .4;
+  transition: opacity .6s ease;
+}
+
+.tsc-rev.is-active,
+.tsc-rev-stage.is-dragging .tsc-rev { opacity: 1; }
+.tsc-rev-track.is-jump .tsc-rev { transition: none; }
+
+.tsc-rev-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.tsc-rev-avatar {
+  display: grid;
+  flex: 0 0 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--tsc-accent), var(--tsc-accent-dk));
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+.tsc-rev-who {
+  display: grid;
+  min-width: 0;
+}
+
+.tsc-rev-who strong {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.tsc-rev-who time { color: var(--subtle, var(--muted)); font-size: 12px; }
+
+.tsc-rev-thumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex: 0 0 auto;
+  margin-left: auto;
+  padding: 4px 10px;
+  border-radius: var(--r-pill);
+  background: #e6f7ed;
+  color: #1a9e52;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.tsc-rev-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tsc-rev-arrow {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 1px solid var(--tsc-border);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color .2s, color .2s, background-color .2s;
+}
+
+.tsc-rev-arrow:hover { border-color: var(--tsc-accent); color: var(--tsc-accent); }
+
+.tsc-rev-dots { display: flex; gap: 2px; }
+
+.tsc-rev-dot {
+  display: grid;
+  width: 30px;
+  height: 24px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+/* Each dot is a small track; the current one fills up while the slide is shown. */
+.tsc-rev-dot span {
+  position: relative;
+  width: 100%;
+  height: 4px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: #ececf1;
+}
+
+.tsc-rev-dot[aria-current='true'] span { background: var(--primary-soft); }
+
+.tsc-rev-dot[aria-current='true'] span::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--tsc-accent);
+}
+
+.tsc-rev-slider.is-playing .tsc-rev-dot[aria-current='true'] span::after {
+  transform-origin: left;
+  animation: tsc-rev-fill var(--tsc-rev-ms) linear both;
+}
+
+@keyframes tsc-rev-fill {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.tsc-rev-arrow:focus-visible,
+.tsc-rev-dot:focus-visible {
+  outline: 3px solid var(--tsc-ring);
+  outline-offset: 2px;
+}
+
+.tsc-rev-text {
+  display: -webkit-box;
+  margin: 0;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.6;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+}
+
+.tsc-rev-all {
+  grid-area: all;
+  align-self: end;
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--tsc-accent);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.tsc-rev-all:hover { color: var(--tsc-accent-dk); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Tenor: no reviews yet */
+.tsc-reviews.is-empty {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas: none;
+  align-items: center;
+}
+
+.tsc-reviews.is-empty .tsc-rev-all { grid-area: auto; align-self: center; }
+
+.tsc-rev-new {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  border-radius: 14px;
+  background: var(--tsc-accent-soft);
+  color: var(--tsc-accent);
+}
+
+.tsc-reviews.is-empty h4 { margin: 0 0 4px; color: var(--ink); font-size: 16px; }
+.tsc-reviews.is-empty p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.2; }
+
+/* ── Long screenshot frame ────────────── */
+/* The frame shows the top of a tall homepage screenshot, then slowly scrolls
+   it to the bottom; when the scroll ends, JS moves to the next preset. */
+.tsc-media {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  container-type: size;
+  border-radius: 14px;
+  background: #f1f1f4;
+  box-shadow: 0 1px 0 var(--tsc-border), 0 18px 40px rgba(20, 20, 30, .12);
+}
+
+.tsc-media img {
+  position: absolute;
+  inset: 0 0 auto;
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 100%; /* never leave a gap if the frame is taller than the shot */
+  object-fit: cover;
+  object-position: top center;
+  opacity: 0;
+  user-select: none;
+}
+
+.tsc-media img.is-loaded {
+  animation:
+    tsc-img-in .45s ease forwards,
+    tsc-pan var(--tsc-pan) ease-in-out .3s forwards;
+}
+
+.tsc-media:hover img,
+.tsc-media:focus-visible img,
+.tsc.is-paused .tsc-media img {
+  animation-play-state: paused;
+}
+
+@keyframes tsc-img-in {
+  to { opacity: 1; }
+}
+
+@keyframes tsc-pan {
+  0%, 12% { transform: translateY(0); }
+  88%, 100% { transform: translateY(min(0px, calc(-100% + 100cqh))); }
+}
+
+/* Desktop: the card fills the tab column's height and the screenshot frame
+   fills the card, so both sides end on the same line. */
+@media (min-width: 1101px) {
+  .tsc-card { display: flex; padding: 28px; }
+  .tsc-panel {
+    flex: 1;
+    grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+    gap: 28px;
+    align-items: stretch;
+  }
+  .tsc-copy { align-self: center; }
+  .tsc-actions { gap: 10px; }
+  .tsc-btn { padding: 11px 18px; font-size: 15px; }
+  .tsc-media { aspect-ratio: auto; height: 100%; min-height: 380px; }
+}
+
+/* Mid widths: score sits on top of the review slider. */
+@media (max-width: 1280px) {
+  .tsc-reviews {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: 'score all' 'list list';
+  }
+  .tsc-score {
+    display: grid;
+    grid-template-columns: auto auto minmax(140px, 220px);
+    align-items: center;
+    gap: 4px 14px;
+  }
+  .tsc-score-num { font-size: 36px; }
+  .tsc-score-label { margin: 0; }
+  .tsc-rev-all { align-self: center; }
+}
+
+/* ── Responsive ───────────────────────── */
+@media (max-width: 1100px) {
+  .tsc-panel { grid-template-columns: 1fr; }
+  .tsc-media { order: -1; aspect-ratio: 4 / 3; }
+}
+
+@media (max-width: 860px) {
+  .tsc { padding: 72px 0 64px; }
+
+  .tsc-body { grid-template-columns: 1fr; }
+  .tsc-tabs { position: static; }
+
+  /* Nine tabs: a horizontal, swipeable row */
+  .tsc-tabs {
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    margin-inline: -4px;
+    padding: 4px 4px 8px;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+  }
+
+  .tsc-tabs::-webkit-scrollbar { display: none; }
+
+  .tsc-tab {
+    gap: 10px;
+    padding: 10px 16px 10px 12px;
+    scroll-snap-align: start;
+  }
+
+  .tsc-tab-icon { width: 22px; height: 22px; }
+  .tsc-tab-text strong { font-size: 15px; }
+  .tsc-tab-text span { font-size: 12px; }
+  .tsc-tab-arrow { display: none; }
+}
+
+@media (max-width: 560px) {
+  .tsc-header { margin-bottom: 28px; }
+  .tsc-card { padding: 16px; border-radius: 12px; }
+  .tsc-media { aspect-ratio: 1 / 1; border-radius: 10px; }
+  .tsc-price { font-size: 18px; padding: 3px 14px; }
+  .tsc-desc { font-size: var(--t-body); }
+  .tsc-actions { flex-direction: column; }
+  .tsc-btn { width: 100%; }
+  .tsc-reviews { padding: 16px; grid-template-areas: 'score score' 'list list' 'all all'; }
+  .tsc-score { grid-template-columns: auto 1fr; }
+  .tsc-bars { grid-column: 1 / -1; }
+  .tsc-rev { padding: 16px; }
+  .tsc-rev-text { -webkit-line-clamp: 5; line-clamp: 5; }
+  .tsc-reviews.is-empty { grid-template-columns: auto 1fr; }
+  .tsc-reviews.is-empty .tsc-rev-all { grid-column: 1 / -1; }
+}
+
+/* Reduced motion: no auto-scroll or autoplay — visitors pick presets themselves. */
+@media (prefers-reduced-motion: reduce) {
+  .tsc-panel { animation: none; }
+  .tsc-media img.is-loaded { animation: none; opacity: 1; }
+  .tsc-tab, .tsc-tab-arrow, .tsc-btn, .tsc-preset, .tsc-chip, .tsc-rev, .tsc-rev-track { transition: none; }
+}
+
+/* ═══ Black & white refresh (2026-12-18). To revert: delete everything below this line. ═══
+   Kept as they were (on request): star, check marks, review score + bars, reviewer avatar, "Positive" chip. */
+
+.tsc {
+  background:
+    radial-gradient(circle at 1px 1px, rgba(0, 0, 0, .05) 1px, transparent 0) 0 0 / 18px 18px,
+    linear-gradient(180deg, #ffffff 0%, #f6f7f9 100%);
+}
+
+/* Theme tabs: white-to-grey sheen with a soft gradient border */
+.tsc-tab {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(180deg, #ffffff, #f4f5f7) padding-box,
+    linear-gradient(160deg, #e3e5e9, #f2f3f5 50%, #d9dce1) border-box;
+  /* box-shadow: 0 1px 2px rgba(0, 0, 0, .04); */
+  box-shadow:0;
+  transition: box-shadow .35s, transform .35s cubic-bezier(.22, .8, .24, 1);
+}
+/* hover: silver border, small lift and soft shadow, like the cards in ThemeShowcase.css */
+.tsc-tab:hover {
+  background:
+    linear-gradient(180deg, #ffffff 0%, #f7f8fa 100%) padding-box,
+    linear-gradient(160deg, #b9bdc4 0%, #eceef1 45%, #f7f8fa 60%, #a9aeb6 100%) border-box;  
+}
+.tsc-tab-icon { color: #1c1d22; }
+.tsc-tab[aria-selected='true'] {
+  background:
+    radial-gradient(90% 140% at 0% 0%, rgba(255, 255, 255, .14), transparent 60%) padding-box,
+    linear-gradient(120deg, #3b3d44 0%, #1c1d22 40%, #0b0b0d 70%, #000000 100%) padding-box,
+    linear-gradient(120deg, rgba(255, 255, 255, .38), rgba(255, 255, 255, .1) 45%, rgba(255, 255, 255, .22)) border-box;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12), 0 2px 6px rgba(0, 0, 0, .12);
+  transform: none;
+}
+
+/* Main panel: light sheen, gradient border, pixel dot grid in the top-right */
+.tsc-card {
+  position: relative;
+  isolation: isolate;
+  border: 1px solid transparent;
+  background:
+    radial-gradient(70% 55% at 0% 0%, rgba(255, 255, 255, 1), transparent 70%) padding-box,
+    radial-gradient(60% 60% at 100% 100%, rgba(0, 0, 0, .045), transparent 70%) padding-box,
+    linear-gradient(145deg, #ffffff 0%, #f5f6f8 42%, #eceef1 100%) padding-box,
+    linear-gradient(145deg, #efefef 0%, #dcdfe4 40%, #eef0f2 65%, #c9cdd4 100%) border-box;
+  box-shadow:none;
+  margin-bottom: 10px;
+}
+/* pixel dot grid fading out from the top-right corner */
+.tsc-card::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(circle at 1px 1px, rgba(0, 0, 0, .1) 1px, transparent 0) 0 0 / 16px 16px;
+  -webkit-mask-image: radial-gradient(45% 55% at 100% 0%, #000 0%, transparent 80%);
+  mask-image: radial-gradient(45% 55% at 100% 0%, #000 0%, transparent 80%);
+  pointer-events: none;
+}
+/* small pixel cluster in the bottom-left corner (brand motif) */
+.tsc-card::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 14px;
+  bottom: 14px;
+  width: 5px;
+  height: 5px;
+  border-radius: 1px;
+  /* dots: drawn and animated in src/pixelBlink.css */
+  --p1: 8px 0; --p2: 0 -8px; --p3: 16px 0; --p4: 0 -16px; --p5: 8px -8px;
+  --c0: #b9bdc4; --c1: #d3d6db; --c2: #d3d6db; --c3: #e4e6ea; --c4: #e4e6ea; --c5: #e4e6ea;
+  --blink: #3b3d44;
+  pointer-events: none;
+}
+
+/* Price: black glossy pill */
+.tsc-price {
+  border: 1px solid transparent;
+  background:
+    radial-gradient(90% 140% at 0% 0%, rgba(255, 255, 255, .18), transparent 60%) padding-box,
+    linear-gradient(120deg, #3b3d44 0%, #1c1d22 45%, #000000 100%) padding-box,
+    linear-gradient(120deg, rgba(255, 255, 255, .4), rgba(255, 255, 255, .1) 50%, rgba(255, 255, 255, .25)) border-box;
+  color: #ffffff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .15), 0 2px 4px rgba(0, 0, 0, .12);
+}
+
+/* Chips + presets: light pills, dark border on hover */
+.tsc-chip,
+.tsc-preset:not([aria-pressed='true'], .is-on) {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(180deg, #ffffff, #f3f4f6) padding-box,
+    linear-gradient(160deg, #dcdfe4, #f1f2f4 50%, #cfd3d9) border-box;
+  box-shadow: inset 0 1px 0 #ffffff, 0 1px 2px rgba(0, 0, 0, .04);
+}
+.tsc-chip:hover,
+.tsc-preset:not([aria-pressed='true'], .is-on):hover {
+  background:
+    linear-gradient(180deg, #ffffff, #f3f4f6) padding-box,
+    linear-gradient(160deg, #0b0b0d, #9aa0aa 50%, #0b0b0d) border-box;
+  color: var(--ink);
+}
+.tsc-chip-docs > svg:first-child { color: #1c1d22; }
+.tsc-preset:is([aria-pressed='true'], .is-on) {
+  border-color: transparent;
+  background:
+    linear-gradient(120deg, #3b3d44 0%, #1c1d22 45%, #000000 100%) padding-box,
+    linear-gradient(120deg, rgba(255, 255, 255, .38), rgba(255, 255, 255, .1) 50%, rgba(255, 255, 255, .22)) border-box;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12), 0 1px 3px rgba(0, 0, 0, .12);
+}
+.tsc-features { border-bottom-color: #dfe1e5; }
+
+/* Screenshot: deeper neutral shadow */
+.tsc-media { box-shadow: 0 0 0 1px rgba(0, 0, 0, .06), 0 4px 12px rgba(0, 0, 0, .08); }
+
+/* Reviews box + review cards */
+.tsc-reviews {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(180deg, #ffffff, #f8f9fa) padding-box,
+    linear-gradient(160deg, #e1e3e7, #f4f5f7 50%, #d6d9de) border-box;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .04);
+}
+.tsc-rev {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(180deg, #ffffff, #fafbfc) padding-box,
+    linear-gradient(160deg, #e4e6ea, #f3f4f6 50%, #dadde2) border-box;
+}
+.tsc-rev-arrow {
+  border-color: #dadde2;
+  background: linear-gradient(180deg, #ffffff, #f1f2f4);
+}
+.tsc-rev-arrow:hover { border-color: #0b0b0d; background: linear-gradient(135deg, #3b3d44, #000000); color: #ffffff; }
+.tsc-rev-dot[aria-current='true'] span { background: #dadde2; }
+.tsc-rev-dot[aria-current='true'] span::after { background: linear-gradient(90deg, #3b3d44, #000000); }
+.tsc-rev-all { color: var(--ink); }
+.tsc-rev-all:hover { color: #000000; }
+.tsc-rev-new { background: linear-gradient(135deg, #3b3d44, #000000); color: #ffffff; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tsc-tab { transition: none; }
+  .tsc-tab:hover { transform: none; }
+}

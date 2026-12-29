@@ -1,0 +1,129 @@
+/* Phone/tablet menu drawer. Scoped to .mdr. */
+.mdr {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  overflow: clip; /* not scrollable: focusing the off-screen panel must not drag it into view */
+  background: transparent;
+  color: var(--ink);
+}
+.mdr::backdrop { background: transparent; }
+/* the dimmed page behind the drawer */
+.mdr::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 11, 13, .5);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s ease;
+}
+.mdr.is-in::before { opacity: 1; }
+
+.mdr-panel {
+  position: absolute;
+  inset: 0 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  width: min(380px, 87vw);
+  background: #ffffff;
+  border-radius: 20px 0 0 20px;
+  box-shadow: -24px 0 60px -20px rgba(0, 0, 0, .35);
+  transform: translateX(105%);
+  transition: transform .3s cubic-bezier(.3, .7, .2, 1);
+  overflow: hidden;
+}
+.mdr.is-in .mdr-panel { transform: none; }
+
+.mdr-head {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 68px;
+  padding: 10px 14px 10px 20px;
+  border-bottom: 1px solid var(--line);
+}
+.mdr-head img { display: block; width: 160px; height: auto; }
+.mdr-close {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #f1f2f4;
+  color: #111214;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+.mdr-close:hover { background: #111214; color: #ffffff; }
+
+.mdr-nav { flex: 1; min-height: 0; padding: 6px 20px 20px; overflow-y: auto; overscroll-behavior: contain; }
+.mdr-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 54px;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+}
+/* current section: a small pixel before its name */
+.mdr-row.is-active { justify-content: flex-start; font-weight: 600; }
+.mdr-row.is-active::before { content: ""; width: 7px; height: 7px; margin-right: 10px; background: #111214; }
+.mdr-row svg { flex: none; margin-left: auto; transition: transform .25s ease; }
+.mdr-group.is-open .mdr-row { border-bottom-color: transparent; }
+.mdr-group.is-open .mdr-row svg { transform: rotate(180deg); }
+
+.mdr-sub { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows .28s ease, visibility 0s .28s; }
+.mdr-group.is-open .mdr-sub { grid-template-rows: 1fr; visibility: visible; border-bottom: 1px solid var(--line); transition: grid-template-rows .28s ease; }
+.mdr-sub ul { min-height: 0; margin: 0; padding: 0; overflow: hidden; list-style: none; }
+.mdr-sub li:last-child { padding-bottom: 14px; }
+
+.mdr-link { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 6px 0; color: var(--ink); }
+.mdr-ico {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #f1f2f4;
+  color: #111214;
+}
+.mdr-ico.is-theme { background: var(--c); color: var(--ci, #fff); }
+.mdr-thumb { flex: none; width: 72px; height: 42px; border-radius: 8px; object-fit: cover; }
+.mdr-copy { display: grid; min-width: 0; line-height: 1.35; }
+.mdr-copy strong { font-size: 15px; font-weight: 500; }
+.mdr-copy > span { font-size: 13px; color: var(--muted); }
+.mdr-more { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: 14px; font-weight: 600; color: var(--ink); }
+
+.mdr-foot { flex: none; padding: 14px 20px calc(14px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); }
+html .mdr-cta { display: flex; width: 100%; }
+
+.mdr a:focus-visible,
+.mdr button:focus-visible { outline: 2px solid #0b0b0d; outline-offset: -2px; border-radius: 6px; }
+.mdr .mdr-close:focus-visible { outline-offset: 2px; border-radius: 50%; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mdr::before, .mdr-panel, .mdr-sub, .mdr-group.is-open .mdr-sub, .mdr-row svg { transition: none; }
+}

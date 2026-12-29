@@ -1,0 +1,82 @@
+{
+  "eyebrow": "Sales Features",
+  "heading": "All Boost Sales Features in",
+  "headingAccent": "Our Theme",
+  "intro": "Every Pixel Template theme ships with the conversion tools growing stores rely on, built in so you need fewer apps and get a faster store.",
+  "items": [
+    {
+      "id": "filter",
+      "wide": true,
+      "title": "Smart product filter",
+      "text": "Filter by colour, size, price and more, so shoppers find the right product in seconds.",
+      "link": "https://porto-demo-store.myshopify.com/collections/all#:~:text=Hide%20filters"
+    },
+    {
+      "id": "variants",
+      "title": "Product variant switcher",
+      "text": "Colour swatches and size buttons that update images and price instantly.",
+      "link": "https://piano-diamond.myshopify.com/products/v-neck-pleated-bell-sleeve-dress"
+    },
+    {
+      "id": "fbt",
+      "title": "Frequently bought together",
+      "text": "Suggest matching products on the product page to lift average order value.",
+      "link": "https://flute-theme.myshopify.com/pages/product-page#shopify-section-template--26308596695221__image_with_text_AHDWRn"
+    },
+    {
+      "id": "cart",
+      "title": "Cart drawer with free shipping goal",
+      "text": "A slide-out cart that shows how close shoppers are to free shipping.",
+      "link": "https://koto-theme.myshopify.com/products/long-sleeve-crinkle-dress#:~:text=Add%20to%20cart"
+    },
+    {
+      "id": "size",
+      "title": "Size chart",
+      "text": "A clear size guide in a popup, so shoppers buy the right fit and return less.",
+      "link": "https://koto-theme.myshopify.com/products/long-sleeve-crinkle-dress#:~:text=Size%20Guide"
+    },
+    {
+      "id": "sticky",
+      "title": "Sticky header",
+      "text": "Menu, search and cart stay in reach while customers scroll.",
+      "link": "https://lyra-theme.myshopify.com/pages/header-layout"
+    },
+    {
+      "id": "lookbook",
+      "wide": true,
+      "title": "Lookbook",
+      "text": "Shoppable images with hotspots that link straight to every product in the look.",
+      "link": "https://lyra-theme.myshopify.com/pages/lookbook"
+    },
+    {
+      "id": "menu",
+      "title": "Flexible navigation menu",
+      "text": "Mega menus with images, badges and multi-level links for big catalogues.",
+      "link": "https://lyra-theme.myshopify.com/pages/megamenu-style"
+    },
+    {
+      "id": "search",
+      "title": "Predictive live search",
+      "text": "Products, collections and pages appear as customers type.",
+      "link": "https://koto-theme.myshopify.com/search?q=jacket"
+    },
+    {
+      "id": "promoted",
+      "title": "Promoted products",
+      "text": "Highlight best sellers and offers in the places shoppers look first.",
+      "link": "https://porto-demo-store.myshopify.com/pages/featured-product-displays"
+    },
+    {
+      "id": "combined",
+      "title": "Combined listing experience",
+      "text": "Show colours sold as separate products together on one product page.",
+      "link": "https://piano-diamond.myshopify.com/pages/feature#shopify-section-template--32914661605662__multicolumn_38BgHt"
+    },
+    {
+      "id": "infinite",
+      "title": "Infinite scroll in collection",
+      "text": "More products load automatically as shoppers reach the end of the grid.",
+      "link": "https://flute-theme.myshopify.com/collections/all#:~:text=Load%20more"
+    }
+  ]
+}

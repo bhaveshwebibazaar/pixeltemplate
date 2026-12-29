@@ -1,0 +1,122 @@
+{
+  "support": {
+    "label": "Theme policy",
+    "title": "Support",
+    "titleAccent": "Policy",
+    "intro": "What our team helps with, what falls outside theme support, and how to reach us.",
+    "updated": "2026-12-24",
+    "highlights": [
+      { "icon": "LifeBuoy", "title": "Support from the makers", "text": "The team that builds the theme answers your questions." },
+      { "icon": "BookOpen", "title": "Guides for every theme", "text": "Step-by-step documentation for setup and settings." },
+      { "icon": "Mail", "title": "Easy to reach", "text": "Email, phone or WhatsApp, whichever suits you." }
+    ],
+    "sections": [
+      {
+        "id": "who",
+        "title": "Who can get support",
+        "text": ["Theme support is for merchants who use a Pixel Template theme from the Shopify Theme Store. If you are still trying a theme or choosing one, you can send us pre-sales questions too."]
+      },
+      {
+        "id": "included",
+        "title": "What theme support covers",
+        "style": "yes",
+        "items": [
+          "Questions about the theme’s settings, sections and features",
+          "Help with setting up the theme as shown in its demo and documentation",
+          "Checking and fixing bugs in the original theme code",
+          "Questions about updating to a newer version of the theme"
+        ]
+      },
+      {
+        "id": "not-included",
+        "title": "What it does not cover",
+        "style": "no",
+        "items": [
+          "Custom design, new features or custom code",
+          "Problems caused by code that you, another developer or an app added to the theme",
+          "Third-party apps: please contact the app’s own developer",
+          "Your Shopify account, plan, billing, payments or domain: please contact Shopify Support"
+        ],
+        "note": "Need custom work? We offer it as a separate service.",
+        "link": { "to": "/services", "label": "See our services" }
+      },
+      {
+        "id": "perks",
+        "title": "Free services with your theme",
+        "text": ["Every theme purchase also includes three pages customized by our team, 6 months of theme updates done for you and one site audit. Send your request within {days} days of your purchase date."],
+        "link": { "to": "/free-perks", "label": "See the free perks" }
+      },
+      {
+        "id": "ask",
+        "title": "How to ask for support",
+        "text": ["Send us these details so we can look into it straight away:"],
+        "items": [
+          "Theme name and version",
+          "Your store URL",
+          "What you expected and what happens instead",
+          "A screenshot or a short screen recording"
+        ],
+        "note": "Please never send us your password. If we need to look inside your store, we will request collaborator access through Shopify.",
+        "link": { "to": "/contact", "label": "Contact support" }
+      }
+    ]
+  },
+  "refund": {
+    "label": "Theme policy",
+    "title": "Refund",
+    "titleAccent": "Policy",
+    "intro": "How refunds work for our themes, and how to be sure a theme is right for you before you pay.",
+    "updated": "2026-12-24",
+    "highlights": [
+      { "icon": "Store", "title": "Sold through Shopify", "text": "You buy our themes on the Shopify Theme Store." },
+      { "icon": "Eye", "title": "Try before you buy", "text": "Test a theme in your own store before you pay." },
+      { "icon": "KeyRound", "title": "One theme, one store", "text": "Each purchase is a licence for a single store." }
+    ],
+    "sections": [
+      {
+        "id": "themes",
+        "title": "Theme purchases",
+        "text": [
+          "Our themes are sold through the Shopify Theme Store. Shopify takes the payment, so theme purchases follow Shopify’s Terms of Service, which state that Shopify does not provide refunds.",
+          "This means a theme purchase is normally final. Please try the theme first and ask us anything that is unclear before you buy."
+        ],
+        "link": { "href": "https://www.shopify.com/legal/terms", "label": "Read Shopify’s Terms of Service" }
+      },
+      {
+        "id": "try",
+        "title": "Try the theme before you buy",
+        "style": "yes",
+        "items": [
+          "Open the live demos to see each design in action",
+          "Add the theme to your store from the Shopify Theme Store and try it with your own products and settings",
+          "Read the theme’s documentation to check that it has the features you need",
+          "Ask our team if you are unsure which theme fits your store"
+        ],
+        "note": "You pay only when you decide to publish the theme on your store.",
+        "link": { "to": "/themes", "label": "Browse all themes" }
+      },
+      {
+        "id": "problem",
+        "title": "If something is not working",
+        "text": ["Contact us first. Most problems can be solved with a setting or a fix, and checking bugs in our original theme code is part of theme support."],
+        "link": { "to": "/support-policy", "label": "Read the support policy" }
+      },
+      {
+        "id": "licence",
+        "title": "Changing or moving stores",
+        "text": ["A theme is licensed for one store. Under Shopify’s terms you can move it to another store that you own if you close the first one. Shopify Support handles the transfer. Using the theme on more than one store needs a purchase for each store."]
+      },
+      {
+        "id": "billing",
+        "title": "Wrong or double charge",
+        "text": ["We cannot see or change Shopify payments. If you were charged twice or see a charge you do not recognise, please contact Shopify Support from your Shopify admin."]
+      },
+      {
+        "id": "services",
+        "title": "Services bought from us",
+        "text": ["Customization, store setup and other services are arranged directly with our team and are not part of a theme purchase. Please ask us about the cancellation and refund terms for your project before you pay."],
+        "link": { "to": "/contact", "label": "Ask our team" }
+      }
+    ]
+  }
+}

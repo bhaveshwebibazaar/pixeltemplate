@@ -1,0 +1,93 @@
+{
+  "primary": [
+    { "id": "themes", "label": "Themes", "menu": "themes" },
+    { "id": "services", "label": "Services", "menu": "services" },
+    { "id": "affiliate", "label": "Affiliate Program", "href": "/affiliate" },
+    { "id": "resources", "label": "Resources", "menu": "resources" },
+    { "id": "documents", "label": "Documents", "menu": "documents" },
+    { "id": "contact", "label": "Contact", "href": "/contact" }
+  ],
+  "themes": {
+    "featured": [ "tenor", "poco", "flute", "lyra", "koto" ],
+    "gallery": {
+      "label": "Buy More Pay Less: up to 30% cashback on multiple theme licenses",
+      "to": "/buy-more-pay-less",
+      "columns": [
+        [
+          [ "piano", 0 ],
+          [ "cello", 1 ],
+          [ "veena", 3 ],
+          [ "koto", 4 ]
+        ],
+        [
+          [ "flute", 3 ],
+          [ "lyra", 4 ],
+          [ "piano", 2 ],
+          [ "poco", 2 ]
+        ]
+      ]
+    },
+    "banner": {
+      "title": "Stores built by Pixel Template",
+      "cta": "See live stores",
+      "to": "/showcase",
+      "shot": [ "viola", 0 ]
+    }
+  },
+  "services": [
+    {
+      "id": "setup",
+      "title": "Shopify Store Design & Setup",
+      "to": "/theme-setup-design",
+      "image": "/images/nav/service-setup.jpg",
+      "width": 720,
+      "height": 405,
+      "alt": "Shopify store design and setup service graphic",
+      "extra": { "label": "Free Perks Hub", "to": "/free-perks", "badge": "3 free perks" }
+    },
+    {
+      "id": "b2b",
+      "title": "Shopify B2B Starter Combo",
+      "to": "/services",
+      "image": "/images/nav/service-b2b.jpg",
+      "width": 720,
+      "height": 405,
+      "alt": "Shopify B2B starter combo service graphic"
+    },
+    {
+      "id": "migration",
+      "title": "Shopify Migration",
+      "to": "/services",
+      "image": "/images/nav/service-migration.jpg",
+      "width": 720,
+      "height": 405,
+      "alt": "Shopify migration service graphic"
+    }
+  ],
+  "resources": {
+    "links": [
+      {
+        "id": "cases",
+        "label": "Case studies",
+        "text": "How real stores use our themes",
+        "icon": "cases",
+        "to": "/case-studies"
+      },
+      { "id": "showcase", "label": "Showcase", "text": "Live stores built on our themes", "icon": "showcase", "to": "/showcase" },
+      {
+        "id": "premium",
+        "label": "Premium showcase",
+        "text": "High-end store inspiration",
+        "icon": "premium",
+        "to": "/showcase"
+      },
+      { "id": "blog", "label": "Blog", "text": "Tips to grow your Shopify store", "icon": "blog", "to": "/blog" },
+      { "id": "news", "label": "News", "text": "Theme updates and new releases", "icon": "news", "to": "/news" }
+    ],
+    "fan": [
+      [ "flute", 0 ],
+      [ "lyra", 0 ],
+      [ "koto", 0 ]
+    ]
+  }
+}

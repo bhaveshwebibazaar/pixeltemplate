@@ -1,0 +1,74 @@
+/* Support Policy and Refund Policy (.plc-*) — black & white, matches the home page */
+.plc {
+  --plc-black:
+    radial-gradient(90% 140% at 0% 0%, rgba(255, 255, 255, .14), transparent 60%),
+    linear-gradient(120deg, #3b3d44 0%, #1c1d22 40%, #0b0b0d 70%, #000000 100%);
+  --plc-card: linear-gradient(180deg, #ffffff 0%, #f7f8fa 100%) padding-box, linear-gradient(160deg, #e6e8ec, #f4f5f7 45%, #dcdfe4) border-box;
+  padding-bottom: 100px; background: #ffffff;
+}
+
+/* hero: pixel grid with "lit" cells, as on the themes page */
+.plc-hero { position: relative; isolation: isolate; overflow: hidden; padding: 68px 0 96px; background: linear-gradient(180deg, #f4f5f7 0%, #fafafb 50%, #f3f4f6 100%); text-align: center; }
+.plc-hero::before {
+  content: ''; position: absolute; z-index: -1; inset: 0;
+  background:
+    linear-gradient(rgba(0, 0, 0, .045) 1px, transparent 1px) 50% 0 / 48px 48px,
+    linear-gradient(90deg, rgba(0, 0, 0, .045) 1px, transparent 1px) 50% 0 / 48px 48px;
+}
+.plc-hero::after {
+  content: ''; position: absolute; z-index: -1; top: 49px; left: calc(50% - 551px); width: 47px; height: 47px; background: rgba(0, 0, 0, .05); pointer-events: none;
+  box-shadow: 48px 48px 0 rgba(0, 0, 0, .03), -48px 144px 0 rgba(0, 0, 0, .03), 1056px 0 0 rgba(0, 0, 0, .03), 1008px 96px 0 rgba(0, 0, 0, .05), 1104px 192px 0 rgba(0, 0, 0, .03);
+}
+.plc-eyebrow {
+  display: inline-flex; align-items: center; gap: 7px; padding: 7px 16px; border-radius: var(--r-pill);
+  background: var(--plc-black); color: #ffffff; font-size: 14px; font-weight: 600; box-shadow: 0 8px 18px -10px rgba(0, 0, 0, .6);
+}
+.plc-hero h1 { margin: 20px 0 14px; color: var(--ink); font-size: clamp(34px, 4.6vw, 56px); line-height: 1.1; letter-spacing: -.03em; }
+.plc-hero p { max-width: 580px; margin: 0 auto; color: var(--muted); font-size: 18px; line-height: 1.6; }
+.plc-hero .plc-date { margin-top: 14px; color: #5c606a; font-size: 14px; }
+
+/* three key facts, overlapping the hero */
+.plc-highlights { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: -48px 0 64px; padding: 0; list-style: none; }
+.plc-highlights li { display: flex; gap: 14px; padding: 22px; border: 1px solid transparent; border-radius: 18px; background: var(--plc-card); box-shadow: 0 14px 34px -22px rgba(0, 0, 0, .35); }
+.plc-tile { flex: 0 0 auto; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--plc-black); color: #ffffff; }
+.plc-highlights strong { color: var(--ink); font-size: 16px; }
+.plc-highlights p { margin: 4px 0 0; color: var(--muted); font-size: 14.5px; line-height: 1.5; }
+
+.plc-layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); align-items: start; gap: 64px; }
+.plc-toc { position: sticky; top: 110px; }
+.plc-toc strong { color: var(--ink); font-size: 15px; }
+.plc-toc ol { margin: 12px 0 0; padding: 0; border-left: 2px dotted #c4c7cd; list-style: none; }
+.plc-toc a { display: block; padding: 7px 0 7px 16px; color: #5c606a; font-size: 14.5px; line-height: 1.4; }
+.plc-toc a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+
+.plc-body { max-width: 760px; }
+.plc-section { padding-bottom: 36px; margin-bottom: 36px; border-bottom: 1px dashed #d3d6db; scroll-margin-top: 110px; }
+.plc-section h2 { display: flex; align-items: center; gap: 14px; margin: 0 0 14px; color: var(--ink); font-size: clamp(21px, 2.2vw, 26px); line-height: 1.25; letter-spacing: -.02em; }
+.plc-section h2 span { flex: 0 0 auto; display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid #dfe1e5; border-radius: 10px; background: linear-gradient(180deg, #ffffff, #eef0f2); font-size: 14px; letter-spacing: 0; }
+.plc-section p { margin: 0 0 12px; color: #4b4f58; font-size: 16.5px; line-height: 1.7; }
+.plc-list { display: grid; gap: 10px; margin: 4px 0 16px; padding: 0; list-style: none; }
+.plc-list li { display: flex; gap: 12px; color: #3b3d44; font-size: 16px; line-height: 1.55; }
+.plc-list li span { flex: 0 0 auto; display: grid; place-items: center; width: 22px; height: 22px; margin-top: 2px; border-radius: 6px; background: #0b0b0d; color: #ffffff; }
+.plc-list.is-no li span { background: #e6e8ec; color: #3b3d44; }
+.plc-section .plc-note { padding: 14px 18px; border-left: 3px solid #0b0b0d; border-radius: 0 12px 12px 0; background: #f3f4f6; color: #3b3d44; font-size: 15px; line-height: 1.6; }
+.plc-link { display: inline-flex; align-items: center; gap: 7px; padding: 6px 0; color: var(--ink); font-size: 15.5px; font-weight: 600; text-decoration: underline; text-decoration-color: #9aa0aa; text-underline-offset: 4px; }
+.plc-link:hover { text-decoration-color: currentColor; }
+
+.plc-help { padding: 28px; border: 1px solid transparent; border-radius: 20px; background: var(--plc-card); box-shadow: 0 10px 26px -18px rgba(0, 0, 0, .3); }
+.plc-help h2 { margin: 0 0 4px; color: var(--ink); font-size: 21px; letter-spacing: -.01em; }
+.plc-help p { margin: 0; color: var(--muted); font-size: 15.5px; }
+.plc-help ul { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; }
+.plc-help li a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1px solid #dfe1e5; border-radius: var(--r-pill); background: #ffffff; color: var(--ink); font-size: 14.5px; font-weight: 600; }
+.plc-help li a:hover { border-color: #0b0b0d; }
+.plc a:focus-visible { outline: 3px solid #9aa0aa; outline-offset: 2px; }
+
+@media (max-width: 980px) {
+  .plc-highlights { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-bottom: 48px; }
+  .plc-layout { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .plc-toc { position: static; }
+}
+@media (max-width: 700px) {
+  .plc { padding-bottom: 72px; }
+  .plc-hero { padding: 48px 0 84px; }
+  .plc-help { padding: 22px 18px; }
+}

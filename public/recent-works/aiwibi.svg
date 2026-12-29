@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <rect width="960" height="560" fill="#f6efe6"/>
+  <rect x="0" y="0" width="420" height="560" fill="#1f1f1f"/>
+  <text x="48" y="90" fill="#d8ff70" font-family="Poppins, Arial, sans-serif" font-size="16" font-weight="700">CASE STUDY</text>
+  <text x="48" y="180" fill="#fff" font-family="Poppins, Arial, sans-serif" font-size="40" font-weight="700">Aiwibi Runs</text>
+  <text x="48" y="230" fill="#fff" font-family="Poppins, Arial, sans-serif" font-size="40" font-weight="700">15+ Global</text>
+  <text x="48" y="280" fill="#fff" font-family="Poppins, Arial, sans-serif" font-size="40" font-weight="700">Stores on Eurus</text>
+  <text x="48" y="340" fill="#c8c8c8" font-family="Poppins, Arial, sans-serif" font-size="18">One theme. Fifteen storefronts.</text>
+  <text x="48" y="368" fill="#c8c8c8" font-family="Poppins, Arial, sans-serif" font-size="18">A repeat launch, not a rebuild.</text>
+  <rect x="470" y="70" width="200" height="420" rx="18" fill="#fff"/>
+  <rect x="490" y="94" width="160" height="120" rx="8" fill="#efe4d6"/>
+  <rect x="490" y="230" width="74" height="90" rx="6" fill="#f7f1ea"/>
+  <rect x="574" y="230" width="76" height="90" rx="6" fill="#e7dccd"/>
+  <rect x="490" y="336" width="160" height="14" rx="4" fill="#eee"/>
+  <rect x="490" y="360" width="110" height="14" rx="4" fill="#eee"/>
+  <rect x="690" y="120" width="200" height="340" rx="18" fill="#fff"/>
+  <rect x="710" y="144" width="160" height="150" rx="8" fill="#e7f0e4"/>
+  <rect x="710" y="310" width="74" height="80" rx="6" fill="#f4f7f2"/>
+  <rect x="794" y="310" width="76" height="80" rx="6" fill="#e5eee2"/>
+</svg>

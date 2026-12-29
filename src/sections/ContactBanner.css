@@ -1,0 +1,218 @@
+/* Contact section — light panel + four contact channels. Scoped to .ccb.
+   Light on purpose: it sits between the white Testimonials section and
+   the white footer, so it uses the same pills, ink and red accent. */
+
+.ccb {
+  padding: 100px 0 0px;
+  background: #fff;
+}
+
+.ccb-panel {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: 48px;
+  overflow: hidden;
+  padding: 56px;
+  border: 1px solid #dde8f3;
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 1px 1px, rgba(0, 0, 0, .06) 1px, #5e5e5e05 0) 0 0 / 20px 20px padding-box,
+    radial-gradient(60% 70% at 0% 0%, #ffffff, transparent 70%) padding-box,
+    linear-gradient(135deg, #f9fafb 0%, #f1f2f4 55%, #e7e9ec 100%) padding-box,
+    linear-gradient(145deg, #ffffff 0%, #d6d9de 40%, #eef0f2 65%, #c4c8ce 100%) border-box
+}
+
+/* soft red glow behind the cards */
+.ccb-orb {
+  position: absolute;
+  z-index: -1;
+  right: -120px;
+  top: 50%;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(5, 89, 184, .14), transparent 68%);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.ccb .section-heading { margin: 0; }
+.ccb .section-heading h2 { margin-bottom: 14px; }
+.ccb .section-heading p { max-width: 460px; }
+
+/* channels */
+.ccb-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ccb-ch {
+  --c: var(--primary);
+  --c-soft: var(--primary-soft);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: 100%;
+  padding: 18px;
+  border: 1px solid #ececf1;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(20, 20, 30, .04), 0 10px 24px rgba(20, 20, 30, .05);
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform .35s cubic-bezier(.22, .8, .24, 1), border-color .35s, box-shadow .35s;
+}
+.ccb-whatsapp { --c: #1a9e52; --c-soft: #e6f7ed; }
+.ccb-email    { --c: #d93a3a; --c-soft: #fdeaea; }
+.ccb-phone    { --c: #2f6fd0; --c-soft: #e9f0fc; }
+.ccb-ticket   { --c: #b7791f; --c-soft: #fbf1df; }
+
+.ccb-ch:hover {
+  transform: translateY(-4px);
+  border-color: var(--c);
+  box-shadow: 0 18px 36px rgba(20, 20, 30, .10);
+}
+.ccb-ch:focus-visible { outline: 3px solid var(--primary-ring); outline-offset: 3px; }
+
+.ccb-ico {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--c-soft);
+  color: var(--c);
+  transition: background-color .35s, color .35s;
+}
+.ccb-ch:hover .ccb-ico { background: var(--c); color: #fff; }
+
+.ccb-ch-text { display: grid; gap: 3px; min-width: 0; }
+.ccb-ch-text strong { font-size: 16px; font-weight: 700; }
+.ccb-ch-text span { color: var(--muted); font-size: 13.5px; overflow-wrap: break-word; }
+
+.ccb-go {
+  flex: 0 0 auto;
+  margin-left: auto;
+  color: var(--subtle);
+  transition: transform .35s, color .35s;
+}
+.ccb-ch:hover .ccb-go { transform: translate(3px, -3px); color: var(--c); }
+
+.ccb-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1200px) {
+  .ccb-panel { grid-template-columns: 1fr; gap: 32px; padding: 44px 36px; }
+  .ccb .section-heading p { max-width: 620px; }
+}
+
+@media (max-width: 640px) {
+  .ccb { padding-top: 64px; }
+  .ccb-panel { padding: 30px 18px; border-radius: 22px; }
+  .ccb-list { grid-template-columns: 1fr; gap: 12px; }
+  .ccb-ch { padding: 15px; }
+  .ccb-ico { width: 44px; height: 44px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ccb-ch, .ccb-go, .ccb-ico { transition: none; }
+  .ccb-ch:hover { transform: none; }
+}
+
+/* ═══ Rich black & white refresh (2026-12-18). To revert: delete everything below this line. ═══ */
+
+/* panel: white-to-grey sheen, highlight border, soft layered shadow */
+.ccb-panel {
+  border: 1px solid transparent;
+  background:
+    radial-gradient(circle at 1px 1px, rgba(0, 0, 0, .06) 1px, #5e5e5e05 0) 0 0 / 20px 20px padding-box,
+    radial-gradient(60% 70% at 0% 0%, #ffffff, transparent 70%) padding-box,
+    linear-gradient(135deg, #f9fafb 0%, #f1f2f4 55%, #e7e9ec 100%) padding-box,
+    linear-gradient(145deg, #ffffff 0%, #d6d9de 40%, #eef0f2 65%, #c4c8ce 100%) border-box
+  box-shadow:0;
+}
+/* neutral glow behind the cards instead of the blue one */
+.ccb-orb { background: radial-gradient(circle, rgba(255, 255, 255, .95), transparent 68%); }
+
+/* pixel cluster in the bottom-right corner (brand motif) */
+.ccb-panel::after {
+  content: "";
+  position: absolute;
+  right: 26px;
+  bottom: 24px;
+  width: 7px;
+  height: 7px;
+  border-radius: 1px;
+  /* dots: drawn and animated in src/pixelBlink.css */
+  --p1: -11px 0; --p2: 0 -11px; --p3: -22px 0; --p4: 0 -22px; --p5: -11px -11px;
+  --c0: #111214; --c1: #6b6f78; --c2: #6b6f78; --c3: #b9bdc4; --c4: #b9bdc4; --c5: #d3d6db;
+  --blink: rgba(17, 18, 20, .04);
+  pointer-events: none;
+}
+
+/* channel cards: white sheen + gradient border; hover turns them glossy black */
+.ccb-ch {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid #ddd;
+  background:
+    linear-gradient(180deg, #ffffff, #f6f7f9) padding-box,
+    linear-gradient(160deg, #e1e3e7, #f4f5f7 50%, #d3d6db) border-box;
+  box-shadow: 0;
+  transition: transform .35s cubic-bezier(.22, .8, .24, 1), box-shadow .35s, color .35s;
+}
+.ccb-ch::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    radial-gradient(90% 140% at 0% 0%, rgba(255, 255, 255, .14), transparent 60%),
+    linear-gradient(120deg, #3b3d44 0%, #1c1d22 40%, #0b0b0d 70%, #000000 100%);
+  opacity: 0;
+  transition: opacity .35s ease;
+}
+.ccb-ch:hover { color: #ffffff; box-shadow: 0 18px 34px -16px rgba(0, 0, 0, .5); }
+.ccb-ch:hover::before { opacity: 1; }
+.ccb-ch:hover .ccb-ch-text span { color: rgba(255, 255, 255, .7); }
+.ccb-ch-text span { transition: color .35s; }
+.ccb-ch:focus-visible { outline-color: #0b0b0d; }
+
+/* icon tile: each channel's own colour (soft tint + coloured icon); solid colour + white icon on hover */
+.ccb-ico {
+  background: var(--c-soft);
+  color: var(--c);
+  transition: background-color .35s, color .35s;
+}
+.ccb-ch:hover .ccb-ico { background: var(--c); color: #ffffff; }
+
+/* arrow inside a small circle */
+.ccb-go {
+  box-sizing: content-box;
+  padding: 7px;
+  border-radius: 50%;
+  background: #eceef1;
+  color: #1c1d22;
+  transition: transform .35s, color .35s, background-color .35s;
+}
+.ccb-ch:hover .ccb-go { background: rgba(255, 255, 255, .16); color: #ffffff; transform: rotate(45deg); }
+
+@media (max-width: 640px) {
+  .ccb-panel::after { display: none; }
+}

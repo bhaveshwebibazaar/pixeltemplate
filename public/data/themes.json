@@ -1,0 +1,347 @@
+{
+  "eyebrow": "Shopify Themes",
+  "heading": "Premium Shopify Themes",
+  "intro": "Explore our high-end Shopify themes that include complimentary premium and advanced features as standard.",
+  "themes": [
+    {
+      "id": "tenor",
+      "name": "Tenor",
+      "category": "Fashion & Lifestyle",
+      "icon": "health",
+      "price": "$240",
+      "badge": "New",
+      "description": "Crafted for brands that carry style further.",
+      "features": [
+        "Elevate your brand",
+        "Crafted with excellence",
+        "Lightning-fast performance"
+      ],
+      "docs": "https://webibazaar.gitbook.io/tenor-documentation",
+      "presets": [
+        {
+          "name": "Tenor",
+          "image": "2c3pfpj3hn8969obnnho5gsccrzy.jpg",
+          "demo": "https://mosy-theme.myshopify.com"
+        }
+      ]
+    },
+    {
+      "id": "poco",
+      "name": "Poco",
+      "category": "Grocery & Quick Commerce",
+      "icon": "grocery",
+      "price": "$220",
+      "description": "All-in-one theme for modern quick commerce.",
+      "features": [
+        "Modern food & grocery layouts",
+        "Conversion-ready theme",
+        "Quick add-to-cart & quantity"
+      ],
+      "docs": "https://webibazaar.gitbook.io/poco-documentation",
+      "presets": [
+        {
+          "name": "Poco",
+          "image": "pqixdeyybdoc0tiahf0fpdelermn.jpg",
+          "demo": "https://porto-demo-store.myshopify.com"
+        },
+        {
+          "name": "Techmart",
+          "image": "pu77bczpp7crhlg2sz0p03io37c9.jpg",
+          "demo": "https://poco-electronics.myshopify.com"
+        },
+        {
+          "name": "Elmora",
+          "image": "sxqikm39b6yv3zuvz08dc2384jfa.jpg",
+          "demo": "https://poco-home.myshopify.com"
+        }
+      ]
+    },
+    {
+      "id": "flute",
+      "name": "Flute",
+      "category": "Fashion, Bags & Beauty",
+      "icon": "lingerie",
+      "price": "$230",
+      "description": "Where design meets desire.",
+      "features": [
+        "Design beyond limits",
+        "Frictionless shopping",
+        "Boost sales with smart products"
+      ],
+      "docs": "https://webibazaar.gitbook.io/flute-documentation",
+      "presets": [
+        {
+          "name": "Flute",
+          "image": "404o0dkkuyprui7xziadj43e8klx.jpg",
+          "demo": "https://flute-theme.myshopify.com"
+        },
+        {
+          "name": "Track",
+          "image": "dhqvti7hd5o02pey0oikgu8l7dep.jpg",
+          "demo": "https://flute-track.myshopify.com"
+        },
+        {
+          "name": "Pretiosa",
+          "image": "csh2sndktr02lxy2wg6ia5f2zjj0.jpg",
+          "demo": "https://flute-bag.myshopify.com"
+        },
+        {
+          "name": "Glaze",
+          "image": "ywo17ooz8m443989ebqs2qxx31wf.jpg",
+          "demo": "https://flute-beauty.myshopify.com"
+        },
+        {
+          "name": "Vista",
+          "image": "0up1zo6ojl3cy0xq13o2dny9pgb2.jpg",
+          "demo": "https://flute-vista.myshopify.com"
+        }
+      ]
+    },
+    {
+      "id": "lyra",
+      "name": "Lyra",
+      "category": "Multi-purpose Stores",
+      "icon": "jewellery",
+      "price": "$260",
+      "description": "Create moments that matter, with Lyra.",
+      "features": [
+        "Effortless mobile elegance",
+        "31+ unique custom sections",
+        "Smart mega menu navigation"
+      ],
+      "docs": "https://webibazaar.gitbook.io/lyra-documentation",
+      "presets": [
+        {
+          "name": "Lyra",
+          "image": "o0um38uytn3v7c4tirl6s02ong5m.jpg",
+          "demo": "https://lyra-theme.myshopify.com"
+        },
+        {
+          "name": "Thread",
+          "image": "9cq2tz1gq5vqiyappbx5mv1f0uxw.jpg",
+          "demo": "https://thread-lyra.myshopify.com"
+        },
+        {
+          "name": "Pixel",
+          "image": "smutzno7dsojpvg1xwt7snjv4ik1.jpg",
+          "demo": "https://lyra-pixel.myshopify.com"
+        },
+        {
+          "name": "Glossy",
+          "image": "i869n05fqfsssj6ooil8zxv9wdx8.jpg",
+          "demo": "https://lyra-glossy.myshopify.com"
+        },
+        {
+          "name": "Bonsai",
+          "image": "ej134y6nkb1utjrpat1n0bwhqivb.jpg",
+          "demo": "https://lyra-bonsai.myshopify.com"
+        }
+      ]
+    },
+    {
+      "id": "koto",
+      "name": "Koto",
+      "category": "Electronics & Supermarket",
+      "icon": "shirt",
+      "price": "$290",
+      "description": "Culturally inspired, globally optimized Shopify theme.",
+      "features": [
+        "Perfect all-round Shopify theme",
+        "Diverse category page options",
+        "Enhanced dynamic mega menu"
+      ],
+      "docs": "https://webibazaar.gitbook.io/koto-documentation",
+      "presets": [
+        {
+          "name": "Koto",
+          "image": "bht16jipzzf7o1b7chdajuhzhpsk.jpg",
+          "demo": "https://koto-theme.myshopify.com"
+        },
+        {
+          "name": "Rinku",
+          "image": "70oycp84zso6kqpt10bs7kb4jkzg.jpg",
+          "demo": "https://koto-electronics.myshopify.com"
+        },
+        {
+          "name": "Mochi",
+          "image": "086oafv2409ybfu033zcxle0q0or.jpg",
+          "demo": "https://koto-supermarket.myshopify.com"
+        },
+        {
+          "name": "Spanner",
+          "image": "ay8t5mkrz9wafry03eq64ncln21n.jpg",
+          "demo": "https://koto-hardware.myshopify.com"
+        },
+        {
+          "name": "Carnival",
+          "image": "3by0jz2xoav1ghw7vrt3l15cgvp6.jpg",
+          "demo": "https://koto-kids.myshopify.com"
+        }
+      ]
+    },
+    {
+      "id": "piano",
+      "name": "Piano",
+      "category": "Jewelry, Toys & Decor",
+      "icon": "dress",
+      "price": "$160",
+      "description": "Elegant eCommerce that engages buyers and boosts sales effortlessly.",
+      "features": [
+        "Elegant, beauty-first look",
+        "Seamless shopping experience",
+        "Built to boost sales"
+      ],
+      "docs": "https://webibazaar.gitbook.io/piano-documentation",
+      "presets": [
+        {
+          "name": "Piano",
+          "image": "qcldpm41xkn0ts7yhcgv44hs43pk.jpg",
+          "demo": "https://piano-diamond.myshopify.com"
+        },
+        {
+          "name": "Sparkle",
+          "image": "gzcpnhjed6zp0fz706h43c6nt8mr.jpg",
+          "demo": "https://piano-look.myshopify.com"
+        },
+        {
+          "name": "Giggles",
+          "image": "0ad62acrpzx6s5dzqz69terj8qwq.jpg",
+          "demo": "https://piano-toys.myshopify.com"
+        },
+        {
+          "name": "Buffet",
+          "image": "io8pko62l4h76pmiplkvbl0p759t.jpg",
+          "demo": "https://piano-decor.myshopify.com"
+        },
+        {
+          "name": "Doodle",
+          "image": "kwpe7kpka16f27xd9p88v49qjrmb.jpg",
+          "demo": "https://piano-arts.myshopify.com"
+        }
+      ]
+    },
+    {
+      "id": "cello",
+      "name": "Cello",
+      "category": "Electronics & Fashion",
+      "icon": "headphones",
+      "price": "$160",
+      "description": "The ultimate choice for electronics, fashion and more.",
+      "features": [
+        "Elegant symphony of design",
+        "Unique cart experience",
+        "Enhanced product discovery"
+      ],
+      "docs": "https://webibazaar.gitbook.io/cello-documentation/",
+      "presets": [
+        {
+          "name": "Cello",
+          "image": "rpmfko4h0eyitbrr6owijp2iosy8.jpg",
+          "demo": "https://cello-melody-theme.myshopify.com"
+        },
+        {
+          "name": "Strings",
+          "image": "gv1a7t1e95tm0k64zwc1jocwj5r5.jpg",
+          "demo": "https://cello-theme.myshopify.com"
+        },
+        {
+          "name": "Dazzle",
+          "image": "xzdxywffe2wpu4xaepdtcevj6gx9.jpg",
+          "demo": "https://cello-harmony-theme.myshopify.com"
+        },
+        {
+          "name": "Snitch",
+          "image": "kyikrzcvu8bun2se77b3eo4fby3j.jpg",
+          "demo": "https://cello-elegance-theme.myshopify.com"
+        },
+        {
+          "name": "Crescendo",
+          "image": "ii7gvdob9kcl91bvr8wbp0gq7r7j.jpg",
+          "demo": "https://cello-crescendo-theme.myshopify.com"
+        }
+      ]
+    },
+    {
+      "id": "veena",
+      "name": "Veena",
+      "category": "Fashion, Furniture & Pets",
+      "icon": "electronics",
+      "price": "$240",
+      "description": "Elevate eCommerce excellence with Veena: your sales, your way.",
+      "features": [
+        "Mega menu magic",
+        "Design excellence",
+        "Versatile sections"
+      ],
+      "docs": "https://webibazaar.gitbook.io/veena-documentation",
+      "presets": [
+        {
+          "name": "Veena",
+          "image": "m6lxv5ujs4jwvoqd9ilsvn9de7u4.jpg",
+          "demo": "https://veena-theme.myshopify.com"
+        },
+        {
+          "name": "Outfit",
+          "image": "qoy0qxvco33jedpxhatcr8g9x3l1.jpg",
+          "demo": "https://veena-theme-fashion.myshopify.com"
+        },
+        {
+          "name": "Spoken",
+          "image": "efvaefwxxjdxhst0zdrphbezfprm.jpg",
+          "demo": "https://veena-speaker.myshopify.com"
+        },
+        {
+          "name": "Uproot",
+          "image": "jzgybzc0caoqs2dp6i8g6zuxghej.jpg",
+          "demo": "https://veena-furniture.myshopify.com"
+        },
+        {
+          "name": "Buddy",
+          "image": "3bevw5377w5b3byszpwozxh1tjdj.jpg",
+          "demo": "https://veena-petstore.myshopify.com"
+        }
+      ]
+    },
+    {
+      "id": "viola",
+      "name": "Viola",
+      "category": "Grocery, Cosmetics & Decor",
+      "icon": "hanger",
+      "price": "$210",
+      "description": "Amazing visuals for an unforgettable shopping experience.",
+      "features": [
+        "Multiple product layouts",
+        "Shoppable lookbook",
+        "Advanced product filtering"
+      ],
+      "docs": "https://www.webibazaar.com/shopify/viola-doc/",
+      "presets": [
+        {
+          "name": "Viola",
+          "image": "n65b6eqeppovgqowfxd3evij1cgg.jpg",
+          "demo": "https://viola-theme.myshopify.com"
+        },
+        {
+          "name": "Greenhub",
+          "image": "w735l3w0zbnl3gqejeafnds1hv7u.jpg",
+          "demo": "https://viola-grocery-theme.myshopify.com"
+        },
+        {
+          "name": "Thinline",
+          "image": "izt0hc0yrr1qalvlvf4vxva6cwvw.jpg",
+          "demo": "https://viola-cosmetic.myshopify.com"
+        },
+        {
+          "name": "Pinewood",
+          "image": "f8202lp7fjbxzlh9pd7ixt445ex9.jpg",
+          "demo": "https://viola-ceramic.myshopify.com"
+        },
+        {
+          "name": "Genius",
+          "image": "6v1padf3eatxxehrqxqtkst30axb.jpg",
+          "demo": "https://viola-services.myshopify.com"
+        }
+      ]
+    }
+  ]
+}
